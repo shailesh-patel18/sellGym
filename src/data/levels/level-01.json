@@ -1,0 +1,846 @@
+{
+  "id": "lvl-1",
+  "number": 1,
+  "title": "Foundations",
+  "belt": "White Belt",
+  "rankUnlocked": "Intern",
+  "xpThreshold": 0,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 2: Cold Outreach Mastery",
+  "chapters": [
+    {
+      "id": "ch-1-1",
+      "title": "Chapter 1: Buyer Psychology",
+      "theme": "psychology",
+      "themeColor": "#22D3EE",
+      "badgeName": "Mind Reader",
+      "bossLessonId": "l1-c1-3",
+      "lessons": [
+        {
+          "id": "l1-c1-1",
+          "title": "Spot the Real Pain",
+          "type": "pick",
+          "durationMin": 3,
+          "xp": 90,
+          "dealValue": 4200,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "avatarSeed": "buyer-alex",
+            "personality": "Time-Poor Pragmatist",
+            "traits": ["Hates fluff", "Busy", "Metrics-driven"],
+            "startInterest": 46,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Pick the opener that speaks to Alex's real buyer pain instead of product features.",
+          "context": "MetricPulse just launched annual billing, and Alex is silently worried about Day-2 trial drop-off.",
+          "triggers": ["annual billing", "trial", "drop-off", "metricpulse"],
+          "idealKeywords": ["onboarding", "drop-off", "converting", "trial"],
+          "badPhrases": ["hope this finds you well", "synergy", "revolutionary", "quick call"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.3, "framing": 0.25, "nextStep": 0.2 },
+          "moveMap": {
+            "asksQuestion": { "interestDelta": 24, "label": "Pain-focused framing" },
+            "pitchesTooEarly": { "interestDelta": -22, "label": "Feature-heavy pitch" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "I get 30 pitches a day. Why should I care about your onboarding tool?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Pain-First Observation",
+                  "text": "You shouldn't care about our tool—only that teams launching annual billing often lose 30% of trials before Day 3. Are new MetricPulse trials activating smoothly?",
+                  "interestDelta": 34,
+                  "heartCost": 0,
+                  "goodFlag": "Led with buyer pain",
+                  "coachTip": "Buyers ignore tools and pay attention to their own revenue leaks.",
+                  "buyerReply": "Okay, you caught me—Day-2 activation is actually our biggest headache right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Feature List Pitch",
+                  "text": "We have AI checklists, Slack alerts, custom webhooks, and 40+ templates built for SaaS founders!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Feature dump without pain",
+                  "coachTip": "Listing features before diagnosing pain makes you sound like spam.",
+                  "buyerReply": "Sounds like another dashboard I don't have time to configure."
+                },
+                {
+                  "id": "c",
+                  "label": "Generic ROI Claim",
+                  "text": "We help fast-growing startups 3x their MRR in 30 days guaranteed!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Unbelievable hype claim",
+                  "coachTip": "Founders tune out exaggerated '3x guaranteed' claims immediately.",
+                  "buyerReply": "Sure you do. Please take me off your list."
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": [
+              "Archived in 2 seconds—no clear pain point.",
+              "Skipped between meetings. Sounded like generic software hype.",
+              "Deleted unread—zero relevance to MetricPulse today.",
+              "Closed tab immediately. Features don't hook busy founders."
+            ],
+            "angry": [
+              "Stop pitching '3x guaranteed' claims to my inbox.",
+              "Way too pushy. Remove MetricPulse from your list.",
+              "Don't waste my time with unverified hype.",
+              "Hard pass. Zero understanding of how SaaS teams work."
+            ],
+            "opened": [
+              "Skimmed for 4 seconds—almost interesting, still felt like a pitch.",
+              "Opened on mobile, left unread because no specific pain stood out.",
+              "Read the first line, wasn't convinced you understand our bottleneck.",
+              "Peeked at it between standups—moved on."
+            ],
+            "replied": [
+              "Okay, you caught me—Day-2 activation is actually our biggest headache right now.",
+              "Fair point. Trials do stall around onboarding—what pattern are you seeing?",
+              "Good observation on annual billing. How are other 20-person teams fixing activation?",
+              "Alright, you didn't pitch features—what's your angle on Day-2 drop-off?"
+            ],
+            "booked": [
+              "Spot on—Day-2 activation is leaking MRR. Grab 10 mins on Thursday.",
+              "You nailed our exact pain. Let's review a quick teardown tomorrow at 11am.",
+              "Finally someone talking about the leak instead of features. Send a 12-min invite.",
+              "Yes—that's the exact metric on my board deck. Let's talk Thursday."
+            ]
+          },
+          "expertExample": {
+            "script": "You shouldn't care about our tool—only that teams launching annual billing lose ~30% of trials before Day 3. Are new MetricPulse trials activating smoothly?",
+            "improvements": [
+              "Disarms resistance by saying 'you shouldn't care about our tool'",
+              "Anchors to a specific MetricPulse trigger ('annual billing')",
+              "Ends with an easy binary diagnostic question"
+            ]
+          },
+          "coachTips": [
+            "Lead with the buyer's bleeding neck, never your feature list.",
+            "Specificity ('Day-2 trial drop-off') builds instant credibility."
+          ]
+        },
+        {
+          "id": "l1-c1-2",
+          "title": "Emotion Over Logic",
+          "type": "email",
+          "durationMin": 3,
+          "xp": 100,
+          "dealValue": 5400,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "avatarSeed": "buyer-maya",
+            "personality": "Risk-Averse Analytical",
+            "traits": ["Fears wasted spend", "Data-minded", "Protects team time"],
+            "startInterest": 44,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Write a concise email acknowledging Maya's fear of buying another unused tool.",
+          "context": "Maya bought a $2,000 video course last year and only 12% of her team finished it. She hates shelfware.",
+          "triggers": ["maya", "freightgrid", "completion", "unused", "shelfware", "training"],
+          "idealKeywords": ["completion", "5-minute", "practice", "team", "pilot"],
+          "badPhrases": ["hope this finds you well", "quick call", "synergy", "revolutionary", "best in class", "just following up", "pick your brain"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.3, "framing": 0.25, "nextStep": 0.2 },
+          "starterSubject": "question on freightgrid rep ramp",
+          "starterBody": "Maya — saw FreightGrid added 6 new ops reps this quarter. Most VPs tell us old video courses sit untouched after week one. Are your new reps getting enough live objection practice before calls?",
+          "presets": [
+            {
+              "label": "Risky Hype Blast",
+              "subject": "REVOLUTIONARY Best In Class Training!!",
+              "body": "Hope this finds you well! We are a best in class platform with revolutionary synergy. Can we book a quick call to pick your brain?"
+            },
+            {
+              "label": "Empathy + Shelfware Trigger",
+              "subject": "question on freightgrid rep ramp",
+              "body": "Maya — saw FreightGrid added 6 new ops reps this quarter. Most VPs tell us old video courses sit untouched after week one. Are your new reps getting enough live objection practice before calls?"
+            }
+          ],
+          "replyVariants": {
+            "ignored": [
+              "(Archived—didn't address why our team actually drops training tools.)",
+              "(Deleted. Looked like another generic training pitch.)",
+              "(Skipped—zero empathy for how busy ops teams operate.)",
+              "(Closed unread. Too much corporate fluff.)"
+            ],
+            "angry": [
+              "Please stop sending 'revolutionary synergy' blasts to ops leaders.",
+              "Hard pass. We don't take calls from spam sequences.",
+              "Unsubscribe. Nothing here respects our team's bandwidth.",
+              "Not interested—and 'pick your brain' emails get blocked here."
+            ],
+            "opened": [
+              "(Opened twice before team standup, left unanswered.)",
+              "(Skimmed the subject—curious, but email felt slightly vague.)",
+              "(Read quickly; needed a clearer low-risk next step.)",
+              "(Opened on desktop, paused, moved back to Jira.)"
+            ],
+            "replied": [
+              "Honestly, yes—our last video library had 12% completion. How is yours different?",
+              "Good timing. We're onboarding 6 reps and worried about them freezing on calls.",
+              "Fair point on untouched videos. What does a 5-minute drill actually look like?",
+              "You hit a real nerve—unused seats kill our budget. Keep going."
+            ],
+            "booked": [
+              "You named our exact fear—unused courses. Let's run 15 mins Thursday to see a live pilot.",
+              "Refreshingly practical. Put 12 minutes on Friday for me and our Sales Ops lead.",
+              "Yes—let's avoid another shelfware buy. Send a calendar slot for tomorrow morning.",
+              "Spot on. Book 15 mins this week and show me how you guarantee completion."
+            ]
+          },
+          "expertExample": {
+            "subject": "question on freightgrid rep ramp",
+            "body": "Maya — saw FreightGrid added 6 ops reps this quarter. Most VPs tell us long video courses sit untouched after week one. Are your reps getting enough live objection practice before calls?",
+            "improvements": [
+              "Names the hidden emotional fear ('courses sit untouched') before pitching",
+              "Uses a lowercase 5-word peer-style subject line",
+              "Buyer-focused ('your reps') and ends on 1 diagnostic question"
+            ]
+          },
+          "coachTips": [
+            "People buy with emotion (avoiding regret/shelfware) and justify with logic.",
+            "Lowercase 2–6 word subject lines outperform hype headlines."
+          ]
+        },
+        {
+          "id": "l1-c1-3",
+          "title": "BOSS: Decode the Guarded Buyer",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 4,
+          "xp": 160,
+          "dealValue": 9500,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "avatarSeed": "buyer-alex",
+            "personality": "Time-Poor Pragmatist",
+            "traits": ["Guards calendar", "Tests confidence", "Hates scripts"],
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Alex's 100% resistance across 3 rounds by uncovering his real decision trigger.",
+          "context": "Boss Battle: Alex replies to your outreach testing whether you're a script-reader or a real problem solver.",
+          "triggers": ["onboarding", "day 2", "trial", "teardown"],
+          "idealKeywords": ["why", "what", "which", "teardown", "drop-off", "fix"],
+          "badPhrases": ["quick call", "synergy", "brochure", "discount"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.25, "nextStep": 0.25 },
+          "moveMap": {
+            "asksQuestion": { "interestDelta": 22, "label": "Diagnostic question" },
+            "acknowledgesObjection": { "interestDelta": 14, "label": "Calm validation" },
+            "quantifiesPain": { "interestDelta": 20, "label": "Quantified leak" },
+            "proposesNextStep": { "interestDelta": 18, "label": "Earned micro-step" },
+            "pitchesTooEarly": { "interestDelta": -24, "label": "Premature pitch" },
+            "offersPDF": { "interestDelta": -28, "label": "Cold PDF dump" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Alright, I opened your email. Why shouldn't I just have my junior PM fix onboarding in-house?",
+              "branches": {
+                "positive": "Fair—our PM is buried shipping billing features for the next 6 weeks.",
+                "negative": "Yeah, we'll just handle it internally then."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Respect In-House + Test Bandwidth",
+                  "text": "If your PM has spare cycles this month, doing it in-house makes total sense. Are they free to focus on Day-2 drop-off right now, or buried in roadmap?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Disarmed in-house objection",
+                  "coachTip": "Never fight an 'in-house' objection—test whether they actually have bandwidth.",
+                  "buyerReply": "Touché—my PM is buried shipping billing features for the next 6 weeks."
+                },
+                {
+                  "id": "b",
+                  "label": "Bash In-House Teams",
+                  "text": "In-house PMs always mess up onboarding flows. You need external specialists like us!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Insulted his team",
+                  "coachTip": "Attacking his PM triggers immediate defensiveness.",
+                  "buyerReply": "My PM built the product that got us to $2M ARR. Good luck elsewhere."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Touché—my PM is buried shipping billing features for the next 6 weeks.",
+              "branches": {
+                "positive": "Wait—6 weeks of lost trials is around $12k MRR slipping away.",
+                "negative": "We can wait 6 weeks."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify the 6-Week Wait Cost",
+                  "text": "That's the catch—waiting 6 weeks while 20 trials/mo drop off at Day 2 costs real compounding MRR. Want a 2-min video showing the exact 3 fixes?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Quantified cost of inaction",
+                  "coachTip": "Cost of delay beats feature pitching every single time.",
+                  "buyerReply": "Yeah, waiting 6 weeks actually hurts. Send the 2-min video—can we review live?"
+                },
+                {
+                  "id": "b",
+                  "label": "Send Generic Brochure",
+                  "text": "No rush! Here's our 12-page PDF brochure whenever your PM has free time.",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Lost urgency with PDF",
+                  "coachTip": "Telling a founder 'no rush' kills deal momentum.",
+                  "buyerReply": "Cool, I'll check it in Q3."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Yeah, waiting 6 weeks actually hurts. Send the 2-min video—can we review live?",
+              "branches": {
+                "positive": "Booked! See you Thursday at 11am.",
+                "negative": "Just drop it in my inbox."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock 10-Min Thursday Review",
+                  "text": "Sending the video tonight—let's lock 10 mins Thursday at 11am so you can decide in real time if it's worth plugging in. Works?",
+                  "interestDelta": 20,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific Thursday slot",
+                  "coachTip": "BOSS DEFEATED! You turned skepticism into a booked meeting.",
+                  "buyerReply": "Works for me—send the Thursday 11am invite."
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Walked away.", "Closed the thread.", "Lost interest.", "Moved on."],
+            "angry": ["Don't insult my team.", "We're done here.", "Hard pass.", "Thread closed."],
+            "opened": ["Thinking it over.", "Not convinced yet.", "Needs sharper math.", "Still hesitant."],
+            "replied": ["You make a fair point.", "Keep going—what does that look like?", "Good question.", "Okay, I'm listening."],
+            "booked": ["Works for me—send the Thursday 11am invite.", "Booked! See you Thursday.", "Cleanest pitch all month—let's talk.", "Invite accepted!"]
+          },
+          "expertExample": {
+            "script": "1) Validate in-house + test PM bandwidth. 2) Quantify 6-week cost of inaction. 3) Offer 2-min teardown + lock 10-min Thursday review.",
+            "improvements": [
+              "Never argued against doing it in-house",
+              "Calculated the hidden cost of waiting 6 weeks",
+              "Locked a concrete 10-minute decision slot"
+            ]
+          },
+          "coachTips": [
+            "The real competitor is often 'wait 6 weeks', not another vendor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-1-2",
+      "title": "Chapter 2: ICP & Targeting",
+      "theme": "targeting",
+      "themeColor": "#84CC16",
+      "badgeName": "Laser Targeter",
+      "bossLessonId": "l1-c2-3",
+      "lessons": [
+        {
+          "id": "l1-c2-1",
+          "title": "Narrow vs. Broad ICP",
+          "type": "ads",
+          "durationMin": 3,
+          "xp": 110,
+          "dealValue": 4800,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "avatarSeed": "buyer-jordan",
+            "personality": "ROI-Obsessed Builder",
+            "traits": ["Loves data", "Hates wasted spend", "Fast tester"],
+            "startInterest": 45,
+            "mood": "Curious",
+            "patience": 3
+          },
+          "goal": "Pick the sharpest ICP audience + hook + offer to clear 3.0x ROAS on $1,000.",
+          "context": "Jordan refuses to burn budget on broad 'everyone' targeting. Prove niche ICP beats broad reach.",
+          "triggers": ["freelancers", "agency", "founders", "price"],
+          "idealKeywords": ["solo", "agency", "freeze", "price", "3-min"],
+          "badPhrases": ["everyone", "unlock potential", "book 45-min"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.25, "nextStep": 0.25 },
+          "adConfig": {
+            "audiences": [
+              { "id": "broad", "name": "Broad 'Business & Entrepreneurship'", "multiplier": 0.58, "note": "Cheap clicks, mostly tire-kickers." },
+              { "id": "niche", "name": "Solo Agency Founders & B2B Freelancers", "multiplier": 1.42, "note": "High buying intent and daily deal pain." }
+            ],
+            "headlines": [
+              { "id": "vague", "text": "\"Unlock Your Unlimited Business Potential\"", "ctrBoost": 0.65, "note": "Generic fluff scrolled past in 0.5s." },
+              { "id": "pain", "text": "\"Never Freeze When a Client Asks Your Price Again\"", "ctrBoost": 1.5, "note": "Sharp emotional moment every founder recognizes." }
+            ],
+            "offers": [
+              { "id": "demo", "text": "\"Book a 45-Min Discovery Call\"", "convBoost": 0.55, "note": "Too much friction for cold ad traffic." },
+              { "id": "sandbox", "text": "\"Play 1 Live Client Reply Sim Free (3 Min)\"", "convBoost": 1.5, "note": "Zero friction + instant product dopamine." }
+            ]
+          },
+          "replyVariants": {
+            "ignored": ["0.4% CTR—nobody stopped scrolling.", "Broad targeting burned $1,000 for 2 junk leads.", "Invisible in the feed.", "Zero urgency in that hook."],
+            "angry": ["Stop wasting ad budget on 'business potential' clichés!", "45-min cold demo walls kill ROAS.", "Killed the campaign at $400 spent.", "Way too generic."],
+            "opened": ["Decent clicks, weak landing conversion.", "CPL is still too high to scale.", "Almost hit breakeven—sharpen the offer.", "Close, but broad traffic diluted ROAS."],
+            "replied": ["Nice—CPL dropped under $20. Let's inspect conversion quality.", "Sharp ICP fit! Funnel is converting cleanly.", "Good hook resonance with founders.", "Strong micro-test—ready to scale slightly."],
+            "booked": ["4.1x ROAS on $1,000! Scaling this ICP funnel tomorrow.", "Cleanest CPL I've seen this quarter—let's double budget.", "Laser ICP + pain hook crushed it. Launching Monday.", "Sold on the numbers—4x+ ROAS locked."]
+          },
+          "expertExample": {
+            "script": "Audience: Solo Agency Founders + Hook: 'Never Freeze When a Client Asks Your Price Again' + CTA: 'Play 1 Live Sim Free' + 70/30 Budget Split.",
+            "improvements": [
+              "Tightly defined ICP multiplies lead quality",
+              "Pain-moment headline spikes CTR above 2.3%",
+              "Zero-friction interactive offer triples landing CVR"
+            ]
+          },
+          "coachTips": [
+            "When you target everyone, you convert no one.",
+            "Match cold traffic with a low-friction 3-minute win."
+          ]
+        },
+        {
+          "id": "l1-c2-2",
+          "title": "Finding the Decision-Maker",
+          "type": "call",
+          "durationMin": 3,
+          "xp": 110,
+          "dealValue": 6400,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "avatarSeed": "buyer-maya",
+            "personality": "Risk-Averse Analytical",
+            "traits": ["Protective of boss", "Process-oriented", "Detail-focused"],
+            "startInterest": 45,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Identify who truly owns rep ramp-up budget before pitching.",
+          "context": "You called FreightGrid's Ops Coordinator—discover if Maya (VP Ops) or the CFO owns the training line item.",
+          "triggers": ["who owns", "freightgrid", "ramp", "vp ops"],
+          "idealKeywords": ["who", "owns", "typically", "decision", "maya"],
+          "badPhrases": ["quick call", "pitch", "discount"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.25, "nextStep": 0.25 },
+          "moveMap": {
+            "asksQuestion": { "interestDelta": 24, "label": "Mapped buying committee" },
+            "acknowledgesObjection": { "interestDelta": 14, "label": "Respected role" },
+            "pitchesTooEarly": { "interestDelta": -22, "label": "Pitched wrong person" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Hi, I'm Maya's Ops Coordinator. She's in back-to-back reviews—can I help?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Map Ownership Politely",
+                  "text": "Appreciate your help! Quick question so I don't bother the wrong person—when FreightGrid ramps new reps, does Maya own training tools or does Sales Enablement?",
+                  "interestDelta": 26,
+                  "heartCost": 0,
+                  "goodFlag": "Mapped decision owner politely",
+                  "coachTip": "Coordinators love helping reps who respect internal lanes.",
+                  "buyerReply": "Maya owns rep ramp, though Finance signs off over $10k. Want me to pass a 2-line note to her?"
+                },
+                {
+                  "id": "b",
+                  "label": "Pitch Coordinator Hard",
+                  "text": "Awesome! Let me pitch you our 10-minute product overview so you can tell Maya to buy it!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Pitched non-buyer",
+                  "coachTip": "Never force a full pitch onto someone without budget authority.",
+                  "buyerReply": "I don't make buying decisions—please just send an email."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Maya owns rep ramp, though Finance signs off over $10k. Want me to pass a 2-line note to her?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Give Crisp 2-Line Note",
+                  "text": "Yes please! Just tell her: 'Saw you hired 6 reps—have a 5-min daily sim that cuts ramp lag without video shelfware.' When is best to follow up with her?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Armed internal champion",
+                  "coachTip": "Giving a clean 2-line blurb makes forwarding effortless.",
+                  "buyerReply": "Passing that to Maya right now—she checks messages at 4pm!"
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Lost at the gatekeeper.", "Didn't verify who owns budget.", "Pitched the wrong contact.", "Left no clear blurb."],
+            "angry": ["Don't bulldoze our coordinator.", "Wrong person—stop pushing.", "Hard pass.", "Not taking cold pitches."],
+            "opened": ["Coordinator took a message, might not reach Maya.", "Need clearer ICP context.", "Almost got through.", "Left a generic note."],
+            "replied": ["She's reviewing your note at 4pm.", "Maya owns ramp; Finance signs over $10k.", "Good question—let me connect you.", "Passing your 2-line note upstairs."],
+            "booked": ["Maya saw the note and wants 10 mins Thursday at 3pm!", "Passing you straight to Maya's calendar!", "Booked with VP Ops for Friday!", "Great call—Maya is expecting your invite."]
+          },
+          "expertExample": {
+            "script": "'So I don't bother the wrong person—when FreightGrid ramps new reps, does Maya own training tools or Sales Enablement?'",
+            "improvements": [
+              "Validates the coordinator's role instead of bypassing rudely",
+              "Uncovers both owner (Maya) and threshold ($10k Finance)"
+            ]
+          },
+          "coachTips": ["Always verify who owns the problem AND who signs the check."]
+        },
+        {
+          "id": "l1-c2-3",
+          "title": "BOSS: Narrow Down to Win",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 4,
+          "xp": 170,
+          "dealValue": 11000,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "avatarSeed": "buyer-jordan",
+            "personality": "ROI-Obsessed Builder",
+            "traits": ["Kills broad funnels", "Wants proof", "Fast decision"],
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Convince Jordan across 3 rounds to focus outreach on one laser-tight ICP.",
+          "context": "Boss Battle: Jordan wants to blast 10,000 generic leads. Stop him and prove why 200 targeted buyers convert 5x higher.",
+          "triggers": ["200", "niche", "trigger", "reply rate"],
+          "idealKeywords": ["trigger", "reply", "relevant", "200", "test"],
+          "badPhrases": ["blast", "volume", "everyone"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.25, "nextStep": 0.25 },
+          "moveMap": {
+            "asksQuestion": { "interestDelta": 22, "label": "Challenged spray-and-pray" },
+            "quantifiesPain": { "interestDelta": 22, "label": "Quantified domain burn" },
+            "proposesNextStep": { "interestDelta": 18, "label": "Proposed 200-lead A/B test" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Why spend time on 200 hand-picked founders when I can blast 10,000 emails tonight?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Expose Spam & Domain Burn Risk",
+                  "text": "10,000 generic blasts burn your sender domain in 48 hours and yield 0.2% replies. What happens if your primary domain lands in spam before Q2?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Exposed domain burn risk",
+                  "coachTip": "Founders fear burning their domain far more than spending an extra hour targeting.",
+                  "buyerReply": "Oof—good point. We already got flagged on a warmup domain last month."
+                },
+                {
+                  "id": "b",
+                  "label": "Agree With Volume Blast",
+                  "text": "Actually you're right—more volume always equals more deals! Just send 10,000!",
+                  "interestDelta": -25,
+                  "heartCost": 1,
+                  "badFlag": "Encouraged spam blast",
+                  "coachTip": "Spray-and-pray destroys deliverability and brand trust.",
+                  "buyerReply": "If I wanted spam advice I wouldn't need SellGym."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Oof—good point. We already got flagged on a warmup domain last month.",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Contrast 200 Trigger-Matched Leads",
+                  "text": "Compare that to 200 founders who just launched annual pricing—same 20 replies, zero spam flags, and 3x higher deal size. Ready to see the ICP filter?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Proved quality > quantity math",
+                  "coachTip": "Showed equal replies with 98% less domain risk!",
+                  "buyerReply": "20 warm replies from 200 targeted founders beats burning domains. Let's test it."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "20 warm replies from 200 targeted founders beats burning domains. Let's test it.",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock 200-Lead A/B Sprint",
+                  "text": "Let's build the 200-founder trigger list today and measure reply rate by Friday at 2pm. Deal?",
+                  "interestDelta": 20,
+                  "heartCost": 0,
+                  "goodFlag": "Locked Friday A/B sprint",
+                  "coachTip": "BOSS DEFEATED! ICP mastery unlocked.",
+                  "buyerReply": "Deal—see you Friday at 2pm with the numbers."
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Moved back to volume blasting.", "Unconvinced.", "Ignored.", "Skipped."],
+            "angry": ["Terrible advice—domains burned.", "Hard pass.", "Done here.", "Not helpful."],
+            "opened": ["Thinking about domain risk.", "Needs a clearer test plan.", "Almost there.", "Listening."],
+            "replied": ["Good point on spam flags.", "Show me the 200-lead math.", "Okay, I'm listening.", "Makes sense."],
+            "booked": ["Deal—see you Friday at 2pm with the numbers.", "200-lead sprint locked!", "Booked for Friday!", "Let's run it!"]
+          },
+          "expertExample": {
+            "script": "Expose domain burn risk -> Contrast 200 trigger-matched leads -> Lock Friday A/B benchmark.",
+            "improvements": ["Protected sender reputation", "Framed quality as higher ROI than spam volume"]
+          },
+          "coachTips": ["Tighter ICP = higher reply rates + safer domain health."]
+        }
+      ]
+    },
+    {
+      "id": "ch-1-3",
+      "title": "Chapter 3: Value Propositions",
+      "theme": "value",
+      "themeColor": "#F59E0B",
+      "badgeName": "Value Architect",
+      "bossLessonId": "l1-c3-3",
+      "lessons": [
+        {
+          "id": "l1-c3-1",
+          "title": "Fix the Vague Value Hook",
+          "type": "email",
+          "durationMin": 3,
+          "xp": 110,
+          "dealValue": 6000,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "avatarSeed": "buyer-alex",
+            "personality": "Time-Poor Pragmatist",
+            "traits": ["Hates buzzwords", "Wants concrete outcomes", "Scans in 3s"],
+            "startInterest": 44,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Replace buzzwords with a crisp '[Outcome] for [ICP] without [Pain]' value proposition.",
+          "context": "Alex deletes emails containing 'synergy', 'all-in-one', or 'empower'. Show specific value fast.",
+          "triggers": ["metricpulse", "day 2", "trials", "onboarding"],
+          "idealKeywords": ["without", "trials", "minutes", "onboarding", "metricpulse"],
+          "badPhrases": ["synergy", "revolutionary", "best in class", "hope this finds you well", "quick call", "empower"],
+          "scoringWeights": { "clarity": 0.35, "empathy": 0.2, "framing": 0.25, "nextStep": 0.2 },
+          "starterSubject": "metricpulse trial-to-paid idea",
+          "starterBody": "Alex — we help SaaS teams like MetricPulse turn Day-2 trial drop-offs into paid annual plans without adding engineering sprints. Worth seeing a 2-min teardown of your flow?",
+          "presets": [
+            {
+              "label": "Buzzword Soup",
+              "subject": "Empower MetricPulse Synergy",
+              "body": "Hope this finds you well! We empower best in class synergy to revolutionize your platform. Quick call?"
+            },
+            {
+              "label": "Outcome Without Pain",
+              "subject": "metricpulse trial-to-paid idea",
+              "body": "Alex — we help SaaS teams like MetricPulse turn Day-2 trial drop-offs into paid annual plans without adding engineering sprints. Worth seeing a 2-min teardown of your flow?"
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Deleted—too many buzzwords.", "Zero clear outcome in sentence one.", "Archived immediately.", "Looks like spam."],
+            "angry": ["'Empower synergy' makes my eyes bleed. Pass.", "Stop blasting buzzwords.", "Blocked.", "Hard pass."],
+            "opened": ["Opened once—hook was okay, ask felt fuzzy.", "Skimmed quickly; needs sharper specificity.", "Almost replied, got distracted.", "Interesting, not urgent yet."],
+            "replied": ["No engineering sprints catches my ear—how does it plug in?", "Send the 2-min teardown, I'll watch tonight.", "Nice concise pitch. What lift do 20-person teams see?", "Clean framing. Shoot over the Loom."],
+            "booked": ["No engineering work + higher annual conversion? Book 10 mins Thursday.", "Send the teardown and grab 15 mins tomorrow at 2pm.", "Sharpest value prop in my inbox today. Let's chat Friday.", "Sold on the 2-min look—calendar invite incoming."]
+          },
+          "expertExample": {
+            "subject": "metricpulse trial-to-paid idea",
+            "body": "Alex — we help SaaS teams like MetricPulse turn Day-2 trial drop-offs into paid annual plans without adding engineering sprints. Worth seeing a 2-min teardown of your flow?",
+            "improvements": [
+              "Follows the 'Outcome + Without Friction' formula",
+              "Removes every corporate buzzword",
+              "Low-friction 2-min teardown CTA"
+            ]
+          },
+          "coachTips": ["Formula: Help [ICP] achieve [Measurable Outcome] without [Biggest Objection]."]
+        },
+        {
+          "id": "l1-c3-2",
+          "title": "Pick the Stronger Offer",
+          "type": "pick",
+          "durationMin": 2,
+          "xp": 100,
+          "dealValue": 5500,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "avatarSeed": "buyer-jordan",
+            "personality": "ROI-Obsessed Builder",
+            "traits": ["Tests offers", "Hates friction", "Quant-minded"],
+            "startInterest": 46,
+            "mood": "Curious",
+            "patience": 3
+          },
+          "goal": "Select the value offer that eliminates buyer risk and maximizes conversions.",
+          "context": "Jordan is redesigning StackFlow's cold landing CTA. Which offer wins?",
+          "triggers": ["risk", "proof", "pilot"],
+          "idealKeywords": ["pilot", "teardown", "5-day", "free"],
+          "badPhrases": ["45-min call", "annual contract"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.3, "nextStep": 0.2 },
+          "moveMap": {
+            "proposesNextStep": { "interestDelta": 28, "label": "Zero-risk offer" },
+            "pitchesTooEarly": { "interestDelta": -24, "label": "High-friction ask" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Which offer should we put on our landing page and cold emails to convert skeptical founders?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Risk-Reversed Micro-Offer",
+                  "text": "\"Get a free 2-minute video audit of your signup funnel—keep the fixes even if we never work together.\"",
+                  "interestDelta": 34,
+                  "heartCost": 0,
+                  "goodFlag": "Zero-risk micro-offer",
+                  "coachTip": "Giving value upfront without strings attached triples reply rates.",
+                  "buyerReply": "Boom—'keep the fixes even if we never work together' removes 100% of buyer friction!"
+                },
+                {
+                  "id": "b",
+                  "label": "Heavy Commitment Ask",
+                  "text": "\"Schedule a 45-minute discovery & procurement alignment meeting.\"",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "High-friction cold ask",
+                  "coachTip": "Cold strangers won't commit 45 minutes before seeing proof.",
+                  "buyerReply": "45 minutes on a cold landing page? Conversion rate would tank below 0.3%."
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Too much friction.", "Nobody clicked.", "Skipped.", "Zero urgency."],
+            "angry": ["45-min cold walls kill growth.", "Hard pass.", "Unusable.", "Deleted."],
+            "opened": ["Viewed, bounced.", "Needs lower friction.", "Almost.", "Hesitated."],
+            "replied": ["Great low-risk framing.", "Smart—value upfront wins.", "Good instincts.", "Testing this today."],
+            "booked": ["Boom—that risk-reversed offer triples conversion! Shipping today.", "Booked 15 mins to implement this across our funnel!", "Love it—let's test it live!", "Sold!"]
+          },
+          "expertExample": {
+            "script": "'Get a free 2-minute video audit of your signup funnel—keep the fixes even if we never work together.'",
+            "improvements": ["Reverses 100% of buyer risk", "Delivers tangible value in 2 minutes"]
+          },
+          "coachTips": ["Great offers make saying 'yes' feel safer than saying 'no'."]
+        },
+        {
+          "id": "l1-c3-3",
+          "title": "LEVEL 1 BOSS: Pitch Without Fluff",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 220,
+          "dealValue": 15000,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "avatarSeed": "buyer-elena",
+            "personality": "High-Stakes Negotiator",
+            "traits": ["Executive-first", "ROI-driven", "Zero patience for fluff"],
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Pass Elena's Level 1 Final Boss across 3 crisp rounds to unlock Level 2 (Blue Belt)!",
+          "context": "Level 1 Final Boss: Elena gives you 1 shot to prove your value proposition ties to real revenue.",
+          "triggers": ["ramp", "quota", "payback", "pilot"],
+          "idealKeywords": ["ramp", "reps", "quota", "days", "pilot", "revenue"],
+          "badPhrases": ["synergy", "revolutionary", "discount", "hope this finds you well"],
+          "scoringWeights": { "clarity": 0.25, "empathy": 0.25, "framing": 0.25, "nextStep": 0.25 },
+          "moveMap": {
+            "asksQuestion": { "interestDelta": 20, "label": "Executive diagnosis" },
+            "quantifiesPain": { "interestDelta": 22, "label": "Quantified ROI" },
+            "proposesNextStep": { "interestDelta": 20, "label": "Clean pilot close" },
+            "pitchesTooEarly": { "interestDelta": -25, "label": "Fluffy executive pitch" }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Give me your 1-sentence value proposition for VeloceCloud—no buzzwords.",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Sharp Outcome - Without Pain",
+                  "text": "We cut new-rep ramp time by 30 days through daily 5-min objection sims—without pulling your managers off live deals.",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Zero-fluff executive value prop",
+                  "coachTip": "Specific metric (30 days) + zero manager overhead!",
+                  "buyerReply": "Clean. Right now new AEs take 4 months to hit quota. How do you prove 30-day savings?"
+                },
+                {
+                  "id": "b",
+                  "label": "Buzzword Salad",
+                  "text": "We empower best-in-class sales synergy to revolutionize your revenue enablement journey!",
+                  "interestDelta": -28,
+                  "heartCost": 1,
+                  "badFlag": "Executive buzzword failure",
+                  "coachTip": "CROs hang up on buzzword salads immediately.",
+                  "buyerReply": "That told me nothing. Meeting over."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Clean. Right now new AEs take 4 months to hit quota. How do you prove 30-day savings?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify + Propose Measurable Pilot",
+                  "text": "Two new AEs run 5-min daily sims for 14 days against a control cohort—we track first-meeting conversion and objection win rate side by side. Fair?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Controlled 14-day proof test",
+                  "coachTip": "A/B testing against a control group speaks a CRO's language.",
+                  "buyerReply": "I respect a controlled test. What do you need from me to kick off Monday?"
+                }
+              ]
+            },
+            {
+              "buyerMessage": "I respect a controlled test. What do you need from me to kick off Monday?",
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock 10-Min Kickoff + Cohort Names",
+                  "text": "Just 2 AE names and 10 minutes Friday at 9am to pick their top 3 objections. Should I send Friday's invite?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "LEVEL 1 BOSS CLEARED!",
+                  "coachTip": "LEVEL 1 COMPLETE! Welcome to Blue Belt!",
+                  "buyerReply": "Send Friday 9am—you earned Level 2."
+                }
+              ]
+            }
+          ],
+          "replyVariants": {
+            "ignored": ["Not executive-ready.", "Archived.", "Missed the mark.", "Too vague."],
+            "angry": ["Buzzwords waste CRO time. Over.", "Hard pass.", "Done.", "Unacceptable."],
+            "opened": ["Almost sharp enough.", "Needs harder numbers.", "Close.", "Keep tightening."],
+            "replied": ["Clean. Keep going.", "Respect the control group.", "Good framing.", "Listening."],
+            "booked": ["Send Friday 9am—you earned Level 2!", "Booked! Welcome to Blue Belt!", "Masterclass executive pitch!", "See you Friday!"]
+          },
+          "expertExample": {
+            "script": "1) 'Cut rep ramp 30 days via 5-min sims without pulling managers.' 2) 14-day control group test. 3) Lock 2 AE names + Friday 9am.",
+            "improvements": ["Zero buzzwords", "Controlled scientific pilot proof", "Frictionless next step"]
+          },
+          "coachTips": ["Executives buy measurable speed, lower risk, and zero manager drag."]
+        }
+      ]
+    }
+  ]
+}

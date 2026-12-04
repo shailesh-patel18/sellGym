@@ -1,0 +1,130 @@
+{
+  "Time-Poor Pragmatist": {
+    "ignored": [
+      "(Archived after 2 seconds — didn't finish the first line.)",
+      "(Deleted unread. Looks like every other cold blast in my inbox.)",
+      "(Marked as spam-adjacent. Zero relevance to what MetricPulse ships this week.)",
+      "(Swiped left while walking between meetings. Too much fluff.)"
+    ],
+    "angry": [
+      "Please take me off this sequence. This reads like an automated blast.",
+      "Not interested—and sending 'quick call' blasts wastes both our time.",
+      "Hard pass. Don't follow up on this thread.",
+      "Unsubscribe. If you're going to pitch, at least read what we actually build."
+    ],
+    "opened": [
+      "(Opened 2x on mobile at 9:14 AM, then closed without replying.)",
+      "(Skimmed for 6 seconds—paused on your question, but didn't feel urgent enough to answer.)",
+      "(Opened once on desktop, left unread to 'check later' and buried.)",
+      "(Read quickly between standups; CTA felt too vague to act on.)"
+    ],
+    "replied": [
+      "Fair question—our Day-2 trial drop-off is actually bugging me right now. What did you notice?",
+      "Timing is decent. We just shipped annual billing, so onboarding is top of mind. Keep it brief—what's your angle?",
+      "Interesting point on trials. Not ready for a 30-min call, though. Got a 2-sentence summary?",
+      "Okay, you caught my attention with the billing note. How are other 20-person teams fixing that?"
+    ],
+    "booked": [
+      "Spot on—that's the exact leak we're trying to plug this month. Send a 10-min slot for Thursday.",
+      "You actually did your homework. Let's do a quick 12-min teardown tomorrow at 11am.",
+      "Love how specific that is. Book 15 minutes on my calendar and show me the teardown.",
+      "Finally a cold email that gets to the point. Thursday 2pm works—send the invite."
+    ]
+  },
+  "Risk-Averse Analytical": {
+    "ignored": [
+      "(Archived—no concrete proof or specifics to justify a reply.)",
+      "(Skipped. Sounds like another hype vendor making unverified claims.)",
+      "(Closed without reply; didn't address execution risk.)",
+      "(Moved to archive—too generic for our operations team.)"
+    ],
+    "angry": [
+      "Please stop pitching unsubstantiated '3x' claims without knowing our ops.",
+      "Not a fit. Aggressive follow-ups won't change our budget freeze.",
+      "We do not take cold calls from vendors bashing alternatives. Remove us.",
+      "Hard pass. Zero understanding of how our compliance team works."
+    ],
+    "opened": [
+      "(Opened twice, forwarded internally? No—left sitting in inbox.)",
+      "(Read carefully, but missing clear data or pilot terms to move forward.)",
+      "(Checked your message before CFO review; not enough specifics to share upstairs.)",
+      "(Opened on laptop, hovered over the ask, then moved to another tab.)"
+    ],
+    "replied": [
+      "Appreciate the calm breakdown. We had low completion on our last training—how do you measure usage?",
+      "Interesting angle. My CFO is strict on new spend; what would a low-risk pilot look like?",
+      "Fair point on shelfware. Can you share one real metric from an ops team our size?",
+      "That makes more sense than a blanket pitch. Tell me more about the 5-day pilot."
+    ],
+    "booked": [
+      "That addresses our CFO's main concern cleanly. Let's schedule 15 minutes Friday to scope the pilot.",
+      "Solid business math and zero pressure. Send over a pilot invite for Tuesday morning.",
+      "Refreshingly honest. Put 15 minutes on my calendar with our Sales Ops lead.",
+      "You've earned a real look. Let's walk through the 4-rep pilot tomorrow at 10am."
+    ]
+  },
+  "ROI-Obsessed Builder": {
+    "ignored": [
+      "(Ignored—zero hook, zero numbers, zero curiosity.)",
+      "(Archived instantly. Looks like corporate brochure copy.)",
+      "(Skipped. Doesn't pass the 3-second scroll test.)",
+      "(Closed without reading past line one.)"
+    ],
+    "angry": [
+      "Stop sending buzzword soup. Nobody in growth clicks 'unlock potential'.",
+      "Way too high friction—I'm not booking a 45-min call just to see a product.",
+      "Instant mute. Don't waste ad spend or inbox space with vague claims.",
+      "Hard pass. Show me real metrics or move on."
+    ],
+    "opened": [
+      "(Opened once, skimmed the hook, didn't click through.)",
+      "(Peeked at the subject line and first sentence—needed a sharper pain hook.)",
+      "(Read quickly—interesting concept, weak call to action.)",
+      "(Opened twice, still debating if it's worth testing $1,000 on.)"
+    ],
+    "replied": [
+      "Decent hook. What's the typical CPL when targeting solo B2B founders?",
+      "Okay, the zero-friction interactive angle is smart. Walk me through the numbers.",
+      "I like that you called out a real moment instead of fluff. What conversion rate do you see?",
+      "Good instincts—narrow audience + sharp pain usually wins. What's the next test?"
+    ],
+    "booked": [
+      "3x+ ROAS math checks out. Let's spin up this test—send the link and calendar invite.",
+      "Cleanest funnel angle I've seen all week. Book 15 minutes today so we can launch.",
+      "Now THAT is how you hook a builder. Let's lock in a quick kickoff tomorrow.",
+      "Sold on the interactive approach. Put time on my calendar for 3pm."
+    ]
+  },
+  "High-Stakes Negotiator": {
+    "ignored": [
+      "(Archived—didn't tie to an executive revenue priority.)",
+      "(Skipped. Not strategic enough for CRO bandwidth.)",
+      "(Deleted—no clear business case for Finance.)",
+      "(Ignored—reads like a junior rep spray-and-pray.)"
+    ],
+    "angry": [
+      "Going around my team to email the CFO directly ends this evaluation immediately.",
+      "Never disrespect our internal process like that. We're out.",
+      "Unacceptable escalation. Consider this deal dead.",
+      "Do not contact our Finance team without my sign-off. Passing on this."
+    ],
+    "opened": [
+      "(Read on the flight, didn't see enough CFO-ready math to forward.)",
+      "(Opened twice before executive committee; lacked a clear payback number.)",
+      "(Skimmed quickly—helpful tone, but no concrete next step.)",
+      "(Opened, waiting for something crisp enough to put in front of Finance.)"
+    ],
+    "replied": [
+      "Good question—rep ramp speed is the #1 metric Finance is watching. Send that 3-bullet memo.",
+      "Appreciate you keeping me in the loop. What's the payback window on 6 reps?",
+      "Smart framing. Give me one clean ROI bullet I can drop into Friday's CFO prep.",
+      "Fair enough. If we can prove 30-day ramp savings, I'll bring Finance in."
+    ],
+    "booked": [
+      "That 3-to-1 payback math is CFO-ready. Put 10 minutes on Friday for me, you, and Finance.",
+      "Exactly what I needed to defend Q2 budget. Send the Friday joint invite.",
+      "Sharp executive alignment. Let's lock Friday at 10am with our VP Finance.",
+      "You made my internal sell effortless. Calendar invite sent—see you Friday."
+    ]
+  }
+}

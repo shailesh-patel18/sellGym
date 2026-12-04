@@ -1,0 +1,1882 @@
+{
+  "id": "lvl-4",
+  "number": 4,
+  "title": "Discovery",
+  "belt": "Purple Belt",
+  "rankUnlocked": "Outbound Specialist",
+  "xpThreshold": 1200,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 5: Objections I",
+  "chapters": [
+    {
+      "id": "ch-4-1",
+      "title": "Chapter 1: Opening the Call",
+      "theme": "call-open",
+      "themeColor": "#A855F7",
+      "badgeName": "Call Opener",
+      "bossLessonId": "l4-c1-3",
+      "lessons": [
+        {
+          "id": "l4-c1-1",
+          "title": "Opening the Call Drill 1",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 21300,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Opening the Call to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Opening the Call. Stakes are $21,300 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "call-open",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Opening the Call relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Opening the Call.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Opening the Call, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Opening the Call. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Opening the Call has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Opening the Call—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Opening the Call numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Opening the Call impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Opening the Call. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Opening the Call diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Opening the Call gap—what exact low-risk next step makes sense for NorthStar FinTech?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Opening the Call. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Opening the Call Playbook",
+            "belt": "Purple Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l4-c1-2",
+          "title": "Opening the Call Drill 2",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 21300,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Opening the Call to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Opening the Call. Stakes are $21,300 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "call-open",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Opening the Call relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Opening the Call.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Opening the Call, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Opening the Call. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Opening the Call has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Opening the Call—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Opening the Call numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Opening the Call impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Opening the Call. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Opening the Call diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Opening the Call gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Opening the Call. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Opening the Call Playbook",
+            "belt": "Purple Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l4-c1-3",
+          "title": "BOSS: Opening the Call",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 260,
+          "dealValue": 35145,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Alex Rivera's 100% resistance across 3 rounds on Opening the Call.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Opening the Call. Stakes are $35,145 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "call-open",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Opening the Call relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Opening the Call.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Opening the Call, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Opening the Call. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Opening the Call has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Opening the Call—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Opening the Call numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Opening the Call impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Opening the Call. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Opening the Call diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Opening the Call, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Opening the Call lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Opening the Call diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Opening the Call gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Opening the Call. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Opening the Call Boss",
+            "belt": "Purple Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-4-2",
+      "title": "Chapter 2: Asking Diagnostic Questions",
+      "theme": "diagnostic",
+      "themeColor": "#A855F7",
+      "badgeName": "SPIN Master",
+      "bossLessonId": "l4-c2-3",
+      "lessons": [
+        {
+          "id": "l4-c2-1",
+          "title": "Asking Diagnostic Questions Drill 1",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 23500,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Asking Diagnostic Questions to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Asking Diagnostic Questions. Stakes are $23,500 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "diagnostic",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Asking Diagnostic Questions relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Asking Diagnostic Questions.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking Diagnostic Questions, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking Diagnostic Questions. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking Diagnostic Questions has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking Diagnostic Questions—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking Diagnostic Questions numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Asking Diagnostic Questions impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking Diagnostic Questions. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Asking Diagnostic Questions gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Asking Diagnostic Questions. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking Diagnostic Questions Playbook",
+            "belt": "Purple Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l4-c2-2",
+          "title": "Asking Diagnostic Questions Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 23500,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Asking Diagnostic Questions to raise Alex Rivera's interest above 70%.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Asking Diagnostic Questions. Stakes are $23,500 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "diagnostic",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Asking Diagnostic Questions relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Asking Diagnostic Questions.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking Diagnostic Questions, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking Diagnostic Questions. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking Diagnostic Questions has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking Diagnostic Questions—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking Diagnostic Questions numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Asking Diagnostic Questions impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking Diagnostic Questions. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Asking Diagnostic Questions. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking Diagnostic Questions Playbook",
+            "belt": "Purple Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?"
+          }
+        },
+        {
+          "id": "l4-c2-3",
+          "title": "BOSS: Asking Diagnostic Questions",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 260,
+          "dealValue": 38775,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Maya Chen's 100% resistance across 3 rounds on Asking Diagnostic Questions.",
+          "context": "FreightGrid (VP of Operations) is evaluating Asking Diagnostic Questions. Stakes are $38,775 with patience level 3/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "diagnostic",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Asking Diagnostic Questions relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Asking Diagnostic Questions.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking Diagnostic Questions, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking Diagnostic Questions. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking Diagnostic Questions has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking Diagnostic Questions—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking Diagnostic Questions numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Asking Diagnostic Questions impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking Diagnostic Questions. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Asking Diagnostic Questions, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like FreightGrid usually lose 20–30% margin on Asking Diagnostic Questions lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Asking Diagnostic Questions gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Asking Diagnostic Questions. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking Diagnostic Questions Boss",
+            "belt": "Purple Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-4-3",
+      "title": "Chapter 3: Uncovering Hidden Pain",
+      "theme": "hidden-pain",
+      "themeColor": "#A855F7",
+      "badgeName": "Pain Detective",
+      "bossLessonId": "l4-c3-3",
+      "lessons": [
+        {
+          "id": "l4-c3-1",
+          "title": "Uncovering Hidden Pain Drill 1",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 25700,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Uncovering Hidden Pain to raise Alex Rivera's interest above 70%.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Uncovering Hidden Pain. Stakes are $25,700 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "hidden-pain",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Uncovering Hidden Pain relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Uncovering Hidden Pain.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Uncovering Hidden Pain, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Uncovering Hidden Pain. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Uncovering Hidden Pain has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Uncovering Hidden Pain—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Uncovering Hidden Pain numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Uncovering Hidden Pain impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Uncovering Hidden Pain. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Uncovering Hidden Pain gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Uncovering Hidden Pain. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Uncovering Hidden Pain Playbook",
+            "belt": "Purple Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l4-c3-2",
+          "title": "Uncovering Hidden Pain Drill 2",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 180,
+          "dealValue": 25700,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Uncovering Hidden Pain to raise Maya Chen's interest above 70%.",
+          "context": "FreightGrid (VP of Operations) is evaluating Uncovering Hidden Pain. Stakes are $25,700 with patience level 3/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "hidden-pain",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Uncovering Hidden Pain relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Uncovering Hidden Pain.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Uncovering Hidden Pain, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Uncovering Hidden Pain. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Uncovering Hidden Pain has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Uncovering Hidden Pain—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Uncovering Hidden Pain numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Uncovering Hidden Pain impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Uncovering Hidden Pain. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Uncovering Hidden Pain gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Uncovering Hidden Pain. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Uncovering Hidden Pain Playbook",
+            "belt": "Purple Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l4-c3-3",
+          "title": "BOSS: Uncovering Hidden Pain",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 260,
+          "dealValue": 42405,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Jordan Vance's 100% resistance across 3 rounds on Uncovering Hidden Pain.",
+          "context": "StackFlow (Growth Lead) is evaluating Uncovering Hidden Pain. Stakes are $42,405 with patience level 3/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "hidden-pain",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Uncovering Hidden Pain relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Uncovering Hidden Pain.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Uncovering Hidden Pain, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Uncovering Hidden Pain. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Uncovering Hidden Pain has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Uncovering Hidden Pain—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Uncovering Hidden Pain numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Uncovering Hidden Pain impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Uncovering Hidden Pain. Why should StackFlow prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts StackFlow's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Uncovering Hidden Pain, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts StackFlow's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like StackFlow usually lose 20–30% margin on Uncovering Hidden Pain lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Uncovering Hidden Pain gap—what exact low-risk next step makes sense for StackFlow?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
+                  "interestDelta": 24,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -24,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Jordan Vance's constraint. 2) Ask diagnostic question on Uncovering Hidden Pain. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Uncovering Hidden Pain Boss",
+            "belt": "Purple Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "id": "lvl-1",
+    "number": 1,
+    "title": "Foundations & Outbound Basics",
+    "belt": "White Belt",
+    "rankTitle": "Intern",
+    "xpThreshold": 0,
+    "isPremium": false,
+    "nextUnlockTeaser": "Unlock Level 2: Objection Defense & Discovery"
+  },
+  {
+    "id": "lvl-2",
+    "number": 2,
+    "title": "Objection Defense & Discovery",
+    "belt": "Blue Belt",
+    "rankTitle": "SDR",
+    "xpThreshold": 350,
+    "isPremium": false,
+    "nextUnlockTeaser": "Unlock Level 3: Discovery Pro & Live Call Control"
+  },
+  {
+    "id": "lvl-3",
+    "number": 3,
+    "title": "Discovery Pro & Multi-Thread Deals",
+    "belt": "Purple Belt",
+    "rankTitle": "Account Exec",
+    "xpThreshold": 900,
+    "isPremium": true,
+    "nextUnlockTeaser": "Unlock Level 4: High-Ticket Negotiation"
+  },
+  {
+    "id": "lvl-4",
+    "number": 4,
+    "title": "High-Ticket Negotiation",
+    "belt": "Brown Belt",
+    "rankTitle": "Closer",
+    "xpThreshold": 1800,
+    "isPremium": true,
+    "nextUnlockTeaser": "Unlock Level 5: Revenue Legend War Room"
+  },
+  {
+    "id": "lvl-5",
+    "number": 5,
+    "title": "Revenue Legend War Room",
+    "belt": "Black Belt",
+    "rankTitle": "Revenue Legend",
+    "xpThreshold": 4200,
+    "isPremium": true,
+    "nextUnlockTeaser": "All Campaign Zones Mastered"
+  }
+]

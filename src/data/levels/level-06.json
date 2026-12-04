@@ -1,0 +1,1686 @@
+{
+  "id": "lvl-6",
+  "number": 6,
+  "title": "Objections II",
+  "belt": "Brown Belt",
+  "rankUnlocked": "Senior AE",
+  "xpThreshold": 2300,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 7: Presenting & Closing",
+  "chapters": [
+    {
+      "id": "ch-6-1",
+      "title": "Chapter 1: \"Need to think about it\"",
+      "theme": "stall",
+      "themeColor": "#FB923C",
+      "badgeName": "Stall Breaker",
+      "bossLessonId": "l6-c1-3",
+      "lessons": [
+        {
+          "id": "l6-c1-1",
+          "title": "Need to think about it Drill 1",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 29700,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Need to think about it to raise Alex Rivera's interest above 70%.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Need to think about it. Stakes are $29,700 with patience level 2/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "stall",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Need to think about it relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Need to think about it.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Need to think about it, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Need to think about it. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Need to think about it has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Need to think about it—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Need to think about it numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Need to think about it impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Need to think about it. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Need to think about it diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Need to think about it conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Need to think about it gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Need to think about it. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Need to think about it Playbook",
+            "belt": "Brown Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l6-c1-2",
+          "title": "Need to think about it Drill 2",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 29700,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Need to think about it to raise Maya Chen's interest above 70%.",
+          "context": "FreightGrid (VP of Operations) is evaluating Need to think about it. Stakes are $29,700 with patience level 2/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "stall",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Need to think about it relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Need to think about it.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Need to think about it, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Need to think about it. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Need to think about it has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Need to think about it—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Need to think about it numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Need to think about it impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Need to think about it. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Need to think about it diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Need to think about it conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Need to think about it gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Need to think about it. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Need to think about it Playbook",
+            "belt": "Brown Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l6-c1-3",
+          "title": "BOSS: Need to think about it",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 300,
+          "dealValue": 49005,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Drain Jordan Vance's 100% resistance across 3 rounds on Need to think about it.",
+          "context": "StackFlow (Growth Lead) is evaluating Need to think about it. Stakes are $49,005 with patience level 2/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "stall",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Need to think about it relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Need to think about it.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Need to think about it, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Need to think about it. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Need to think about it has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Need to think about it—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Need to think about it numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Need to think about it impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Need to think about it. Why should StackFlow prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts StackFlow's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Need to think about it diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Need to think about it conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Need to think about it, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts StackFlow's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like StackFlow usually lose 20–30% margin on Need to think about it lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Need to think about it diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Need to think about it conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Need to think about it gap—what exact low-risk next step makes sense for StackFlow?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Jordan Vance's constraint. 2) Ask diagnostic question on Need to think about it. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Need to think about it Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Need to think about it pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-6-2",
+      "title": "Chapter 2: Ghosting & Follow-ups",
+      "theme": "followup",
+      "themeColor": "#FB923C",
+      "badgeName": "Thread Reviver",
+      "bossLessonId": "l6-c2-3",
+      "lessons": [
+        {
+          "id": "l6-c2-1",
+          "title": "Ghosting & Follow-ups Drill 1",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 31900,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Ghosting & Follow-ups to raise Maya Chen's interest above 70%.",
+          "context": "FreightGrid (VP of Operations) is evaluating Ghosting & Follow-ups. Stakes are $31,900 with patience level 2/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "followup",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Ghosting & Follow-ups relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Ghosting & Follow-ups.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ghosting & Follow-ups, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ghosting & Follow-ups. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ghosting & Follow-ups has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ghosting & Follow-ups—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ghosting & Follow-ups numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Ghosting & Follow-ups impact before asking for calendar time."
+          ],
+          "starterSubject": "freightgrid followup question",
+          "starterBody": "Maya — noticed FreightGrid is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "freightgrid followup question",
+              "body": "Maya — noticed FreightGrid is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "freightgrid followup question",
+            "body": "Maya — noticed FreightGrid is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions FreightGrid and Ghosting & Follow-ups directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ghosting & Follow-ups Email Play",
+            "belt": "Brown Belt",
+            "tag": "Cold Email",
+            "script": "Subject: freightgrid followup question\n\nMaya — noticed FreightGrid is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l6-c2-2",
+          "title": "Ghosting & Follow-ups Drill 2",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 31900,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Ghosting & Follow-ups to raise Jordan Vance's interest above 70%.",
+          "context": "StackFlow (Growth Lead) is evaluating Ghosting & Follow-ups. Stakes are $31,900 with patience level 2/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "followup",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Ghosting & Follow-ups relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Ghosting & Follow-ups.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ghosting & Follow-ups, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ghosting & Follow-ups. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ghosting & Follow-ups has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ghosting & Follow-ups—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ghosting & Follow-ups numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Ghosting & Follow-ups impact before asking for calendar time."
+          ],
+          "starterSubject": "stackflow followup question",
+          "starterBody": "Jordan — noticed StackFlow is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "stackflow followup question",
+              "body": "Jordan — noticed StackFlow is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "stackflow followup question",
+            "body": "Jordan — noticed StackFlow is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions StackFlow and Ghosting & Follow-ups directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ghosting & Follow-ups Email Play",
+            "belt": "Brown Belt",
+            "tag": "Cold Email",
+            "script": "Subject: stackflow followup question\n\nJordan — noticed StackFlow is scaling ghosting & follow-ups this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l6-c2-3",
+          "title": "BOSS: Ghosting & Follow-ups",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 300,
+          "dealValue": 52635,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Drain Elena Rostova's 100% resistance across 3 rounds on Ghosting & Follow-ups.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Ghosting & Follow-ups. Stakes are $52,635 with patience level 2/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "followup",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Ghosting & Follow-ups relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Ghosting & Follow-ups.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ghosting & Follow-ups, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ghosting & Follow-ups. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ghosting & Follow-ups has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ghosting & Follow-ups—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ghosting & Follow-ups numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Ghosting & Follow-ups impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Ghosting & Follow-ups. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Ghosting & Follow-ups pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Ghosting & Follow-ups diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Ghosting & Follow-ups conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Ghosting & Follow-ups, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like VeloceCloud usually lose 20–30% margin on Ghosting & Follow-ups lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Ghosting & Follow-ups diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Ghosting & Follow-ups conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Ghosting & Follow-ups gap—what exact low-risk next step makes sense for VeloceCloud?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on Ghosting & Follow-ups. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ghosting & Follow-ups Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Ghosting & Follow-ups pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-6-3",
+      "title": "Chapter 3: Skeptical CFO",
+      "theme": "cfo",
+      "themeColor": "#FB923C",
+      "badgeName": "CFO Whisperer",
+      "bossLessonId": "l6-c3-3",
+      "lessons": [
+        {
+          "id": "l6-c3-1",
+          "title": "Skeptical CFO Drill 1",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 34100,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 36,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Skeptical CFO to raise Jordan Vance's interest above 70%.",
+          "context": "StackFlow (Growth Lead) is evaluating Skeptical CFO. Stakes are $34,100 with patience level 2/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "cfo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Skeptical CFO relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Skeptical CFO.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Skeptical CFO, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Skeptical CFO. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Skeptical CFO has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Skeptical CFO—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Skeptical CFO numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Skeptical CFO impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Skeptical CFO. Why should StackFlow prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts StackFlow's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Skeptical CFO pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Skeptical CFO diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Skeptical CFO conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Skeptical CFO gap—what exact low-risk next step makes sense for StackFlow?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Jordan Vance's constraint. 2) Ask diagnostic question on Skeptical CFO. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Skeptical CFO Playbook",
+            "belt": "Brown Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Skeptical CFO pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l6-c3-2",
+          "title": "Skeptical CFO Drill 2",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 220,
+          "dealValue": 34100,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Skeptical CFO to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Skeptical CFO. Stakes are $34,100 with patience level 2/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "cfo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Skeptical CFO relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Skeptical CFO.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Skeptical CFO, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Skeptical CFO. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Skeptical CFO has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Skeptical CFO—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Skeptical CFO numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Skeptical CFO impact before asking for calendar time."
+          ],
+          "starterSubject": "velocecloud cfo question",
+          "starterBody": "Elena — noticed VeloceCloud is scaling skeptical cfo this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "velocecloud cfo question",
+              "body": "Elena — noticed VeloceCloud is scaling skeptical cfo this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "velocecloud cfo question",
+            "body": "Elena — noticed VeloceCloud is scaling skeptical cfo this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions VeloceCloud and Skeptical CFO directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Skeptical CFO Email Play",
+            "belt": "Brown Belt",
+            "tag": "Cold Email",
+            "script": "Subject: velocecloud cfo question\n\nElena — noticed VeloceCloud is scaling skeptical cfo this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l6-c3-3",
+          "title": "BOSS: Skeptical CFO",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 300,
+          "dealValue": 56265,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Drain Samira Patel's 100% resistance across 3 rounds on Skeptical CFO.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Skeptical CFO. Stakes are $56,265 with patience level 2/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "cfo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Skeptical CFO relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Skeptical CFO.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Skeptical CFO, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Skeptical CFO. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Skeptical CFO has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Skeptical CFO—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Skeptical CFO numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Skeptical CFO impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Skeptical CFO. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Skeptical CFO pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Skeptical CFO diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Skeptical CFO conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Skeptical CFO, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Skeptical CFO lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Skeptical CFO diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Skeptical CFO conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Skeptical CFO gap—what exact low-risk next step makes sense for NorthStar FinTech?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -26,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Skeptical CFO. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Skeptical CFO Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Skeptical CFO pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1640 @@
+{
+  "id": "lvl-9",
+  "number": 9,
+  "title": "Funnel & Growth",
+  "belt": "Black Belt",
+  "rankUnlocked": "VP Sales",
+  "xpThreshold": 4400,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 10: Black Belt",
+  "chapters": [
+    {
+      "id": "ch-9-1",
+      "title": "Chapter 1: Email Sequences",
+      "theme": "sequences",
+      "themeColor": "#84CC16",
+      "badgeName": "Sequence Architect",
+      "bossLessonId": "l9-c1-3",
+      "lessons": [
+        {
+          "id": "l9-c1-1",
+          "title": "Email Sequences Drill 1",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 42300,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 30,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Email Sequences to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Email Sequences. Stakes are $42,300 with patience level 1/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "sequences",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Email Sequences relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Email Sequences.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Email Sequences, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Email Sequences. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Email Sequences has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Email Sequences—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Email Sequences numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Email Sequences impact before asking for calendar time."
+          ],
+          "starterSubject": "velocecloud sequences question",
+          "starterBody": "Elena — noticed VeloceCloud is scaling email sequences this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "velocecloud sequences question",
+              "body": "Elena — noticed VeloceCloud is scaling email sequences this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "velocecloud sequences question",
+            "body": "Elena — noticed VeloceCloud is scaling email sequences this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions VeloceCloud and Email Sequences directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Email Sequences Email Play",
+            "belt": "Black Belt",
+            "tag": "Cold Email",
+            "script": "Subject: velocecloud sequences question\n\nElena — noticed VeloceCloud is scaling email sequences this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l9-c1-2",
+          "title": "Email Sequences Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 42300,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 28,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Email Sequences to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Email Sequences. Stakes are $42,300 with patience level 1/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "sequences",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Email Sequences relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Email Sequences.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Email Sequences, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Email Sequences. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Email Sequences has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Email Sequences—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Email Sequences numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Email Sequences impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Email Sequences. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Email Sequences. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Email Sequences Playbook",
+            "belt": "Black Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?"
+          }
+        },
+        {
+          "id": "l9-c1-3",
+          "title": "BOSS: Email Sequences",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 360,
+          "dealValue": 69795,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 26,
+            "mood": "Annoyed",
+            "patience": 1
+          },
+          "goal": "Drain Liam O'Connor's 100% resistance across 3 rounds on Email Sequences.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Email Sequences. Stakes are $69,795 with patience level 1/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "sequences",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Email Sequences relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Email Sequences.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Email Sequences, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Email Sequences. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Email Sequences has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Email Sequences—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Email Sequences numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Email Sequences impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Email Sequences. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Email Sequences pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Email Sequences diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Email Sequences conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Email Sequences, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Email Sequences lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Email Sequences diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Email Sequences conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Email Sequences gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Email Sequences. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Email Sequences Boss",
+            "belt": "Black Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Email Sequences pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-9-2",
+      "title": "Chapter 2: Funnel Conversion Fixes",
+      "theme": "funnel-fix",
+      "themeColor": "#84CC16",
+      "badgeName": "Leak Fixer",
+      "bossLessonId": "l9-c2-3",
+      "lessons": [
+        {
+          "id": "l9-c2-1",
+          "title": "Funnel Conversion Fixes Drill 1",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 44500,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 30,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Funnel Conversion Fixes to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Funnel Conversion Fixes. Stakes are $44,500 with patience level 1/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "funnel-fix",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Funnel Conversion Fixes relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Funnel Conversion Fixes.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Funnel Conversion Fixes, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Funnel Conversion Fixes. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Funnel Conversion Fixes has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Funnel Conversion Fixes—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Funnel Conversion Fixes numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Funnel Conversion Fixes impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted Head of Procurements at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen Funnel Conversion Fixes Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix Funnel Conversion Fixes Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive Funnel Conversion Fixes Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted Head of Procurements + Pain Hook ('Fix Funnel Conversion Fixes Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Funnel Conversion Fixes High-ROAS Funnel",
+            "belt": "Black Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted Head of Procurements | Hook: Fix Funnel Conversion Fixes Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l9-c2-2",
+          "title": "Funnel Conversion Fixes Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 44500,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 28,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Funnel Conversion Fixes to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Funnel Conversion Fixes. Stakes are $44,500 with patience level 1/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "funnel-fix",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Funnel Conversion Fixes relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Funnel Conversion Fixes.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Funnel Conversion Fixes, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Funnel Conversion Fixes. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Funnel Conversion Fixes has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Funnel Conversion Fixes—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Funnel Conversion Fixes numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Funnel Conversion Fixes impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Funnel Conversion Fixes. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Funnel Conversion Fixes. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Funnel Conversion Fixes Playbook",
+            "belt": "Black Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?"
+          }
+        },
+        {
+          "id": "l9-c2-3",
+          "title": "BOSS: Funnel Conversion Fixes",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 360,
+          "dealValue": 73425,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 26,
+            "mood": "Annoyed",
+            "patience": 1
+          },
+          "goal": "Drain Alex Rivera's 100% resistance across 3 rounds on Funnel Conversion Fixes.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Funnel Conversion Fixes. Stakes are $73,425 with patience level 1/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "funnel-fix",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Funnel Conversion Fixes relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Funnel Conversion Fixes.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Funnel Conversion Fixes, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Funnel Conversion Fixes. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Funnel Conversion Fixes has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Funnel Conversion Fixes—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Funnel Conversion Fixes numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Funnel Conversion Fixes impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Funnel Conversion Fixes. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Funnel Conversion Fixes pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Funnel Conversion Fixes diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Funnel Conversion Fixes conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Funnel Conversion Fixes, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Funnel Conversion Fixes lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Funnel Conversion Fixes diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Funnel Conversion Fixes conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Funnel Conversion Fixes gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Funnel Conversion Fixes. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Funnel Conversion Fixes Boss",
+            "belt": "Black Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Funnel Conversion Fixes pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-9-3",
+      "title": "Chapter 3: Scaling Ad Spend",
+      "theme": "scale-ads",
+      "themeColor": "#84CC16",
+      "badgeName": "Growth Scaler",
+      "bossLessonId": "l9-c3-3",
+      "lessons": [
+        {
+          "id": "l9-c3-1",
+          "title": "Scaling Ad Spend Drill 1",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 46700,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 30,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Scaling Ad Spend to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Scaling Ad Spend. Stakes are $46,700 with patience level 1/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "scale-ads",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Scaling Ad Spend relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Scaling Ad Spend.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Scaling Ad Spend, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Scaling Ad Spend. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Scaling Ad Spend has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Scaling Ad Spend—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Scaling Ad Spend numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Scaling Ad Spend impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted VP of Saless at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen Scaling Ad Spend Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix Scaling Ad Spend Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive Scaling Ad Spend Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted VP of Saless + Pain Hook ('Fix Scaling Ad Spend Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Scaling Ad Spend High-ROAS Funnel",
+            "belt": "Black Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted VP of Saless | Hook: Fix Scaling Ad Spend Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l9-c3-2",
+          "title": "Scaling Ad Spend Drill 2",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 280,
+          "dealValue": 46700,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 28,
+            "mood": "Skeptical",
+            "patience": 1
+          },
+          "goal": "Master Scaling Ad Spend to raise Alex Rivera's interest above 70%.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Scaling Ad Spend. Stakes are $46,700 with patience level 1/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "scale-ads",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Scaling Ad Spend relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Scaling Ad Spend.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Scaling Ad Spend, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Scaling Ad Spend. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Scaling Ad Spend has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Scaling Ad Spend—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Scaling Ad Spend numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Scaling Ad Spend impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted Founder & CEOs at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen Scaling Ad Spend Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix Scaling Ad Spend Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive Scaling Ad Spend Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted Founder & CEOs + Pain Hook ('Fix Scaling Ad Spend Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Scaling Ad Spend High-ROAS Funnel",
+            "belt": "Black Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted Founder & CEOs | Hook: Fix Scaling Ad Spend Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l9-c3-3",
+          "title": "BOSS: Scaling Ad Spend",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 360,
+          "dealValue": 77055,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 26,
+            "mood": "Annoyed",
+            "patience": 1
+          },
+          "goal": "Drain Maya Chen's 100% resistance across 3 rounds on Scaling Ad Spend.",
+          "context": "FreightGrid (VP of Operations) is evaluating Scaling Ad Spend. Stakes are $77,055 with patience level 1/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "scale-ads",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Scaling Ad Spend relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Scaling Ad Spend.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Scaling Ad Spend, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Scaling Ad Spend. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Scaling Ad Spend has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Scaling Ad Spend—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Scaling Ad Spend numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Scaling Ad Spend impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Scaling Ad Spend. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Scaling Ad Spend pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Scaling Ad Spend diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Scaling Ad Spend conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Scaling Ad Spend, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like FreightGrid usually lose 20–30% margin on Scaling Ad Spend lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Scaling Ad Spend diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Scaling Ad Spend conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Scaling Ad Spend gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 22,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -29,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Scaling Ad Spend. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Scaling Ad Spend Boss",
+            "belt": "Black Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Scaling Ad Spend pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

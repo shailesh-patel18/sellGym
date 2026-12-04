@@ -1,0 +1,1807 @@
+{
+  "id": "lvl-7",
+  "number": 7,
+  "title": "Presenting & Closing",
+  "belt": "Brown Belt",
+  "rankUnlocked": "Closer",
+  "xpThreshold": 2950,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 8: Negotiation",
+  "chapters": [
+    {
+      "id": "ch-7-1",
+      "title": "Chapter 1: Demo Storytelling",
+      "theme": "demo",
+      "themeColor": "#22D3EE",
+      "badgeName": "Demo Storyteller",
+      "bossLessonId": "l7-c1-3",
+      "lessons": [
+        {
+          "id": "l7-c1-1",
+          "title": "Demo Storytelling Drill 1",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 33900,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Demo Storytelling to raise Maya Chen's interest above 70%.",
+          "context": "FreightGrid (VP of Operations) is evaluating Demo Storytelling. Stakes are $33,900 with patience level 2/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "demo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Demo Storytelling relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Demo Storytelling.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Demo Storytelling, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Demo Storytelling. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Demo Storytelling has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Demo Storytelling—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Demo Storytelling numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Demo Storytelling impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Demo Storytelling. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Demo Storytelling diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Demo Storytelling gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Demo Storytelling. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Demo Storytelling Playbook",
+            "belt": "Brown Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l7-c1-2",
+          "title": "Demo Storytelling Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 33900,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Demo Storytelling to raise Jordan Vance's interest above 70%.",
+          "context": "StackFlow (Growth Lead) is evaluating Demo Storytelling. Stakes are $33,900 with patience level 2/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "demo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Demo Storytelling relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Demo Storytelling.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Demo Storytelling, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Demo Storytelling. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Demo Storytelling has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Demo Storytelling—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Demo Storytelling numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Demo Storytelling impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Demo Storytelling. Why should StackFlow prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Jordan Vance's constraint. 2) Ask diagnostic question on Demo Storytelling. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Demo Storytelling Playbook",
+            "belt": "Brown Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?"
+          }
+        },
+        {
+          "id": "l7-c1-3",
+          "title": "BOSS: Demo Storytelling",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 320,
+          "dealValue": 55935,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 30,
+            "mood": "Annoyed",
+            "patience": 2
+          },
+          "goal": "Drain Elena Rostova's 100% resistance across 3 rounds on Demo Storytelling.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Demo Storytelling. Stakes are $55,935 with patience level 2/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "demo",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Demo Storytelling relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Demo Storytelling.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Demo Storytelling, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Demo Storytelling. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Demo Storytelling has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Demo Storytelling—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Demo Storytelling numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Demo Storytelling impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Demo Storytelling. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Demo Storytelling diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Demo Storytelling, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like VeloceCloud usually lose 20–30% margin on Demo Storytelling lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Demo Storytelling diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Demo Storytelling gap—what exact low-risk next step makes sense for VeloceCloud?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on Demo Storytelling. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Demo Storytelling Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-7-2",
+      "title": "Chapter 2: Proposal & Pricing Framing",
+      "theme": "proposal",
+      "themeColor": "#22D3EE",
+      "badgeName": "Price Framer",
+      "bossLessonId": "l7-c2-3",
+      "lessons": [
+        {
+          "id": "l7-c2-1",
+          "title": "Proposal & Pricing Framing Drill 1",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 36100,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Proposal & Pricing Framing to raise Jordan Vance's interest above 70%.",
+          "context": "StackFlow (Growth Lead) is evaluating Proposal & Pricing Framing. Stakes are $36,100 with patience level 2/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "proposal",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Proposal & Pricing Framing relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Proposal & Pricing Framing.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Proposal & Pricing Framing, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Proposal & Pricing Framing. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Proposal & Pricing Framing has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Proposal & Pricing Framing—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Proposal & Pricing Framing numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Proposal & Pricing Framing impact before asking for calendar time."
+          ],
+          "starterSubject": "stackflow proposal question",
+          "starterBody": "Jordan — noticed StackFlow is scaling proposal & pricing framing this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "stackflow proposal question",
+              "body": "Jordan — noticed StackFlow is scaling proposal & pricing framing this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "stackflow proposal question",
+            "body": "Jordan — noticed StackFlow is scaling proposal & pricing framing this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions StackFlow and Proposal & Pricing Framing directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Proposal & Pricing Framing Email Play",
+            "belt": "Brown Belt",
+            "tag": "Cold Email",
+            "script": "Subject: stackflow proposal question\n\nJordan — noticed StackFlow is scaling proposal & pricing framing this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l7-c2-2",
+          "title": "Proposal & Pricing Framing Drill 2",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 36100,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Proposal & Pricing Framing to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Proposal & Pricing Framing. Stakes are $36,100 with patience level 2/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "proposal",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Proposal & Pricing Framing relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Proposal & Pricing Framing.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Proposal & Pricing Framing, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Proposal & Pricing Framing. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Proposal & Pricing Framing has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Proposal & Pricing Framing—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Proposal & Pricing Framing numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Proposal & Pricing Framing impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Proposal & Pricing Framing. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Proposal & Pricing Framing gap—what exact low-risk next step makes sense for VeloceCloud?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on Proposal & Pricing Framing. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Proposal & Pricing Framing Playbook",
+            "belt": "Brown Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l7-c2-3",
+          "title": "BOSS: Proposal & Pricing Framing",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 320,
+          "dealValue": 59565,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 30,
+            "mood": "Annoyed",
+            "patience": 2
+          },
+          "goal": "Drain Samira Patel's 100% resistance across 3 rounds on Proposal & Pricing Framing.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Proposal & Pricing Framing. Stakes are $59,565 with patience level 2/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "proposal",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Proposal & Pricing Framing relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Proposal & Pricing Framing.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Proposal & Pricing Framing, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Proposal & Pricing Framing. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Proposal & Pricing Framing has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Proposal & Pricing Framing—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Proposal & Pricing Framing numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Proposal & Pricing Framing impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Proposal & Pricing Framing. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Proposal & Pricing Framing, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Proposal & Pricing Framing lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Proposal & Pricing Framing gap—what exact low-risk next step makes sense for NorthStar FinTech?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Proposal & Pricing Framing. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Proposal & Pricing Framing Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-7-3",
+      "title": "Chapter 3: Asking for the Close",
+      "theme": "closing",
+      "themeColor": "#22D3EE",
+      "badgeName": "Deal Closer",
+      "bossLessonId": "l7-c3-3",
+      "lessons": [
+        {
+          "id": "l7-c3-1",
+          "title": "Asking for the Close Drill 1",
+          "type": "call",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 38300,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 34,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Asking for the Close to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Asking for the Close. Stakes are $38,300 with patience level 2/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "closing",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Asking for the Close relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Asking for the Close.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking for the Close, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking for the Close. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking for the Close has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking for the Close—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking for the Close numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Asking for the Close impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking for the Close. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking for the Close diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Asking for the Close gap—what exact low-risk next step makes sense for VeloceCloud?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on Asking for the Close. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking for the Close Playbook",
+            "belt": "Brown Belt",
+            "tag": "Call",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l7-c3-2",
+          "title": "Asking for the Close Drill 2",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 240,
+          "dealValue": 38300,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 32,
+            "mood": "Skeptical",
+            "patience": 2
+          },
+          "goal": "Master Asking for the Close to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Asking for the Close. Stakes are $38,300 with patience level 2/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "closing",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Asking for the Close relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Asking for the Close.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking for the Close, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking for the Close. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking for the Close has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking for the Close—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking for the Close numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Asking for the Close impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking for the Close. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking for the Close diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Asking for the Close gap—what exact low-risk next step makes sense for NorthStar FinTech?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Asking for the Close. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking for the Close Playbook",
+            "belt": "Brown Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l7-c3-3",
+          "title": "BOSS: Asking for the Close",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 320,
+          "dealValue": 63195,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 30,
+            "mood": "Annoyed",
+            "patience": 2
+          },
+          "goal": "Drain Liam O'Connor's 100% resistance across 3 rounds on Asking for the Close.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Asking for the Close. Stakes are $63,195 with patience level 2/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "closing",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Asking for the Close relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Asking for the Close.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Asking for the Close, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Asking for the Close. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Asking for the Close has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Asking for the Close—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Asking for the Close numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Asking for the Close impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Asking for the Close. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking for the Close diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Asking for the Close, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Asking for the Close lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Asking for the Close diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Asking for the Close gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 23,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -27,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Asking for the Close. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Asking for the Close Boss",
+            "belt": "Brown Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

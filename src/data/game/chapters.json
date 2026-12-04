@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ch-1",
+    "levelId": "lvl-1",
+    "order": 1,
+    "title": "Zone 1: Break Through the Inbox",
+    "subtitle": "Earn replies from busy founders without sounding like spam.",
+    "themeColor": "#22D3EE",
+    "badgeName": "Inbox Breacher"
+  },
+  {
+    "id": "ch-2",
+    "levelId": "lvl-1",
+    "order": 2,
+    "title": "Zone 2: Growth & Funnel Lab",
+    "subtitle": "Turn $1,000 ad spend and live calls into qualified pipeline.",
+    "themeColor": "#84CC16",
+    "badgeName": "Funnel Architect"
+  },
+  {
+    "id": "ch-3",
+    "levelId": "lvl-2",
+    "order": 1,
+    "title": "Zone 3: Price & Stalls Arena",
+    "subtitle": "Defend value against '30% cheaper' competitors.",
+    "themeColor": "#F59E0B",
+    "badgeName": "Price Defender"
+  },
+  {
+    "id": "ch-4",
+    "levelId": "lvl-3",
+    "order": 1,
+    "title": "Zone 4: Executive Discovery",
+    "subtitle": "Navigate multi-stakeholder CFO reviews cleanly.",
+    "themeColor": "#A855F7",
+    "badgeName": "Discovery Pro"
+  },
+  {
+    "id": "ch-5",
+    "levelId": "lvl-4",
+    "order": 1,
+    "title": "Zone 5: High-Ticket Redlines",
+    "subtitle": "Close $75k+ contracts under deadline pressure.",
+    "themeColor": "#EF4444",
+    "badgeName": "Contract Closer"
+  },
+  {
+    "id": "ch-6",
+    "levelId": "lvl-5",
+    "order": 1,
+    "title": "Zone 6: Enterprise War Room",
+    "subtitle": "Expand six-figure accounts across leadership.",
+    "themeColor": "#84CC16",
+    "badgeName": "Revenue Legend"
+  }
+]

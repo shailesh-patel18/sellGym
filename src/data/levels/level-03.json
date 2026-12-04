@@ -1,0 +1,1715 @@
+{
+  "id": "lvl-3",
+  "number": 3,
+  "title": "Attention & Marketing",
+  "belt": "Blue Belt",
+  "rankUnlocked": "SDR",
+  "xpThreshold": 750,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 4: Discovery",
+  "chapters": [
+    {
+      "id": "ch-3-1",
+      "title": "Chapter 1: Ad Hook Arena",
+      "theme": "ad-hooks",
+      "themeColor": "#84CC16",
+      "badgeName": "Scroll Stopper",
+      "bossLessonId": "l3-c1-3",
+      "lessons": [
+        {
+          "id": "l3-c1-1",
+          "title": "Ad Hook Arena Drill 1",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 17100,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Ad Hook Arena to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Ad Hook Arena. Stakes are $17,100 with patience level 3/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "ad-hooks",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Ad Hook Arena relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Ad Hook Arena.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ad Hook Arena, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ad Hook Arena. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ad Hook Arena has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ad Hook Arena—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ad Hook Arena numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Ad Hook Arena impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Ad Hook Arena. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on Ad Hook Arena. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ad Hook Arena Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?"
+          }
+        },
+        {
+          "id": "l3-c1-2",
+          "title": "Ad Hook Arena Drill 2",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 17100,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Ad Hook Arena to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Ad Hook Arena. Stakes are $17,100 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "ad-hooks",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Ad Hook Arena relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Ad Hook Arena.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ad Hook Arena, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ad Hook Arena. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ad Hook Arena has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ad Hook Arena—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ad Hook Arena numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Ad Hook Arena impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted Head of Procurements at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen Ad Hook Arena Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix Ad Hook Arena Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive Ad Hook Arena Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted Head of Procurements + Pain Hook ('Fix Ad Hook Arena Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ad Hook Arena High-ROAS Funnel",
+            "belt": "Blue Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted Head of Procurements | Hook: Fix Ad Hook Arena Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l3-c1-3",
+          "title": "BOSS: Ad Hook Arena",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 240,
+          "dealValue": 28215,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Liam O'Connor's 100% resistance across 3 rounds on Ad Hook Arena.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Ad Hook Arena. Stakes are $28,215 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "ad-hooks",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Ad Hook Arena relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Ad Hook Arena.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Ad Hook Arena, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Ad Hook Arena. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Ad Hook Arena has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Ad Hook Arena—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Ad Hook Arena numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Ad Hook Arena impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Ad Hook Arena. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Ad Hook Arena pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Ad Hook Arena diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Ad Hook Arena conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Ad Hook Arena, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Ad Hook Arena lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Ad Hook Arena diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Ad Hook Arena conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Ad Hook Arena gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Ad Hook Arena. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Ad Hook Arena Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Ad Hook Arena pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-3-2",
+      "title": "Chapter 2: $1,000 Ad Budget Sandbox",
+      "theme": "ad-budget",
+      "themeColor": "#84CC16",
+      "badgeName": "ROAS Scientist",
+      "bossLessonId": "l3-c2-3",
+      "lessons": [
+        {
+          "id": "l3-c2-1",
+          "title": "$1,000 Ad Budget Sandbox Drill 1",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 19300,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master $1,000 Ad Budget Sandbox to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating $1,000 Ad Budget Sandbox. Stakes are $19,300 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "ad-budget",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero $1,000 Ad Budget Sandbox relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on $1,000 Ad Budget Sandbox.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on $1,000 Ad Budget Sandbox, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on $1,000 Ad Budget Sandbox. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—$1,000 Ad Budget Sandbox has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding $1,000 Ad Budget Sandbox—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the $1,000 Ad Budget Sandbox numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose $1,000 Ad Budget Sandbox impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted Head of Procurements at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen $1,000 Ad Budget Sandbox Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix $1,000 Ad Budget Sandbox Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive $1,000 Ad Budget Sandbox Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted Head of Procurements + Pain Hook ('Fix $1,000 Ad Budget Sandbox Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "$1,000 Ad Budget Sandbox High-ROAS Funnel",
+            "belt": "Blue Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted Head of Procurements | Hook: Fix $1,000 Ad Budget Sandbox Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l3-c2-2",
+          "title": "$1,000 Ad Budget Sandbox Drill 2",
+          "type": "ads",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 19300,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master $1,000 Ad Budget Sandbox to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating $1,000 Ad Budget Sandbox. Stakes are $19,300 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "ad-budget",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero $1,000 Ad Budget Sandbox relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on $1,000 Ad Budget Sandbox.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on $1,000 Ad Budget Sandbox, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on $1,000 Ad Budget Sandbox. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—$1,000 Ad Budget Sandbox has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding $1,000 Ad Budget Sandbox—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the $1,000 Ad Budget Sandbox numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose $1,000 Ad Budget Sandbox impact before asking for calendar time."
+          ],
+          "adConfig": {
+            "audiences": [
+              {
+                "id": "broad",
+                "name": "Broad \"All Businesses & Startups\"",
+                "multiplier": 0.58,
+                "note": "Low intent clicks dilute CPL."
+              },
+              {
+                "id": "niche",
+                "name": "Targeted VP of Saless at 10–100p SaaS",
+                "multiplier": 1.44,
+                "note": "High urgency ICP fit."
+              }
+            ],
+            "headlines": [
+              {
+                "id": "vague",
+                "text": "\"Unlock Next-Gen $1,000 Ad Budget Sandbox Synergy\"",
+                "ctrBoost": 0.62,
+                "note": "Buzzwords ignored in feed."
+              },
+              {
+                "id": "pain",
+                "text": "\"Fix $1,000 Ad Budget Sandbox Leaks Before Losing Another Deal\"",
+                "ctrBoost": 1.52,
+                "note": "Stops target buyers mid-scroll."
+              }
+            ],
+            "offers": [
+              {
+                "id": "demo",
+                "text": "\"Book a 45-Min Enterprise Committee Call\"",
+                "convBoost": 0.55,
+                "note": "Too heavy for cold traffic."
+              },
+              {
+                "id": "sandbox",
+                "text": "\"Run 3-Min Interactive $1,000 Ad Budget Sandbox Benchmark\"",
+                "convBoost": 1.52,
+                "note": "Instant value drives high CVR."
+              }
+            ]
+          },
+          "expertExample": {
+            "script": "Targeted VP of Saless + Pain Hook ('Fix $1,000 Ad Budget Sandbox Leaks') + 3-Min Interactive CTA + 70/30 Split",
+            "improvements": [
+              "Precision audience",
+              "Pain-first hook",
+              "Zero-friction interactive offer"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "$1,000 Ad Budget Sandbox High-ROAS Funnel",
+            "belt": "Blue Belt",
+            "tag": "Ads",
+            "script": "Audience: Targeted VP of Saless | Hook: Fix $1,000 Ad Budget Sandbox Leaks | CTA: 3-Min Interactive Benchmark"
+          }
+        },
+        {
+          "id": "l3-c2-3",
+          "title": "BOSS: $1,000 Ad Budget Sandbox",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 240,
+          "dealValue": 31845,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Alex Rivera's 100% resistance across 3 rounds on $1,000 Ad Budget Sandbox.",
+          "context": "MetricPulse (Founder & CEO) is evaluating $1,000 Ad Budget Sandbox. Stakes are $31,845 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "ad-budget",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero $1,000 Ad Budget Sandbox relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on $1,000 Ad Budget Sandbox.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on $1,000 Ad Budget Sandbox, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on $1,000 Ad Budget Sandbox. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—$1,000 Ad Budget Sandbox has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding $1,000 Ad Budget Sandbox—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the $1,000 Ad Budget Sandbox numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose $1,000 Ad Budget Sandbox impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk $1,000 Ad Budget Sandbox. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in $1,000 Ad Budget Sandbox pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong $1,000 Ad Budget Sandbox diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, $1,000 Ad Budget Sandbox conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on $1,000 Ad Budget Sandbox, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on $1,000 Ad Budget Sandbox lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong $1,000 Ad Budget Sandbox diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, $1,000 Ad Budget Sandbox conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the $1,000 Ad Budget Sandbox gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on $1,000 Ad Budget Sandbox. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "$1,000 Ad Budget Sandbox Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in $1,000 Ad Budget Sandbox pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-3-3",
+      "title": "Chapter 3: Landing Page Teardown",
+      "theme": "landing-page",
+      "themeColor": "#84CC16",
+      "badgeName": "Conversion Surgeon",
+      "bossLessonId": "l3-c3-3",
+      "lessons": [
+        {
+          "id": "l3-c3-1",
+          "title": "Landing Page Teardown Drill 1",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 21500,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Landing Page Teardown to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Landing Page Teardown. Stakes are $21,500 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "landing-page",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Landing Page Teardown relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Landing Page Teardown.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Landing Page Teardown, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Landing Page Teardown. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Landing Page Teardown has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Landing Page Teardown—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Landing Page Teardown numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Landing Page Teardown impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Landing Page Teardown. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Landing Page Teardown. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Landing Page Teardown Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?"
+          }
+        },
+        {
+          "id": "l3-c3-2",
+          "title": "Landing Page Teardown Drill 2",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 160,
+          "dealValue": 21500,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Landing Page Teardown to raise Alex Rivera's interest above 70%.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Landing Page Teardown. Stakes are $21,500 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "landing-page",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Landing Page Teardown relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Landing Page Teardown.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Landing Page Teardown, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Landing Page Teardown. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Landing Page Teardown has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Landing Page Teardown—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Landing Page Teardown numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Landing Page Teardown impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Landing Page Teardown. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Landing Page Teardown diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Landing Page Teardown gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Landing Page Teardown. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Landing Page Teardown Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l3-c3-3",
+          "title": "BOSS: Landing Page Teardown",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 240,
+          "dealValue": 35475,
+          "buyer": {
+            "id": "buyer-maya",
+            "name": "Maya Chen",
+            "role": "VP of Operations",
+            "company": "FreightGrid",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Fears wasted spend",
+              "Data-minded",
+              "Protects team time"
+            ],
+            "avatarSeed": "buyer-maya",
+            "startInterest": 38,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Maya Chen's 100% resistance across 3 rounds on Landing Page Teardown.",
+          "context": "FreightGrid (VP of Operations) is evaluating Landing Page Teardown. Stakes are $35,475 with patience level 3/3.",
+          "triggers": [
+            "freightgrid",
+            "maya",
+            "landing-page",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "freightgrid"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Maya Chen archived this in 2 seconds—zero Landing Page Teardown relevance.)",
+              "(Deleted unread at FreightGrid. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Operations.)"
+            ],
+            "angry": [
+              "Stop wasting FreightGrid's time with cliché pitches on Landing Page Teardown.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove FreightGrid from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Maya Chen skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at FreightGrid, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Landing Page Teardown, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Landing Page Teardown. Keep it sharp—what are teams at FreightGrid's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Landing Page Teardown has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Landing Page Teardown—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed FreightGrid's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Landing Page Teardown numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Maya Chen's traits (Fears wasted spend, Data-minded, Protects team time) top of mind.",
+            "Diagnose Landing Page Teardown impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Landing Page Teardown. Why should FreightGrid prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Landing Page Teardown diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Landing Page Teardown, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts FreightGrid's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like FreightGrid usually lose 20–30% margin on Landing Page Teardown lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Landing Page Teardown diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Landing Page Teardown gap—what exact low-risk next step makes sense for FreightGrid?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -23,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Maya Chen's constraint. 2) Ask diagnostic question on Landing Page Teardown. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Landing Page Teardown Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

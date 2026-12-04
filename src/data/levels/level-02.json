@@ -1,0 +1,1628 @@
+{
+  "id": "lvl-2",
+  "number": 2,
+  "title": "Cold Outreach",
+  "belt": "Blue Belt",
+  "rankUnlocked": "Junior SDR",
+  "xpThreshold": 350,
+  "isPremium": false,
+  "nextUnlockTeaser": "Unlock Level 3: Attention & Marketing",
+  "chapters": [
+    {
+      "id": "ch-2-1",
+      "title": "Chapter 1: Cold Email Hooks",
+      "theme": "cold-email",
+      "themeColor": "#38BDF8",
+      "badgeName": "Inbox Striker",
+      "bossLessonId": "l2-c1-3",
+      "lessons": [
+        {
+          "id": "l2-c1-1",
+          "title": "Cold Email Hooks Drill 1",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 12900,
+          "buyer": {
+            "id": "buyer-jordan",
+            "name": "Jordan Vance",
+            "role": "Growth Lead",
+            "company": "StackFlow",
+            "personality": "ROI-Obsessed Builder",
+            "traits": [
+              "Loves data",
+              "Hates friction",
+              "Fast tester"
+            ],
+            "avatarSeed": "buyer-jordan",
+            "startInterest": 44,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Cold Email Hooks to raise Jordan Vance's interest above 70%.",
+          "context": "StackFlow (Growth Lead) is evaluating Cold Email Hooks. Stakes are $12,900 with patience level 3/3.",
+          "triggers": [
+            "stackflow",
+            "jordan",
+            "cold-email",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "stackflow"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Jordan Vance archived this in 2 seconds—zero Cold Email Hooks relevance.)",
+              "(Deleted unread at StackFlow. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Growth Lead.)"
+            ],
+            "angry": [
+              "Stop wasting StackFlow's time with cliché pitches on Cold Email Hooks.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove StackFlow from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Jordan Vance skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at StackFlow, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Cold Email Hooks, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Cold Email Hooks. Keep it sharp—what are teams at StackFlow's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Cold Email Hooks has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Cold Email Hooks—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed StackFlow's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Cold Email Hooks numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Jordan Vance's traits (Loves data, Hates friction, Fast tester) top of mind.",
+            "Diagnose Cold Email Hooks impact before asking for calendar time."
+          ],
+          "starterSubject": "stackflow cold-email question",
+          "starterBody": "Jordan — noticed StackFlow is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "stackflow cold-email question",
+              "body": "Jordan — noticed StackFlow is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "stackflow cold-email question",
+            "body": "Jordan — noticed StackFlow is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions StackFlow and Cold Email Hooks directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Cold Email Hooks Email Play",
+            "belt": "Blue Belt",
+            "tag": "Cold Email",
+            "script": "Subject: stackflow cold-email question\n\nJordan — noticed StackFlow is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l2-c1-2",
+          "title": "Cold Email Hooks Drill 2",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 12900,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Cold Email Hooks to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating Cold Email Hooks. Stakes are $12,900 with patience level 3/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "cold-email",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero Cold Email Hooks relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on Cold Email Hooks.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Cold Email Hooks, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Cold Email Hooks. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Cold Email Hooks has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Cold Email Hooks—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Cold Email Hooks numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose Cold Email Hooks impact before asking for calendar time."
+          ],
+          "starterSubject": "velocecloud cold-email question",
+          "starterBody": "Elena — noticed VeloceCloud is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "velocecloud cold-email question",
+              "body": "Elena — noticed VeloceCloud is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "velocecloud cold-email question",
+            "body": "Elena — noticed VeloceCloud is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions VeloceCloud and Cold Email Hooks directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Cold Email Hooks Email Play",
+            "belt": "Blue Belt",
+            "tag": "Cold Email",
+            "script": "Subject: velocecloud cold-email question\n\nElena — noticed VeloceCloud is scaling cold email hooks this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l2-c1-3",
+          "title": "BOSS: Cold Email Hooks",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 220,
+          "dealValue": 21285,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Samira Patel's 100% resistance across 3 rounds on Cold Email Hooks.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Cold Email Hooks. Stakes are $21,285 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "cold-email",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Cold Email Hooks relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Cold Email Hooks.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Cold Email Hooks, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Cold Email Hooks. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Cold Email Hooks has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Cold Email Hooks—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Cold Email Hooks numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Cold Email Hooks impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Cold Email Hooks. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Cold Email Hooks pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Cold Email Hooks diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Cold Email Hooks conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Cold Email Hooks, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts NorthStar FinTech's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Cold Email Hooks lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Cold Email Hooks diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Cold Email Hooks conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Cold Email Hooks gap—what exact low-risk next step makes sense for NorthStar FinTech?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on Cold Email Hooks. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Cold Email Hooks Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Cold Email Hooks pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-2-2",
+      "title": "Chapter 2: LinkedIn DM Openers",
+      "theme": "linkedin",
+      "themeColor": "#38BDF8",
+      "badgeName": "DM Architect",
+      "bossLessonId": "l2-c2-3",
+      "lessons": [
+        {
+          "id": "l2-c2-1",
+          "title": "LinkedIn DM Openers Drill 1",
+          "type": "chat",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 15100,
+          "buyer": {
+            "id": "buyer-elena",
+            "name": "Elena Rostova",
+            "role": "Chief Revenue Officer",
+            "company": "VeloceCloud",
+            "personality": "High-Stakes Negotiator",
+            "traits": [
+              "Executive-first",
+              "ROI-driven",
+              "Zero patience for fluff"
+            ],
+            "avatarSeed": "buyer-elena",
+            "startInterest": 44,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master LinkedIn DM Openers to raise Elena Rostova's interest above 70%.",
+          "context": "VeloceCloud (Chief Revenue Officer) is evaluating LinkedIn DM Openers. Stakes are $15,100 with patience level 3/3.",
+          "triggers": [
+            "velocecloud",
+            "elena",
+            "linkedin",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "velocecloud"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Elena Rostova archived this in 2 seconds—zero LinkedIn DM Openers relevance.)",
+              "(Deleted unread at VeloceCloud. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Chief Revenue Officer.)"
+            ],
+            "angry": [
+              "Stop wasting VeloceCloud's time with cliché pitches on LinkedIn DM Openers.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove VeloceCloud from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Elena Rostova skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at VeloceCloud, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on LinkedIn DM Openers, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on LinkedIn DM Openers. Keep it sharp—what are teams at VeloceCloud's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—LinkedIn DM Openers has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding LinkedIn DM Openers—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed VeloceCloud's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the LinkedIn DM Openers numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Elena Rostova's traits (Executive-first, ROI-driven, Zero patience for fluff) top of mind.",
+            "Diagnose LinkedIn DM Openers impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk LinkedIn DM Openers. Why should VeloceCloud prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts VeloceCloud's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong LinkedIn DM Openers diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the LinkedIn DM Openers gap—what exact low-risk next step makes sense for VeloceCloud?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Elena Rostova's constraint. 2) Ask diagnostic question on LinkedIn DM Openers. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "LinkedIn DM Openers Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?"
+          }
+        },
+        {
+          "id": "l2-c2-2",
+          "title": "LinkedIn DM Openers Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 15100,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master LinkedIn DM Openers to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating LinkedIn DM Openers. Stakes are $15,100 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "linkedin",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero LinkedIn DM Openers relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on LinkedIn DM Openers.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on LinkedIn DM Openers, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on LinkedIn DM Openers. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—LinkedIn DM Openers has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding LinkedIn DM Openers—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the LinkedIn DM Openers numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose LinkedIn DM Openers impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk LinkedIn DM Openers. Why should NorthStar FinTech prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Samira Patel's constraint. 2) Ask diagnostic question on LinkedIn DM Openers. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "LinkedIn DM Openers Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?"
+          }
+        },
+        {
+          "id": "l2-c2-3",
+          "title": "BOSS: LinkedIn DM Openers",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 220,
+          "dealValue": 24915,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Liam O'Connor's 100% resistance across 3 rounds on LinkedIn DM Openers.",
+          "context": "PulseLogistics (VP of Sales) is evaluating LinkedIn DM Openers. Stakes are $24,915 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "linkedin",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero LinkedIn DM Openers relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on LinkedIn DM Openers.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on LinkedIn DM Openers, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on LinkedIn DM Openers. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—LinkedIn DM Openers has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding LinkedIn DM Openers—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the LinkedIn DM Openers numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose LinkedIn DM Openers impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk LinkedIn DM Openers. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong LinkedIn DM Openers diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on LinkedIn DM Openers, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts PulseLogistics's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on LinkedIn DM Openers lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong LinkedIn DM Openers diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the LinkedIn DM Openers gap—what exact low-risk next step makes sense for PulseLogistics?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on LinkedIn DM Openers. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "LinkedIn DM Openers Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ch-2-3",
+      "title": "Chapter 3: Subject Line Lab",
+      "theme": "subjects",
+      "themeColor": "#38BDF8",
+      "badgeName": "Open-Rate Pro",
+      "bossLessonId": "l2-c3-3",
+      "lessons": [
+        {
+          "id": "l2-c3-1",
+          "title": "Subject Line Lab Drill 1",
+          "type": "email",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 17300,
+          "buyer": {
+            "id": "buyer-samira",
+            "name": "Samira Patel",
+            "role": "Head of Procurement",
+            "company": "NorthStar FinTech",
+            "personality": "Risk-Averse Analytical",
+            "traits": [
+              "Term-strict",
+              "Benchmarks vendors",
+              "Protects cash flow"
+            ],
+            "avatarSeed": "buyer-samira",
+            "startInterest": 44,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Subject Line Lab to raise Samira Patel's interest above 70%.",
+          "context": "NorthStar FinTech (Head of Procurement) is evaluating Subject Line Lab. Stakes are $17,300 with patience level 3/3.",
+          "triggers": [
+            "northstar fintech",
+            "samira",
+            "subjects",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "northstar fintech"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Samira Patel archived this in 2 seconds—zero Subject Line Lab relevance.)",
+              "(Deleted unread at NorthStar FinTech. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Head of Procurement.)"
+            ],
+            "angry": [
+              "Stop wasting NorthStar FinTech's time with cliché pitches on Subject Line Lab.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove NorthStar FinTech from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Samira Patel skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at NorthStar FinTech, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Subject Line Lab, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Subject Line Lab. Keep it sharp—what are teams at NorthStar FinTech's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Subject Line Lab has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Subject Line Lab—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed NorthStar FinTech's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Subject Line Lab numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Samira Patel's traits (Term-strict, Benchmarks vendors, Protects cash flow) top of mind.",
+            "Diagnose Subject Line Lab impact before asking for calendar time."
+          ],
+          "starterSubject": "northstar fintech subjects question",
+          "starterBody": "Samira — noticed NorthStar FinTech is scaling subject line lab this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+          "presets": [
+            {
+              "label": "Weak Cliché Blast",
+              "subject": "URGENT: Revolutionary 10x Synergy!!",
+              "body": "Hope this finds you well! We are a best in class agency helping teams 3x revenue. Quick call for 15 mins to pick your brain?"
+            },
+            {
+              "label": "Trigger + Diagnostic",
+              "subject": "northstar fintech subjects question",
+              "body": "Samira — noticed NorthStar FinTech is scaling subject line lab this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+            }
+          ],
+          "expertExample": {
+            "subject": "northstar fintech subjects question",
+            "body": "Samira — noticed NorthStar FinTech is scaling subject line lab this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?",
+            "improvements": [
+              "Short lowercase 2–6 word peer subject line",
+              "Mentions NorthStar FinTech and Subject Line Lab directly",
+              "Ends with 1 easy binary diagnostic question"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Subject Line Lab Email Play",
+            "belt": "Blue Belt",
+            "tag": "Cold Email",
+            "script": "Subject: northstar fintech subjects question\n\nSamira — noticed NorthStar FinTech is scaling subject line lab this quarter. Are you seeing bigger friction in conversion drop-off or team ramp right now?"
+          }
+        },
+        {
+          "id": "l2-c3-2",
+          "title": "Subject Line Lab Drill 2",
+          "type": "pick",
+          "isBoss": false,
+          "durationMin": 3,
+          "xp": 140,
+          "dealValue": 17300,
+          "buyer": {
+            "id": "buyer-liam",
+            "name": "Liam O'Connor",
+            "role": "VP of Sales",
+            "company": "PulseLogistics",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Quota-focused",
+              "Skeptical of tools",
+              "Direct"
+            ],
+            "avatarSeed": "buyer-liam",
+            "startInterest": 42,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Master Subject Line Lab to raise Liam O'Connor's interest above 70%.",
+          "context": "PulseLogistics (VP of Sales) is evaluating Subject Line Lab. Stakes are $17,300 with patience level 3/3.",
+          "triggers": [
+            "pulselogistics",
+            "liam",
+            "subjects",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "pulselogistics"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Liam O'Connor archived this in 2 seconds—zero Subject Line Lab relevance.)",
+              "(Deleted unread at PulseLogistics. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a VP of Sales.)"
+            ],
+            "angry": [
+              "Stop wasting PulseLogistics's time with cliché pitches on Subject Line Lab.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove PulseLogistics from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Liam O'Connor skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at PulseLogistics, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Subject Line Lab, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Subject Line Lab. Keep it sharp—what are teams at PulseLogistics's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Subject Line Lab has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Subject Line Lab—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed PulseLogistics's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Subject Line Lab numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Liam O'Connor's traits (Quota-focused, Skeptical of tools, Direct) top of mind.",
+            "Diagnose Subject Line Lab impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Subject Line Lab. Why should PulseLogistics prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Liam O'Connor's constraint. 2) Ask diagnostic question on Subject Line Lab. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Subject Line Lab Playbook",
+            "belt": "Blue Belt",
+            "tag": "Objection",
+            "script": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?"
+          }
+        },
+        {
+          "id": "l2-c3-3",
+          "title": "BOSS: Subject Line Lab",
+          "type": "boss",
+          "isBoss": true,
+          "durationMin": 5,
+          "xp": 220,
+          "dealValue": 28545,
+          "buyer": {
+            "id": "buyer-alex",
+            "name": "Alex Rivera",
+            "role": "Founder & CEO",
+            "company": "MetricPulse",
+            "personality": "Time-Poor Pragmatist",
+            "traits": [
+              "Hates fluff",
+              "Busy",
+              "Metrics-driven"
+            ],
+            "avatarSeed": "buyer-alex",
+            "startInterest": 40,
+            "mood": "Skeptical",
+            "patience": 3
+          },
+          "goal": "Drain Alex Rivera's 100% resistance across 3 rounds on Subject Line Lab.",
+          "context": "MetricPulse (Founder & CEO) is evaluating Subject Line Lab. Stakes are $28,545 with patience level 3/3.",
+          "triggers": [
+            "metricpulse",
+            "alex",
+            "subjects",
+            "q2",
+            "pipeline"
+          ],
+          "idealKeywords": [
+            "why",
+            "how",
+            "which",
+            "pilot",
+            "teardown",
+            "roi",
+            "metricpulse"
+          ],
+          "badPhrases": [
+            "hope this finds you well",
+            "quick call",
+            "synergy",
+            "revolutionary",
+            "best in class",
+            "just following up",
+            "pick your brain"
+          ],
+          "scoringWeights": {
+            "clarity": 0.25,
+            "empathy": 0.25,
+            "framing": 0.25,
+            "nextStep": 0.25
+          },
+          "replyVariants": {
+            "ignored": [
+              "(Alex Rivera archived this in 2 seconds—zero Subject Line Lab relevance.)",
+              "(Deleted unread at MetricPulse. Sounded like a template blast.)",
+              "(Skipped between executive reviews; failed to earn attention.)",
+              "(Left unopened—too vague for a Founder & CEO.)"
+            ],
+            "angry": [
+              "Stop wasting MetricPulse's time with cliché pitches on Subject Line Lab.",
+              "Hard pass. Aggressive or sloppy outreach gets blocked immediately.",
+              "Remove MetricPulse from this sequence now.",
+              "You completely ignored our real priority. Evaluation over."
+            ],
+            "opened": [
+              "(Alex Rivera skimmed for 5 seconds—curious, not urgent enough to reply.)",
+              "(Opened twice at MetricPulse, still missing a sharper diagnostic hook.)",
+              "(Read quickly; ask felt too heavy for cold outreach.)",
+              "(Almost replied on Subject Line Lab, then got pulled into another meeting.)"
+            ],
+            "replied": [
+              "Fair point on Subject Line Lab. Keep it sharp—what are teams at MetricPulse's stage actually seeing?",
+              "Okay, you caught my attention. How does that work without disrupting Q2?",
+              "Good question—Subject Line Lab has actually been bugging our team lately. What's the fix?",
+              "Interesting angle. Give me a 2-sentence proof point and I'll look."
+            ],
+            "booked": [
+              "Spot on regarding Subject Line Lab—let's lock 15 minutes Thursday to walk through it.",
+              "Cleanest approach I've seen this month. Send the calendar invite for tomorrow at 11am.",
+              "You nailed MetricPulse's exact bottleneck. Putting you on my calendar Friday.",
+              "Deal—let's review the Subject Line Lab numbers live with my leadership team."
+            ]
+          },
+          "coachTips": [
+            "Keep Alex Rivera's traits (Hates fluff, Busy, Metrics-driven) top of mind.",
+            "Diagnose Subject Line Lab impact before asking for calendar time."
+          ],
+          "moveMap": {
+            "asksQuestion": {
+              "interestDelta": 20,
+              "label": "Diagnostic question"
+            },
+            "acknowledgesObjection": {
+              "interestDelta": 14,
+              "label": "Calm validation"
+            },
+            "quantifiesPain": {
+              "interestDelta": 18,
+              "label": "Quantified ROI"
+            },
+            "proposesNextStep": {
+              "interestDelta": 18,
+              "label": "Clear next step"
+            },
+            "pitchesTooEarly": {
+              "interestDelta": -24,
+              "label": "Pitched too early"
+            },
+            "offersPDF": {
+              "interestDelta": -26,
+              "label": "Cold PDF stall"
+            },
+            "discounts": {
+              "interestDelta": -24,
+              "label": "Knee-jerk discount"
+            }
+          },
+          "turns": [
+            {
+              "buyerMessage": "Let's talk Subject Line Lab. Why should MetricPulse prioritize this right now instead of pushing to next quarter?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Diagnostic Pivot",
+                  "text": "Totally fair to check timing—are you seeing bigger friction in Subject Line Lab pipeline velocity or conversion drop-off right now?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Subject Line Lab diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Subject Line Lab conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Fair point on Subject Line Lab, but my team already tried fixing this before. What makes your approach hold up under pressure?",
+              "branches": {
+                "positive": "Good insight. Quantify how that impacts MetricPulse's metrics.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Quantify Impact + Proof",
+                  "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Subject Line Lab lag. Want a 5-day pilot scorecard to prove it first?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Strong Subject Line Lab diagnosis",
+                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "buyerReply": "Honestly, Subject Line Lab conversion drop-off is costing us real pipeline right now."
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            },
+            {
+              "buyerMessage": "Okay, I see the Subject Line Lab gap—what exact low-risk next step makes sense for MetricPulse?",
+              "branches": {
+                "positive": "Locked in—send the invite for Thursday at 10am.",
+                "negative": "Not seeing enough urgency yet—we'll revisit next quarter."
+              },
+              "options": [
+                {
+                  "id": "a",
+                  "label": "Lock Mutual Next Step",
+                  "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
+                  "interestDelta": 25,
+                  "heartCost": 0,
+                  "goodFlag": "Locked specific next step",
+                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "buyerReply": "Thursday 10am works—send the invite!"
+                },
+                {
+                  "id": "b",
+                  "label": "Generic Pitch / Concession",
+                  "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
+                  "interestDelta": -22,
+                  "heartCost": 1,
+                  "badFlag": "Generic pitch / premature concession",
+                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "buyerReply": "That sounds like every other vendor blast. Passing for now."
+                }
+              ]
+            }
+          ],
+          "expertExample": {
+            "script": "1) Validate Alex Rivera's constraint. 2) Ask diagnostic question on Subject Line Lab. 3) Quantify cost & lock a 10-min review.",
+            "improvements": [
+              "Held frame under pressure",
+              "Quantified dollar impact",
+              "Closed on specific mutual date"
+            ]
+          },
+          "vaultUnlock": {
+            "title": "Subject Line Lab Boss",
+            "belt": "Blue Belt",
+            "tag": "Boss",
+            "script": "Totally fair to check timing—are you seeing bigger friction in Subject Line Lab pipeline velocity or conversion drop-off right now?"
+          }
+        }
+      ]
+    }
+  ]
+}

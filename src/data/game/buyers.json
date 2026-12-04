@@ -1,0 +1,66 @@
+[
+  {
+    "id": "buyer-alex",
+    "name": "Alex Rivera",
+    "role": "Founder & CEO",
+    "company": "MetricPulse",
+    "initials": "AR",
+    "accentColor": "#22D3EE",
+    "personality": "Time-Poor Pragmatist",
+    "defaultMood": "Skeptical",
+    "traits": ["Hates fluff", "Busy", "Numbers-first"],
+    "intel": [
+      "Gets 40+ cold pitches every week and archives vague agency emails in 3 seconds.",
+      "Just launched annual pricing; quietly worried about Day-2 trial drop-off.",
+      "Responds fast to sharp either/or diagnostic questions—hates 30-min demo demands."
+    ]
+  },
+  {
+    "id": "buyer-maya",
+    "name": "Maya Chen",
+    "role": "VP of Operations",
+    "company": "FreightGrid",
+    "initials": "MC",
+    "accentColor": "#F59E0B",
+    "personality": "Risk-Averse Analytical",
+    "defaultMood": "Skeptical",
+    "traits": ["Loves data", "Risk-averse", "Budget-guarded"],
+    "intel": [
+      "Under CFO pressure to cut tool spend by 20% this quarter.",
+      "Bought a $2,000 video training library last year—only 12% of her team finished it.",
+      "Respects calm proof and small pilot offers; walks away from defensive reps."
+    ]
+  },
+  {
+    "id": "buyer-jordan",
+    "name": "Jordan Vance",
+    "role": "Growth Lead",
+    "company": "StackFlow",
+    "initials": "JV",
+    "accentColor": "#84CC16",
+    "personality": "ROI-Obsessed Builder",
+    "defaultMood": "Curious",
+    "traits": ["Loves data", "Fast-mover", "Anti-jargon"],
+    "intel": [
+      "Runs $1,000 micro-tests weekly and kills any ad funnel below 3x ROAS.",
+      "Scrolls past broad corporate buzzwords instantly.",
+      "Converts on zero-friction interactive demos over calendar booking walls."
+    ]
+  },
+  {
+    "id": "buyer-elena",
+    "name": "Elena Rostova",
+    "role": "Chief Revenue Officer",
+    "company": "VeloceCloud",
+    "initials": "ER",
+    "accentColor": "#A855F7",
+    "personality": "High-Stakes Negotiator",
+    "defaultMood": "Skeptical",
+    "traits": ["Executive-first", "ROI-driven", "Process-strict"],
+    "intel": [
+      "Needs executive buy-in from Finance before signing multi-year deals.",
+      "Hates reps going behind her VP's back without permission.",
+      "Rewards crisp business cases tied directly to rep ramp speed."
+    ]
+  }
+]

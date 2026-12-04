@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "lesson-1",
+    "chapterId": "ch-1",
+    "order": 1,
+    "mode": "inbox",
+    "title": "Cold Open: MetricPulse",
+    "buyerId": "buyer-alex",
+    "dealValue": 4800,
+    "maxHearts": 5,
+    "timeEstimate": "3 min",
+    "xpReward": 100,
+    "initialInterest": 40,
+    "goalShort": "Earn a reply from Alex without pitching a meeting.",
+    "briefingShort": "Alex gets 40 pitches a week. Reference MetricPulse's annual billing launch and ask 1 diagnostic question.",
+    "coachWhisper": "Mention 'annual billing' or 'trial drop-off' and end with one short question mark.",
+    "triggers": ["alex", "metricpulse", "annual billing", "annual", "trial", "onboarding"],
+    "starterSubject": "question on metricpulse annual billing",
+    "starterBody": "Alex — saw MetricPulse just rolled out annual billing. Are most new trial users upgrading on their own, or dropping off around Day 2 onboarding?",
+    "expertEmail": {
+      "subject": "question on metricpulse annual billing",
+      "body": "Alex — saw MetricPulse just rolled out annual billing. Are most new trial users upgrading on their own, or dropping off around Day 2 onboarding? Happy to share a 2-min teardown of what fixed that for a 20-person SaaS team if useful.",
+      "improvements": [
+        "Lowercase 5-word subject looks like a peer email, not a blast",
+        "Opens with a real MetricPulse trigger ('annual billing') instead of 'hope this finds you well'",
+        "Buyer-focused 'you/your' ratio with zero self-bragging",
+        "Ends on 1 low-friction diagnostic question instead of demanding a 15-min call"
+      ]
+    },
+    "presets": [
+      {
+        "label": "Generic Ego Pitch",
+        "subject": "URGENT: Revolutionary 10x Synergy for MetricPulse!!",
+        "body": "Hope this finds you well! We are a leading agency helping companies achieve 3x revenue. Can we hop on a quick call for 15 mins to pick your brain?"
+      },
+      {
+        "label": "Trigger + Diagnostic",
+        "subject": "question on metricpulse annual billing",
+        "body": "Alex — saw MetricPulse just rolled out annual billing. Are most new trial users upgrading on their own, or dropping off around Day 2 onboarding?"
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Trigger + Diagnostic Cold Opener",
+      "belt": "White Belt",
+      "tag": "Cold Email",
+      "script": "Subject: question on [company] [trigger]\n\n[Name] — saw [Company] just [specific trigger]. Are most [users/leads] converting smoothly, or stalling at [known friction step]?"
+    }
+  },
+  {
+    "id": "lesson-2",
+    "chapterId": "ch-1",
+    "order": 2,
+    "mode": "chat",
+    "title": "The 'Send Pricing PDF' Stall",
+    "buyerId": "buyer-alex",
+    "dealValue": 12000,
+    "maxHearts": 5,
+    "timeEstimate": "4 min",
+    "xpReward": 120,
+    "initialInterest": 45,
+    "goalShort": "Pivot from Alex's PDF brush-off to a booked 2-min teardown.",
+    "briefingShort": "Alex asked for a pricing PDF to stall. Diagnose his Day-2 trial drop-off before showing numbers.",
+    "coachWhisper": "Use an easy either/or question first, then tie his pain to lost MRR before offering pricing.",
+    "moveMap": {
+      "asksQuestion": { "interestDelta": 20, "label": "Diagnostic question" },
+      "acknowledgesObjection": { "interestDelta": 10, "label": "Empathetic validation" },
+      "quantifiesPain": { "interestDelta": 18, "label": "Quantified MRR impact" },
+      "proposesNextStep": { "interestDelta": 16, "label": "Low-friction next step" },
+      "offersPDF": { "interestDelta": -28, "label": "Cold PDF dump" },
+      "pitchesTooEarly": { "interestDelta": -20, "label": "Premature feature dump" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Looks interesting. Just send me your pricing PDF and I'll review it next month.",
+        "branches": {
+          "positive": "Fair question—honestly it's Day-2 trial drop-off. Signups vanish before activating.",
+          "negative": "Got it, thanks. I'll glance at it whenever things slow down next month."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Send PDF Blindly",
+            "text": "Sure! Attached is our 12-page brochure and full price sheet. Let me know what you think.",
+            "interestDelta": -28,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Sent cold PDF blindly",
+            "coachTip": "Sending a cold PDF hands over all control. Alex skims price without context and ghosts.",
+            "buyerReply": "Got it, thanks. (Read 3 days ago)"
+          },
+          {
+            "id": "b",
+            "label": "Diagnostic Pivot",
+            "text": "Happy to send it—just so I share the right tier, are you trying to fix Day-2 trial drop-off or outbound reply rates?",
+            "interestDelta": 22,
+            "heartCost": 0,
+            "goodFlag": "Either/or diagnostic pivot",
+            "badFlag": "",
+            "coachTip": "Clean control! A fast either/or diagnostic question lowers friction and surfaces real urgency.",
+            "buyerReply": "Honestly, Day-2 trial drop-off. Signups vanish before activating."
+          },
+          {
+            "id": "c",
+            "label": "Calendar Hardball",
+            "text": "We never share pricing before a 30-minute qualification call. Does Thursday at 2pm work?",
+            "interestDelta": -20,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Rigid calendar gatekeeping",
+            "coachTip": "Gatekeeping price aggressively triggers instant annoyance from busy founders.",
+            "buyerReply": "Too rigid for us right now—maybe next quarter."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Honestly, Day-2 trial drop-off. Signups vanish before activating.",
+        "branches": {
+          "positive": "Yeah, losing 20 trials a month stings. How fast can we test a fix without heavy engineering?",
+          "negative": "Sounds pretty heavy for a 22-person team right now."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Quantify Pain + Teardown",
+            "text": "If 20 trials stall there monthly, that's real MRR left on the table. Want a 2-min teardown + exact pricing for your stage?",
+            "interestDelta": 20,
+            "heartCost": 0,
+            "goodFlag": "Quantified MRR + micro-step",
+            "badFlag": "",
+            "coachTip": "Strong! Tying drop-off to monthly MRR makes fixing it urgent.",
+            "buyerReply": "Yeah, losing 20 trials a month stings. How fast can we test a fix without heavy engineering?"
+          },
+          {
+            "id": "b",
+            "label": "Feature Dump",
+            "text": "We have an 8-module onboarding engine with Slack webhooks, lifecycle drips, and analytics dashboards starting at $999.",
+            "interestDelta": -20,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Premature feature dump",
+            "coachTip": "Listing features right after a buyer admits pain feels overwhelming and robotic.",
+            "buyerReply": "Sounds pretty heavy for a 22-person team. Let's pause for now."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Yeah, losing 20 trials a month stings. How fast can we test a fix without heavy engineering?",
+        "branches": {
+          "positive": "Perfect—send the Thursday 10-min slot and the 2-min teardown. See you then.",
+          "negative": "Let me think about it and reach out next month."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Lock 10-Min Teardown Slot",
+            "text": "Zero engineering needed—we plug in above your existing flow in 48 hours. Does Thursday at 11am work for a 10-min live walkthrough?",
+            "interestDelta": 18,
+            "heartCost": 0,
+            "goodFlag": "Clear 10-min close",
+            "badFlag": "",
+            "coachTip": "Cleanest finish: removed implementation fear and locked a specific time.",
+            "buyerReply": "Thursday 11am works—send the invite and the 2-min teardown."
+          },
+          {
+            "id": "b",
+            "label": "Vague Follow-Up",
+            "text": "Pretty fast! Let me know whenever you want to chat more about it.",
+            "interestDelta": -12,
+            "heartCost": 0,
+            "goodFlag": "",
+            "badFlag": "Dropped next-step control",
+            "coachTip": "Never end with 'let me know whenever'—propose a specific slot.",
+            "buyerReply": "Okay, I'll ping you next month if it's still a priority."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "'Send Pricing PDF' 3-Turn Pivot",
+      "belt": "White Belt",
+      "tag": "Objection",
+      "script": "1) 'Happy to send it—are you fixing [Pain A] or [Pain B]?' 2) Tie pain to MRR + offer 2-min teardown. 3) Lock a specific 10-min walkthrough slot."
+    }
+  },
+  {
+    "id": "lesson-3",
+    "chapterId": "ch-1",
+    "order": 3,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "BOSS: Cold Call Gatekeeper & Founder",
+    "buyerId": "buyer-alex",
+    "dealValue": 16500,
+    "maxHearts": 5,
+    "timeEstimate": "4 min",
+    "xpReward": 180,
+    "initialInterest": 42,
+    "goalShort": "Drain Alex's 100% resistance across 3 live sparring rounds.",
+    "briefingShort": "Chapter 1 Boss Battle! Alex picked up your cold call mid-commute. Break resistance without pitching prematurely.",
+    "coachWhisper": "Use pattern-interrupt permission, mirror his bottleneck, and earn a micro-commitment.",
+    "moveMap": {
+      "asksQuestion": { "interestDelta": 22, "label": "Earned permission" },
+      "acknowledgesObjection": { "interestDelta": 16, "label": "Respected time" },
+      "quantifiesPain": { "interestDelta": 20, "label": "Quantified leak" },
+      "proposesNextStep": { "interestDelta": 18, "label": "Locked follow-up" },
+      "pitchesTooEarly": { "interestDelta": -25, "label": "Rushed pitch" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Yeah, Alex speaking—you caught me walking into a meeting. Who is this?",
+        "branches": {
+          "positive": "Alright, you have 30 seconds—what's this regarding?",
+          "negative": "Not taking cold sales calls right now, send an email."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Permission Pattern-Interrupt",
+            "text": "Hey Alex, it's a cold call—mind if I take 25 seconds to tell you why I called MetricPulse, and you can hang up if it's irrelevant?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Honest 25-sec permission",
+            "badFlag": "",
+            "coachTip": "Radical honesty disarms busy founders instantly.",
+            "buyerReply": "Ha, fair enough. You've got 25 seconds—go."
+          },
+          {
+            "id": "b",
+            "label": "Fast Pitch Blitz",
+            "text": "Hi Alex! We're an AI SaaS growth partner helping founders boost MRR 3x with automated workflows—got 15 mins tomorrow?",
+            "interestDelta": -25,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Robotic cold call pitch",
+            "coachTip": "Rushing into buzzwords triggers an immediate hang-up.",
+            "buyerReply": "Yeah, not interested—take me off your list."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Ha, fair enough. You've got 25 seconds—go.",
+        "branches": {
+          "positive": "Wait—how did you know Day-2 onboarding was leaking trials?",
+          "negative": "Sounds generic. Send a one-pager."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Sharp Diagnostic Hook",
+            "text": "Saw you launched annual billing—usually teams our size lose 30% of trials at Day 2 onboarding. Is that on your radar or already solved?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Pinpointed Day-2 leak",
+            "badFlag": "",
+            "coachTip": "Hit the exact nerve with an easy binary check!",
+            "buyerReply": "Wait—it's actually on my radar. We're leaking trials before Day 3."
+          },
+          {
+            "id": "b",
+            "label": "Ask Broad Question",
+            "text": "So tell me, what keeps you up at night about MetricPulse's growth?",
+            "interestDelta": -18,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Lazy broad question",
+            "coachTip": "Never waste a 25-second window with cliché discovery questions.",
+            "buyerReply": "I don't have time for open-ended interviews right now."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Wait—it's actually on my radar. We're leaking trials before Day 3.",
+        "branches": {
+          "positive": "Deal—put 12 minutes on tomorrow at 11am and bring that teardown.",
+          "negative": "Just email me something next week."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Lock Tomorrow 12-Min Slot",
+            "text": "Let's not rush this in the hallway—I'll record a 2-min teardown of your flow tonight. Open to 12 mins tomorrow at 11am to review?",
+            "interestDelta": 22,
+            "heartCost": 0,
+            "goodFlag": "Earned tomorrow 11am",
+            "badFlag": "",
+            "coachTip": "BOSS DEFEATED! You respected his hallway crunch and locked tomorrow's call.",
+            "buyerReply": "Deal—send the invite for tomorrow at 11am."
+          },
+          {
+            "id": "b",
+            "label": "Keep Talking Now",
+            "text": "Awesome! Let me walk you through all 6 steps of our onboarding framework right now while you walk!",
+            "interestDelta": -20,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Ignored hallway time crunch",
+            "coachTip": "He's walking into a meeting—book the next step instead of lecturing now.",
+            "buyerReply": "Gotta run into my meeting—ping me next quarter."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Cold Call 25-Second Boss Script",
+      "belt": "White Belt",
+      "tag": "Boss",
+      "script": "1) 'It's a cold call—mind if I take 25 seconds, and you hang up if irrelevant?' 2) '[Trigger]—usually teams lose 30% at [Step]. Solved or on radar?' 3) 'Open to 12 mins tomorrow?'"
+    }
+  },
+  {
+    "id": "lesson-3b",
+    "chapterId": "ch-2",
+    "order": 1,
+    "mode": "call",
+    "title": "Warm Call Opener: StackFlow",
+    "buyerId": "buyer-jordan",
+    "dealValue": 6200,
+    "maxHearts": 5,
+    "timeEstimate": "3 min",
+    "xpReward": 110,
+    "initialInterest": 45,
+    "goalShort": "Turn a warm download into a 5-min funnel diagnostic.",
+    "briefingShort": "Jordan downloaded your ROI calculator 10 minutes ago. Open the call naturally without reading a script.",
+    "coachWhisper": "Reference the exact ROI calculator he downloaded and ask what sparked the download.",
+    "moveMap": {
+      "asksQuestion": { "interestDelta": 22, "label": "Natural context question" },
+      "acknowledgesObjection": { "interestDelta": 14, "label": "Low-pressure tone" },
+      "pitchesTooEarly": { "interestDelta": -22, "label": "Robotic script pitch" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Hello, Jordan speaking—sorry, who's calling?",
+        "branches": {
+          "positive": "Oh yeah, I was checking CPL numbers for our next $1k test.",
+          "negative": "Yeah, I just wanted the spreadsheet, not a sales call."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Context + Curiosity",
+            "text": "Hey Jordan, it's Sam from SellGym—saw you grabbed our CPL calculator 10 mins ago. Were you just browsing benchmarks, or gearing up for a new ad test?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Natural download opener",
+            "badFlag": "",
+            "coachTip": "Low pressure + exact context gets buyers talking immediately.",
+            "buyerReply": "Oh yeah, I'm gearing up for a $1,000 test next Monday."
+          },
+          {
+            "id": "b",
+            "label": "Hard Qualification Interrogation",
+            "text": "Hi Jordan! Thanks for downloading our lead magnet! What is your Q2 budget and timeline to buy?",
+            "interestDelta": -24,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "BANT interrogation on cold ring",
+            "coachTip": "Asking budget in sentence one kills warm calls instantly.",
+            "buyerReply": "Whoa, I just wanted a calculator—I'm hanging up."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Oh yeah, I'm gearing up for a $1,000 test next Monday.",
+        "branches": {
+          "positive": "Sure, shoot over the 3-min sandbox link and let's test the hook.",
+          "negative": "I'll just wing it on Monday."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Offer Risk-Free Hook Pre-Test",
+            "text": "Nice—want to run your ad hook through our $1,000 simulator first so you don't burn real cash on Monday?",
+            "interestDelta": 22,
+            "heartCost": 0,
+            "goodFlag": "Zero-risk value bridge",
+            "badFlag": "",
+            "coachTip": "Clean bridge straight into the Ad Sandbox!",
+            "buyerReply": "Yeah actually—send me that simulator right now."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Warm Download Call Opener",
+      "belt": "White Belt",
+      "tag": "Call",
+      "script": "'Hey [Name], saw you grabbed [Resource]—were you just browsing benchmarks, or gearing up for [Specific Project]?'"
+    }
+  },
+  {
+    "id": "lesson-4",
+    "chapterId": "ch-2",
+    "order": 2,
+    "mode": "ads",
+    "title": "$1,000 Ad Funnel Sandbox",
+    "buyerId": "buyer-jordan",
+    "dealValue": 4500,
+    "maxHearts": 5,
+    "timeEstimate": "3 min",
+    "xpReward": 130,
+    "initialInterest": 45,
+    "goalShort": "Combine Audience, Hook, Offer, and Budget Split to beat 3.0x ROAS.",
+    "briefingShort": "Jordan tests $1,000 micro-budgets weekly. Avoid broad audiences and heavy calendar CTAs.",
+    "coachWhisper": "Pair a narrow B2B role with a pain headline, interactive offer, and 60–80% prospecting budget.",
+    "audiences": [
+      {
+        "id": "broad",
+        "name": "Broad 'Business & Startups'",
+        "multiplier": 0.6,
+        "note": "Cheap clicks, mostly non-buyers with low urgency."
+      },
+      {
+        "id": "niche",
+        "name": "Solo Agency Founders & B2B Freelancers",
+        "multiplier": 1.4,
+        "note": "Laser-targeted segment feeling client acquisition pain daily."
+      }
+    ],
+    "headlines": [
+      {
+        "id": "vague",
+        "text": "\"Unlock Your True Revenue Potential Today\"",
+        "ctrBoost": 0.65,
+        "note": "Generic corporate fluff—users scroll straight past."
+      },
+      {
+        "id": "pain",
+        "text": "\"Never Freeze When a Client Asks Your Price Again\"",
+        "ctrBoost": 1.5,
+        "note": "Calls out a vivid, emotional moment every builder recognizes."
+      }
+    ],
+    "offers": [
+      {
+        "id": "demo",
+        "text": "\"Book a 45-Min Enterprise Strategy Call\"",
+        "convBoost": 0.55,
+        "note": "Way too high friction for cold social traffic."
+      },
+      {
+        "id": "sandbox",
+        "text": "\"Play 1 Live Client Reply Sim Free (3 Min)\"",
+        "convBoost": 1.5,
+        "note": "Zero friction + instant interactive proof drives high conversion."
+      }
+    ],
+    "vaultUnlock": {
+      "title": "High-ROAS Pain Hook + Zero-Friction CTA",
+      "belt": "White Belt",
+      "tag": "Ads",
+      "script": "Audience (Exact Role) + Hook ('Never [Painful Moment] Again') + Interactive 3-Min Try-Now CTA + 70/30 Prospecting/Retargeting Split."
+    }
+  },
+  {
+    "id": "lesson-5",
+    "chapterId": "ch-2",
+    "order": 3,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "BOSS: Live Discovery Call ($18k)",
+    "buyerId": "buyer-jordan",
+    "dealValue": 18000,
+    "maxHearts": 5,
+    "timeEstimate": "4 min",
+    "xpReward": 200,
+    "initialInterest": 44,
+    "goalShort": "Beat Jordan's ROI skepticism across 3 rounds to close StackFlow.",
+    "briefingShort": "Chapter 2 Boss! Jordan says your funnel simulator won't beat his internal playbooks. Prove ROI with sharp diagnosis.",
+    "coachWhisper": "Ask about current rep ramp CPL, mirror the waste, and propose a measurable 7-day sprint.",
+    "moveMap": {
+      "asksQuestion": { "interestDelta": 22, "label": "Uncovered funnel leak" },
+      "quantifiesPain": { "interestDelta": 20, "label": "Quantified wasted spend" },
+      "proposesNextStep": { "interestDelta": 18, "label": "7-day ROI sprint" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "We already have a Notion wiki of sales scripts. Why would StackFlow add another tool?",
+        "branches": {
+          "positive": "Fair—honestly nobody opens Notion before a live call.",
+          "negative": "Our reps are fine reading Notion."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Test Wiki Usage Rate",
+            "text": "Notion wikis are great for reference—out of curiosity, how often do reps rehearse objections before calls vs freezing live?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Exposed passive wiki gap",
+            "badFlag": "",
+            "coachTip": "Respecting their Notion wiki first made him admit nobody practices it!",
+            "buyerReply": "Fair—honestly nobody opens Notion before a live call, and our demo-to-close is stuck at 14%."
+          },
+          {
+            "id": "b",
+            "label": "Attack Notion Wikis",
+            "text": "Notion wikis are dead. Reading docs doesn't work—you need our simulator.",
+            "interestDelta": -22,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Attacked buyer's current setup",
+            "coachTip": "Never insult the playbook he built himself.",
+            "buyerReply": "I wrote half those playbooks. Think we're good."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Fair—honestly nobody opens Notion before a live call, and our demo-to-close is stuck at 14%.",
+        "branches": {
+          "positive": "Even a 3% bump on 40 demos/month would pay for this 10x over.",
+          "negative": "Not sure I see the ROI right now."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Tie 14% Close Rate to CAC",
+            "text": "With your $1,000/wk ad tests driving 40 demos/mo, lifting 14% to 18% saves wasted CAC immediately. Want to benchmark 5 reps for 7 days?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Tied ad CAC to close rate",
+            "badFlag": "",
+            "coachTip": "Connected his ad spend straight to close-rate lift!",
+            "buyerReply": "Lifting 14% to 18% on 40 demos pays for itself 10x. What's the 7-day sprint?"
+          },
+          {
+            "id": "b",
+            "label": "Show Pricing Table",
+            "text": "Got it—our team plan is $49/seat/month. How many seats do you want?",
+            "interestDelta": -18,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Pitched seats before impact",
+            "coachTip": "Don't quote seats before locking the ROI equation.",
+            "buyerReply": "Too early to talk seats—send me a deck."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Lifting 14% to 18% on 40 demos pays for itself 10x. What's the 7-day sprint?",
+        "branches": {
+          "positive": "Locked in—send the 5-rep sprint link for Monday.",
+          "negative": "Let's revisit next month."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Launch 5-Rep Sprint Monday",
+            "text": "5 reps run 5-min pre-call objection drills all week; we compare their close rate next Tuesday at 2pm. Ready for the invite?",
+            "interestDelta": 22,
+            "heartCost": 0,
+            "goodFlag": "Clear sprint + Tuesday review",
+            "badFlag": "",
+            "coachTip": "BOSS DEFEATED! Level 1 complete!",
+            "buyerReply": "Send the Monday sprint link and Tuesday 2pm review."
+          },
+          {
+            "id": "b",
+            "label": "Open-Ended Offer",
+            "text": "Just let me know whenever your team wants to try it out!",
+            "interestDelta": -16,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Weak close",
+            "coachTip": "Always lock the start day and review date.",
+            "buyerReply": "Sure, I'll ping you next quarter."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Passive Wiki to 7-Day Sprint Boss Play",
+      "belt": "White Belt",
+      "tag": "Boss",
+      "script": "'Wikis are great for reference—how often do reps rehearse live before calls? Let's run a 7-day 5-rep sprint and review lift next Tuesday.'"
+    }
+  },
+  {
+    "id": "lesson-6",
+    "chapterId": "ch-3",
+    "order": 1,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "BOSS: 'Competitor Is 30% Cheaper'",
+    "buyerId": "buyer-maya",
+    "dealValue": 24000,
+    "maxHearts": 5,
+    "timeEstimate": "4 min",
+    "xpReward": 220,
+    "initialInterest": 46,
+    "goalShort": "Defeat Maya's CFO price objection across 3 rounds.",
+    "briefingShort": "Zone 3 Boss! Maya's CFO wants a 30% price match to Vendor X. Defend value and win a 5-day pilot.",
+    "coachWhisper": "Never match a discount immediately—highlight why unused video courses cost more, then lock a Friday scorecard.",
+    "moveMap": {
+      "acknowledgesObjection": { "interestDelta": 14, "label": "Validated comparison" },
+      "asksQuestion": { "interestDelta": 16, "label": "Diagnostic contrast" },
+      "quantifiesPain": { "interestDelta": 16, "label": "Quantified shelfware cost" },
+      "proposesNextStep": { "interestDelta": 18, "label": "Low-risk pilot close" },
+      "discounts": { "interestDelta": -26, "label": "Knee-jerk discount" },
+      "bashesCompetitor": { "interestDelta": -28, "label": "Competitor bashing" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "We liked your demo, but Vendor X quoted 30% less for basically the same training.",
+        "branches": {
+          "positive": "Fair point—we bought a video library last year and only 12% of reps finished it.",
+          "negative": "Hmm, let me see if Vendor X can drop another 15% then."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Knee-Jerk Discount",
+            "text": "If budget is tight, I can ask my manager to match 30% off if you sign by Friday!",
+            "interestDelta": -26,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Knee-jerk discounting",
+            "coachTip": "Instant discounting signals your list price was fake and triggers a race to the bottom.",
+            "buyerReply": "Hmm, let me see if Vendor X can drop another 15% then."
+          },
+          {
+            "id": "b",
+            "label": "Calm Value Contrast",
+            "text": "Totally fair to compare—Vendor X is 30% cheaper because it's passive video without live objection sparring. Which gap hurts completion more?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Calm value contrast",
+            "badFlag": "",
+            "coachTip": "Strong contrast! Validated her math and surfaced the real risk.",
+            "buyerReply": "Fair point—we bought a video library last year and only 12% of reps finished it."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Fair point—we bought a video library last year and only 12% of reps finished it.",
+        "branches": {
+          "positive": "If you can prove 80%+ completion in 5 days, my CFO will sign off. How does the pilot work?",
+          "negative": "Okay... let me circle back internally."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "De-Risk With 5-Day Pilot",
+            "text": "Unused seats cost way more than 30%. Want to run a 5-day live sim pilot with 4 reps so you see completion before committing?",
+            "interestDelta": 20,
+            "heartCost": 0,
+            "goodFlag": "De-risked with 5-day pilot",
+            "badFlag": "",
+            "coachTip": "Eliminated shelfware fear without cutting your price!",
+            "buyerReply": "If you can prove 80%+ completion in 5 days, my CFO will sign off. How does the pilot work?"
+          },
+          {
+            "id": "b",
+            "label": "Trash Competitor",
+            "text": "Yeah, Vendor X is honestly terrible—everyone cancels them after 2 months.",
+            "interestDelta": -28,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Bashed competitor",
+            "coachTip": "Bashing competitors makes senior VPs lose trust.",
+            "buyerReply": "Okay... let me circle back internally."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "If you can prove 80%+ completion in 5 days, my CFO will sign off. How does the pilot work?",
+        "branches": {
+          "positive": "A 5-day pilot with 4 reps starting Monday makes total sense. Send the invite.",
+          "negative": "Send me a generic deck and I'll see when we have time."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Set Success Criteria + Date",
+            "text": "We onboard 4 reps Monday for 5 mins/day and review the completion scorecard Friday at 10am. Should I send the pilot link now?",
+            "interestDelta": 20,
+            "heartCost": 0,
+            "goodFlag": "Locked pilot timeline",
+            "badFlag": "",
+            "coachTip": "BOSS DEFEATED! Level 2 cleared!",
+            "buyerReply": "A 5-day pilot starting Monday makes total sense. Send the link and Friday invite."
+          },
+          {
+            "id": "b",
+            "label": "Hand Over Control",
+            "text": "Just sign up whenever your reps are free and let me know how it goes!",
+            "interestDelta": -14,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "No mutual action date",
+            "coachTip": "Unstructured pilots drift and die—always anchor a review date.",
+            "buyerReply": "Okay, I'll look at it sometime next month."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "'30% Cheaper Competitor' Value Reframe",
+      "belt": "Blue Belt",
+      "tag": "Boss",
+      "script": "'Totally fair—Vendor X is 30% cheaper because it skips [Core Outcome]. Unused licenses cost more than a 30% gap—want a 5-day pilot starting Monday with a Friday scorecard review?'"
+    }
+  },
+  {
+    "id": "lesson-7",
+    "chapterId": "ch-4",
+    "order": 1,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "BOSS: Stalled Executive Deal ($48k)",
+    "buyerId": "buyer-elena",
+    "dealValue": 48000,
+    "maxHearts": 5,
+    "timeEstimate": "5 min",
+    "xpReward": 260,
+    "initialInterest": 42,
+    "goalShort": "Align Elena and her CFO for a Friday executive review.",
+    "briefingShort": "Zone 4 Boss! CFO wants to push rollout to Q3. Arm Elena with a 3-bullet ROI memo instead of bypassing her.",
+    "coachWhisper": "Ask what metric the CFO protects most, then tie rep ramp savings directly to Friday's review.",
+    "moveMap": {
+      "acknowledgesObjection": { "interestDelta": 12, "label": "Respected CFO concern" },
+      "asksQuestion": { "interestDelta": 16, "label": "Uncovered CFO metric" },
+      "quantifiesPain": { "interestDelta": 20, "label": "Quantified 3x payback" },
+      "proposesNextStep": { "interestDelta": 18, "label": "Joint CFO review step" },
+      "escalatesBehindBack": { "interestDelta": -34, "label": "Bypassed champion" },
+      "offersPDF": { "interestDelta": -18, "label": "Passive PDF send" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Our CFO is asking why we can't just push this rollout to Q3 to protect cash flow.",
+        "branches": {
+          "positive": "Rep ramp speed—new hires take 4 months to hit quota. A 3-bullet memo would help.",
+          "negative": "Please don't email our CFO directly. We'll pause this evaluation."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Co-Author CFO Business Case",
+            "text": "Makes sense—what's the #1 metric your CFO wants protected this quarter? I'll draft a 3-bullet ROI memo you can forward directly.",
+            "interestDelta": 26,
+            "heartCost": 0,
+            "goodFlag": "Armed champion internally",
+            "badFlag": "",
+            "coachTip": "Smart multi-threading! You armed your champion internally.",
+            "buyerReply": "Rep ramp speed—new hires take 4 months to hit quota. A 3-bullet memo would help."
+          },
+          {
+            "id": "b",
+            "label": "Email CFO Directly",
+            "text": "Got it, what's your CFO's email? I'll reach out directly and explain why Q3 is a mistake.",
+            "interestDelta": -34,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Bypassed executive champion",
+            "coachTip": "Going behind a CRO's back destroys executive trust immediately.",
+            "buyerReply": "Please don't email our CFO directly. We'll pause this evaluation."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Rep ramp speed—new hires take 4 months to hit quota. A 3-bullet memo would help.",
+        "branches": {
+          "positive": "That 3x payback math makes waiting until Q3 look expensive. What should Friday's 10-min call cover?",
+          "negative": "Sure, I'll try to forward a brochure if I have time."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Tie Ramp Savings to Payback",
+            "text": "Cutting ramp by 30 days on 6 reps saves ~$72k in quota lag—3x the contract. Should we schedule a 10-min CFO review with you on Friday?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Quantified 3x ROI payback",
+            "badFlag": "",
+            "coachTip": "Quantified payback vs contract cost cleanly.",
+            "buyerReply": "That 3x payback math makes waiting until Q3 look expensive. Put 10 mins on Friday."
+          },
+          {
+            "id": "b",
+            "label": "Hope & Wait",
+            "text": "Great, I'll email a PDF brochure later this week. Let me know what he says!",
+            "interestDelta": -18,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Passive hope-and-wait",
+            "coachTip": "Never let a $48k deal float without a scheduled next step.",
+            "buyerReply": "Sure, I'll try to forward it if I have time."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "That 3x payback math makes waiting until Q3 look expensive. Put 10 mins on Friday.",
+        "branches": {
+          "positive": "Calendar invite received—see you Friday at 10am with our VP Finance.",
+          "negative": "Let's push Friday out a couple weeks until we finalize agenda."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Send Crisp 2-Item Agenda",
+            "text": "Sending Friday 10am now: 5 mins on the $72k ramp-speed model + 5 mins on Q2 rollout milestones. Does that fit your CFO?",
+            "interestDelta": 18,
+            "heartCost": 0,
+            "goodFlag": "Executive agenda locked",
+            "badFlag": "",
+            "coachTip": "BOSS DEFEATED! Level 3 complete!",
+            "buyerReply": "Spot on—calendar invite accepted. See you Friday."
+          },
+          {
+            "id": "b",
+            "label": "Full 45-Min Product Tour",
+            "text": "Awesome, I'll book 45 minutes so I can walk your CFO through every screen in our platform.",
+            "interestDelta": -14,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Over-booked CFO time",
+            "coachTip": "CFOs want 10 minutes of business math, not a 45-minute UI tour.",
+            "buyerReply": "He definitely doesn't have 45 minutes—keep it to 10."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Executive Champion CFO Co-Sell",
+      "belt": "Purple Belt",
+      "tag": "Boss",
+      "script": "'What's the #1 metric your CFO wants protected? Let's tie [Savings/Payback] to it in a 3-bullet memo and run a 10-min Friday review.'"
+    }
+  },
+  {
+    "id": "lesson-8",
+    "chapterId": "ch-5",
+    "order": 1,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "BOSS: Contract Redlines ($75k)",
+    "buyerId": "buyer-elena",
+    "dealValue": 75000,
+    "maxHearts": 5,
+    "timeEstimate": "5 min",
+    "xpReward": 300,
+    "initialInterest": 44,
+    "goalShort": "Resolve Legal's payment-term redline and keep Q4 close intact.",
+    "briefingShort": "Zone 5 Boss! Procurement demands Net-90 terms and a 20% price cut at the 11th hour. Trade concessions for signature.",
+    "coachWhisper": "Never give away terms for free—trade Net-60 only for a Friday signature and 2-year commitment.",
+    "moveMap": {
+      "acknowledgesObjection": { "interestDelta": 14, "label": "Respected procurement" },
+      "proposesNextStep": { "interestDelta": 22, "label": "Give-get trade" },
+      "discounts": { "interestDelta": -28, "label": "Unconditional concession" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Procurement flagged two blockers: they want Net-90 billing and a 20% haircut to sign this week.",
+        "branches": {
+          "positive": "Fair trade—what would a give-get look like?",
+          "negative": "We'll hold until next quarter."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Give-Get Trade",
+            "text": "Happy to work with Procurement—if we move to Net-60 to help cash flow, can we keep list pricing in exchange for Friday signature?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Clean give-get trade",
+            "badFlag": "",
+            "coachTip": "Classic high-ticket rule: never concede without getting commitment back.",
+            "buyerReply": "They might accept Net-60 at list price if there's an extra onboarding perk."
+          },
+          {
+            "id": "b",
+            "label": "Cave on Both",
+            "text": "Okay, I'll approve Net-90 and 20% off right now so we don't lose the deal!",
+            "interestDelta": -28,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Caved without getting anything",
+            "coachTip": "Caving instantly teaches Procurement to squeeze another 15%.",
+            "buyerReply": "Actually they're asking for a 90-day opt-out clause too now."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "They might accept Net-60 at list price if there's an extra onboarding perk.",
+        "branches": {
+          "positive": "A custom team onboarding workshop solves that cleanly.",
+          "negative": "Let's pause until Legal finishes."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Add Zero-Margin Value Perk",
+            "text": "Let's include a complimentary 60-min Executive Kickoff Workshop ($3k value) at zero extra fee if redlines clear by Thursday 5pm.",
+            "interestDelta": 22,
+            "heartCost": 0,
+            "goodFlag": "High-value low-cost perk",
+            "badFlag": "",
+            "coachTip": "Protected contract value with a service perk tied to Thursday deadline!",
+            "buyerReply": "Procurement loves the kickoff perk. Sending DocuSign for signature!"
+          },
+          {
+            "id": "b",
+            "label": "Cut Price 10%",
+            "text": "Alright, let's just knock 10% off the annual contract instead.",
+            "interestDelta": -16,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Unnecessary margin cut",
+            "coachTip": "Use high-perceived-value perks before cutting recurring ARR.",
+            "buyerReply": "Okay, we'll review again next week."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Procurement loves the kickoff perk. Sending DocuSign for signature!",
+        "branches": {
+          "positive": "Signed and returned! Excited for Monday kickoff.",
+          "negative": "Hold on, checking one more thing."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Confirm Sign-Off + Kickoff",
+            "text": "DocuSign is queued—once countersigned today, I'll lock Monday 10am for our Executive Kickoff with your VPs.",
+            "interestDelta": 18,
+            "heartCost": 0,
+            "goodFlag": "Closed $75k clean",
+            "badFlag": "",
+            "coachTip": "BOSS DEFEATED! Level 4 complete!",
+            "buyerReply": "Signed! See you Monday at 10am."
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Give-Get Procurement Trade",
+      "belt": "Brown Belt",
+      "tag": "Boss",
+      "script": "'If we flex on [Payment Term], can we keep list pricing in exchange for [Date] signature? We'll include [High-Value Kickoff Perk] if redlines clear by Thursday.'"
+    }
+  },
+  {
+    "id": "lesson-9",
+    "chapterId": "ch-6",
+    "order": 1,
+    "mode": "boss",
+    "isBoss": true,
+    "title": "FINAL BOSS: $150k Multi-Dept Scale",
+    "buyerId": "buyer-elena",
+    "dealValue": 150000,
+    "maxHearts": 5,
+    "timeEstimate": "5 min",
+    "xpReward": 400,
+    "initialInterest": 45,
+    "goalShort": "Expand VeloceCloud across 3 revenue departments ($150k ARR).",
+    "briefingShort": "Final War Room Boss! Turn a 1-team renewal into a 3-department enterprise expansion.",
+    "coachWhisper": "Lead with proven Q1 win metrics, propose department champions, and anchor multi-year ROI.",
+    "moveMap": {
+      "quantifiesPain": { "interestDelta": 24, "label": "Proven Q1 ROI" },
+      "asksQuestion": { "interestDelta": 18, "label": "Mapped expansion teams" },
+      "proposesNextStep": { "interestDelta": 20, "label": "Executive QBR close" }
+    },
+    "turns": [
+      {
+        "buyerMessage": "Our core SDR team loves SellGym, so we're ready to renew flat for 15 seats.",
+        "branches": {
+          "positive": "Fair point—our AE and Partnerships teams struggle with pricing pushback too.",
+          "negative": "Just send the flat renewal."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Anchor Q1 Win + Expand Scope",
+            "text": "Thrilled the SDRs lifted reply rates 28%! Where are your AEs and Partnerships reps still losing deals late-stage?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Anchored Q1 proof to expand",
+            "badFlag": "",
+            "coachTip": "Used proven internal ROI as a springboard to new departments.",
+            "buyerReply": "Our AE and Partnerships teams still lose deals on pricing pushback and CFO stalls."
+          },
+          {
+            "id": "b",
+            "label": "Accept Flat Renewal Fast",
+            "text": "Awesome! Sending the flat 15-seat renewal right away!",
+            "interestDelta": -18,
+            "heartCost": 1,
+            "goodFlag": "",
+            "badFlag": "Left $100k expansion behind",
+            "coachTip": "Never settle for a flat renewal before exploring adjacent pain.",
+            "buyerReply": "Cool, send it over."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Our AE and Partnerships teams still lose deals on pricing pushback and CFO stalls.",
+        "branches": {
+          "positive": "60 seats across all 3 teams with dedicated tracks makes huge sense.",
+          "negative": "Too complicated to roll out."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Pitch 3-Track Enterprise Rollout",
+            "text": "Adding 45 AE & Partner seats unlocks custom Brown/Black Belt tracks and cuts renewal price per seat 15%—$150k total ARR. Want the 3-dept blueprint?",
+            "interestDelta": 24,
+            "heartCost": 0,
+            "goodFlag": "Structured $150k expansion",
+            "badFlag": "",
+            "coachTip": "Rewarded expansion volume while tripling ARR!",
+            "buyerReply": "Send the 3-dept blueprint—if my VP AE signs off, we upgrade to 60 seats."
+          }
+        ]
+      },
+      {
+        "buyerMessage": "Send the 3-dept blueprint—if my VP AE signs off, we upgrade to 60 seats.",
+        "branches": {
+          "positive": "You're officially a Revenue Legend. $150k ARR closed!",
+          "negative": "Need more time."
+        },
+        "options": [
+          {
+            "id": "a",
+            "label": "Book Joint QBR Alignment",
+            "text": "Sending the blueprint now and booking 15 mins Thursday with you and your VP AE to lock Q3 targets. Deal?",
+            "interestDelta": 20,
+            "heartCost": 0,
+            "goodFlag": "Closed $150k Enterprise ARR",
+            "badFlag": "",
+            "coachTip": "FINAL BOSS DEFEATED! You reached Revenue Legend!",
+            "buyerReply": "Deal—calendar invite accepted. Let's scale all 3 teams!"
+          }
+        ]
+      }
+    ],
+    "vaultUnlock": {
+      "title": "Flat Renewal to 3x Expansion Play",
+      "belt": "Black Belt",
+      "tag": "Boss",
+      "script": "'Thrilled [Team A] lifted [Metric]! Where are [Team B & C] still losing late-stage deals? Adding them unlocks custom tracks at 15% lower per-seat cost.'"
+    }
+  }
+]
