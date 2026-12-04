@@ -11,6 +11,7 @@ import {
 import { mailer } from './mailer.mjs'
 import {
   appendAnalytics,
+  appendEarlyAccessFeedback,
   createUserRecord,
   hashPassword,
   loadUsers,
@@ -249,6 +250,7 @@ const server = http.createServer(async (req, res) => {
         'completedLevels',
         'passedPlacement',
         'proInterested',
+        'earlyAccessFeedback',
         'badges',
         'swipeVault',
         'dailyQuests',
@@ -348,6 +350,73 @@ const server = http.createServer(async (req, res) => {
       appendAnalytics(ev)
       supabaseStore.insertAnalytics(ev).catch(() => {})
       return sendJson(res, 200, { ok: true })
+    }
+
+    if (req.method === 'POST' && pathname === '/api/early-access') {
+      const body = await parseBody(req)
+      const enjoymentRating = Math.min(5, Math.max(1, Number(body.enjoymentRating || 5)))
+      const shouldContinue = String(body.shouldContinue || 'yes').slice(0, 32)
+      const willingToPay5 = String(body.willingToPay5 || 'yes_onetime').slice(0, 32)
+      const feedback = String(body.feedback || '').trim().slice(0, 2000)
+      const contactEmail = String(body.contactEmail || auth.email).trim().toLowerCase().slice(0, 160)
+      const level10Completed = Boolean(body.level10Completed)
+
+      const submission = {
+        enjoymentRating,
+        shouldContinue,
+        willingToPay5,
+        feedback,
+        contactEmail,
+        level10Completed,
+        submittedAt: new Date().toISOString(),
+      }
+
+      const updated = syncUserTimeState({
+        ...auth.record,
+        earlyAccessFeedback: submission,
+        proInterested: shouldContinue !== 'no' || Boolean(auth.record.proInterested),
+      })
+      await persistUserRecord(updated)
+
+      const fullEntry = {
+        ...submission,
+        playerEmail: auth.email,
+        playerName: updated.profile?.name || '',
+        xp: updated.xp || 0,
+        pipelineRevenue: updated.pipelineRevenue || 0,
+      }
+      appendEarlyAccessFeedback(fullEntry)
+
+      const ev = {
+        event: 'early_access_feedback_submitted',
+        email: auth.email,
+        levelNumber: 11,
+        stars: enjoymentRating,
+        outcome: willingToPay5,
+        ...submission,
+      }
+      appendAnalytics(ev)
+      supabaseStore.insertAnalytics(ev).catch(() => {})
+
+      mailer
+        .sendEarlyAccessNotification({
+          playerName: updated.profile?.name || 'Player',
+          playerEmail: auth.email,
+          contactEmail,
+          enjoymentRating,
+          shouldContinue,
+          willingToPay5,
+          feedback,
+          xp: updated.xp || 0,
+          pipelineRevenue: updated.pipelineRevenue || 0,
+          level10Completed,
+        })
+        .catch(() => {})
+
+      return sendJson(res, 200, {
+        ok: true,
+        user: sanitizeUserForClient(updated),
+      })
     }
 
     if (req.method === 'GET' && pathname === '/api/analytics/summary') {

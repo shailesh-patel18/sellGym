@@ -5,6 +5,7 @@ import path from 'node:path'
 const DATA_DIR = path.resolve('server/data')
 const USERS_FILE = path.join(DATA_DIR, 'users.json')
 const ANALYTICS_FILE = path.join(DATA_DIR, 'analytics.jsonl')
+const EARLY_ACCESS_FILE = path.join(DATA_DIR, 'early_access.jsonl')
 const SECRET_KEY = process.env.SELLGYM_AUTH_SECRET || 'sellgym-dev-secret-change-in-prod-2026'
 
 fs.mkdirSync(DATA_DIR, { recursive: true })
@@ -96,6 +97,11 @@ export function saveUsers(users) {
 export function appendAnalytics(eventObj) {
   const line = JSON.stringify({ ...eventObj, timestamp: new Date().toISOString() })
   fs.appendFileSync(ANALYTICS_FILE, `${line}\n`)
+}
+
+export function appendEarlyAccessFeedback(entry) {
+  const line = JSON.stringify({ ...entry, submittedAt: new Date().toISOString() })
+  fs.appendFileSync(EARLY_ACCESS_FILE, `${line}\n`)
 }
 
 export function readAnalyticsSummary() {

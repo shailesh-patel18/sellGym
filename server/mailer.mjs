@@ -84,6 +84,15 @@ function wrapBrandedLayout({ preheader, badge, headline, bodyHtml, ctaLabel, cta
 </html>`
 }
 
+function escapeHtml(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;')
+}
+
 async function sendMail({ to, subject, html, text }) {
   const client = getTransporter()
   if (!client) {
@@ -91,8 +100,10 @@ async function sendMail({ to, subject, html, text }) {
   }
   const fromName = process.env.SMTP_FROM_NAME || 'SellGym'
   const fromEmail = process.env.SMTP_USER
+  const configuredFrom = (process.env.EMAIL_FROM || '').trim()
+  const from = configuredFrom || `"${fromName}" <${fromEmail}>`
   const info = await client.sendMail({
-    from: `"${fromName}" <${fromEmail}>`,
+    from,
     to,
     subject,
     text,
@@ -202,6 +213,52 @@ export const mailer = {
       to,
       subject,
       text: `${headline} — Play at ${ctaUrl || 'http://127.0.0.1:4173'}`,
+      html,
+    })
+  },
+
+  async sendEarlyAccessNotification({
+    playerName,
+    playerEmail,
+    contactEmail,
+    enjoymentRating,
+    shouldContinue,
+    willingToPay5,
+    feedback,
+    xp,
+    pipelineRevenue,
+    level10Completed,
+  }) {
+    const ownerEmail = (process.env.OWNER_NOTIFICATION_EMAIL || process.env.SMTP_USER || '').trim()
+    if (!ownerEmail) return { sent: false, reason: 'OWNER_NOTIFICATION_EMAIL missing' }
+
+    const html = wrapBrandedLayout({
+      preheader: `New Level 11 Early Access feedback from ${playerName} (${enjoymentRating}/5★, $5 vote: ${willingToPay5})`,
+      badge: 'LEVEL 11 FEEDBACK',
+      headline: `New Early Access Vote from ${escapeHtml(playerName)}`,
+      bodyHtml: `
+        <table width="100%" cellspacing="0" cellpadding="8" style="background-color:#0F172A;border:1px solid #334155;border-radius:12px;margin-bottom:14px;font-size:13px;">
+          <tr><td style="color:#94A3B8;">Player</td><td align="right" style="color:#F8FAFC;font-weight:700;">${escapeHtml(playerName)} (${escapeHtml(playerEmail)})</td></tr>
+          <tr><td style="color:#94A3B8;">Invite Email</td><td align="right" style="color:#22D3EE;font-weight:700;">${escapeHtml(contactEmail || playerEmail)}</td></tr>
+          <tr><td style="color:#94A3B8;">Level 10 Finished</td><td align="right" style="color:#A3E635;font-weight:700;">${level10Completed ? 'Yes' : 'Preview / Earlier'}</td></tr>
+          <tr><td style="color:#94A3B8;">Enjoyment Rating</td><td align="right" style="color:#FBBF24;font-weight:800;">${Number(enjoymentRating)} / 5</td></tr>
+          <tr><td style="color:#94A3B8;">Continue Level 11+?</td><td align="right" style="color:#F8FAFC;font-weight:700;">${escapeHtml(shouldContinue)}</td></tr>
+          <tr><td style="color:#94A3B8;">Pay $5 Fee?</td><td align="right" style="color:#84CC16;font-weight:800;">${escapeHtml(willingToPay5)}</td></tr>
+          <tr><td style="color:#94A3B8;">Player Stats</td><td align="right" style="color:#CBD5E1;">${Number(xp || 0)} XP • $${Number(pipelineRevenue || 0).toLocaleString()}</td></tr>
+        </table>
+        <div style="background-color:#0F172A;border:1px solid #334155;border-radius:12px;padding:14px;">
+          <div style="font-size:11px;font-weight:800;text-transform:uppercase;color:#94A3B8;margin-bottom:6px;">Written Feedback</div>
+          <div style="color:#F8FAFC;white-space:pre-wrap;">${escapeHtml(feedback || '(No written comment provided)')}</div>
+        </div>
+      `,
+      ctaLabel: '',
+      ctaUrl: '',
+    })
+
+    return sendMail({
+      to: ownerEmail,
+      subject: `🚀 SellGym Level 11 Vote: ${enjoymentRating}/5 | $5: ${willingToPay5} (${playerName})`,
+      text: `Player: ${playerName} (${playerEmail})\nInvite Email: ${contactEmail || playerEmail}\nEnjoyment: ${enjoymentRating}/5\nContinue: ${shouldContinue}\nPay $5: ${willingToPay5}\nFeedback: ${feedback || '(none)'}`,
       html,
     })
   },

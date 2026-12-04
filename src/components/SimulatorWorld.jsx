@@ -47,6 +47,7 @@ import {
 } from '../engine/userDatabase'
 import BuyerCard from './BuyerCard'
 import { ChapterCompleteModal, LevelUpModal } from './CelebrationModals'
+import EarlyAccessModal from './EarlyAccessModal'
 import FastForwardSequence from './FastForwardSequence'
 import LeaderboardView from './LeaderboardView'
 import LiveComposerChips from './LiveComposerChips'
@@ -84,6 +85,7 @@ export default function SimulatorWorld({
 
   // Modals & VFX
   const [placementOpen, setPlacementOpen] = useState(false)
+  const [earlyAccessOpen, setEarlyAccessOpen] = useState(false)
   const [completedChapterModal, setCompletedChapterModal] = useState(null)
   const [levelUpModal, setLevelUpModal] = useState(null)
   const [failureVignette, setFailureVignette] = useState(false)
@@ -868,6 +870,7 @@ export default function SimulatorWorld({
                 activeLessonId={activeLesson.id}
                 onSelectLesson={startLesson}
                 onOpenPlacementTest={() => setPlacementOpen(true)}
+                onOpenEarlyAccess={() => setEarlyAccessOpen(true)}
                 compact
               />
             </aside>
@@ -1369,7 +1372,7 @@ export default function SimulatorWorld({
                         <span>{missionOutcome.won ? 'Replay for 3 stars' : 'Retry Mission'}</span>
                       </button>
 
-                      {nextMissionLesson && (
+                      {nextMissionLesson ? (
                         <button
                           type="button"
                           onClick={() => startLesson(nextMissionLesson)}
@@ -1378,6 +1381,17 @@ export default function SimulatorWorld({
                           <span>Next Mission</span>
                           <ArrowRight className="w-4 h-4" />
                         </button>
+                      ) : (
+                        missionOutcome.won && (
+                          <button
+                            type="button"
+                            onClick={() => setEarlyAccessOpen(true)}
+                            className="btn-lime min-h-[46px] px-4 rounded-xl text-xs font-extrabold inline-flex items-center gap-1.5 cursor-pointer"
+                          >
+                            <span>Level 11 Early Access &amp; Feedback</span>
+                            <ArrowRight className="w-4 h-4" />
+                          </button>
+                        )
                       )}
                     </div>
                   </motion.div>
@@ -1457,7 +1471,30 @@ export default function SimulatorWorld({
       <LevelUpModal
         level={levelUpModal?.level}
         rankTitle={levelUpModal?.rankTitle}
-        onContinue={() => setLevelUpModal(null)}
+        onContinue={() => {
+          const completedLvl = levelUpModal?.level?.number
+          setLevelUpModal(null)
+          if (completedLvl === 10) {
+            setEarlyAccessOpen(true)
+          }
+        }}
+      />
+
+      <EarlyAccessModal
+        isOpen={earlyAccessOpen}
+        onClose={() => setEarlyAccessOpen(false)}
+        record={record}
+        level10Completed={
+          isLevelComplete('lvl-10', record.lessonStars) ||
+          Boolean(record.completedLevels?.includes('lvl-10'))
+        }
+        onSubmitted={(updatedUser) => {
+          onUpdateRecord((prev) => ({
+            ...prev,
+            earlyAccessFeedback: updatedUser.earlyAccessFeedback,
+            proInterested: updatedUser.proInterested,
+          }))
+        }}
       />
     </div>
   )

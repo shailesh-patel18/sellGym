@@ -6,13 +6,14 @@ import {
   Mail,
   MessageSquare,
   PhoneCall,
+  Rocket,
   Star,
   Swords,
   TrendingUp,
   Zap,
 } from 'lucide-react'
 import { GAME_DATA } from '../engine/SimulationEngine'
-import { getChapterLessons, getLessonNodeState } from '../engine/userDatabase'
+import { getChapterLessons, getLessonNodeState, isLevelComplete } from '../engine/userDatabase'
 import ComingSoonProCard from './ComingSoonProCard'
 import PremiumGate from './PremiumGate'
 
@@ -42,8 +43,13 @@ export default function PathMap({
   activeLessonId,
   onSelectLesson,
   onOpenPlacementTest,
+  onOpenEarlyAccess,
   compact = false,
 }) {
+  const level10Complete =
+    isLevelComplete('lvl-10', record.lessonStars) ||
+    record.completedLevels?.includes('lvl-10')
+  const earlyAccessSubmitted = Boolean(record.earlyAccessFeedback)
   // Determine the single "current" lesson = first available uncompleted lesson
   let firstAvailableId = null
   for (const ch of GAME_DATA.chapters) {
@@ -251,6 +257,91 @@ export default function PathMap({
           </PremiumGate>
         )
       })}
+
+      {/* Level 11 Starting: Early Access & Feedback Gate */}
+      <div className="space-y-4">
+        <div className="flex items-center justify-between px-1">
+          <div>
+            <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#22D3EE]">
+              Level 11 • Early Access
+            </span>
+            <h2 className="text-sm sm:text-base font-extrabold text-[#F8FAFC]">
+              Next Chapter &amp; Feedback
+            </h2>
+          </div>
+          <span className="text-[11px] font-bold text-[#FBBF24]">
+            {earlyAccessSubmitted ? 'Joined ✓' : level10Complete ? 'Unlocked' : 'Coming Next'}
+          </span>
+        </div>
+
+        <div className="rounded-2xl p-3.5 border-2 border-b-4 shadow-md bg-[#1E293B] border-[#22D3EE]">
+          <div className="flex items-center justify-between gap-2">
+            <span className="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full bg-[#22D3EE]/15 text-[#22D3EE]">
+              Early Access Form
+            </span>
+            <span className="text-[11px] font-bold text-[#94A3B8]">
+              {earlyAccessSubmitted ? '1/1' : '0/1'}
+            </span>
+          </div>
+          <h3 className="text-sm font-extrabold text-[#F8FAFC] mt-1">
+            Level 11: Should We Keep Building?
+          </h3>
+          <p className="text-xs text-[#94A3B8] mt-0.5">
+            Share if you enjoyed the game &amp; vote on the $5 Early Access pass.
+          </p>
+        </div>
+
+        <div className="relative flex flex-col items-center py-2">
+          {!earlyAccessSubmitted && (
+            <motion.div
+              animate={{ y: [0, -6, 0] }}
+              transition={{ duration: 1.1, repeat: Infinity }}
+              className="mb-1.5 inline-flex items-center gap-1 rounded-full bg-[#22D3EE] text-[#0F172A] px-2.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider shadow-lg"
+            >
+              <span>{level10Complete ? 'Unlock Level 11' : 'Early Access'}</span>
+              <ChevronDown className="w-3 h-3 stroke-[3]" />
+            </motion.div>
+          )}
+
+          <motion.button
+            type="button"
+            whileHover={{ scale: 1.07 }}
+            whileTap={{ scale: 0.94 }}
+            onClick={onOpenEarlyAccess}
+            aria-label="Level 11 Early Access & Feedback Form"
+            className={`relative w-18 h-18 rounded-full flex items-center justify-center border-4 border-b-[6px] transition-all cursor-pointer ${
+              earlyAccessSubmitted
+                ? 'bg-[#84CC16] border-[#A3E635] border-b-[#4D7C0F] text-[#0F172A] shadow-[0_0_20px_rgba(132,204,22,0.3)]'
+                : 'bg-[#1E293B] border-[#22D3EE] border-b-[#0891B2] text-[#22D3EE] shadow-[0_0_26px_rgba(34,211,238,0.45)]'
+            }`}
+          >
+            {!earlyAccessSubmitted && (
+              <span
+                className="absolute -inset-2 rounded-full border-2 border-[#22D3EE]/50 animate-ping pointer-events-none"
+                aria-hidden="true"
+              />
+            )}
+            {earlyAccessSubmitted ? (
+              <Check className="w-7 h-7 stroke-[3.2]" />
+            ) : (
+              <Rocket className="w-7 h-7" />
+            )}
+            <span
+              className="absolute -top-1 -right-1 w-6 h-6 rounded-full bg-[#0F172A] border border-[#334155] text-xs flex items-center justify-center"
+              aria-hidden="true"
+            >
+              🚀
+            </span>
+          </motion.button>
+
+          <p className="mt-1.5 text-center text-[11px] font-extrabold max-w-[160px] leading-tight text-[#22D3EE]">
+            Level 11 Early Access Form
+          </p>
+          <span className="text-[10px] font-bold text-[#FBBF24]">
+            {earlyAccessSubmitted ? 'Feedback Recorded ✓' : 'Feedback & $5 Poll'}
+          </span>
+        </div>
+      </div>
 
       <ComingSoonProCard initialInterested={Boolean(record.proInterested)} />
     </div>

@@ -97,6 +97,11 @@ export function LevelUpModal({ level, rankTitle, onContinue }) {
           <p className="text-base font-bold text-[#22D3EE] mt-1">
             New Belt Unlocked: {level.belt} • Rank: {rankTitle}
           </p>
+          {level.number === 10 && (
+            <p className="text-xs sm:text-sm text-[#CBD5E1] mt-2">
+              You conquered all 10 campaign levels! Share quick feedback &amp; help shape Level 11+.
+            </p>
+          )}
         </div>
 
         {/* Share Card */}
@@ -121,7 +126,7 @@ export function LevelUpModal({ level, rankTitle, onContinue }) {
           onClick={onContinue}
           className="btn-lime w-full min-h-[52px] rounded-2xl font-extrabold text-base cursor-pointer"
         >
-          Enter Next Level →
+          {level.number === 10 ? 'Continue to Level 11 Early Access →' : 'Enter Next Level →'}
         </button>
       </motion.div>
     </div>

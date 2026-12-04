@@ -101,4 +101,10 @@ export const apiClient = {
   getLeaderboard() {
     return request('/api/leaderboard')
   },
+  submitEarlyAccess(payload) {
+    return request('/api/early-access', {
+      method: 'POST',
+      body: JSON.stringify(payload),
+    })
+  },
 }
