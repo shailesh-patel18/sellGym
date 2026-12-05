@@ -298,26 +298,22 @@ export function evaluateBadges(record, context = {}) {
 }
 
 export function buildWeeklyLeaderboard(record, serverPlayers = []) {
-  const rivals = [
-    { name: 'Priya Nair', role: 'AE', xp: 1420, streak: 12 },
-    { name: 'Marcus Cole', role: 'Founder', xp: 1180, streak: 9 },
-    { name: 'Elena Kim', role: 'SDR', xp: 940, streak: 8 },
-    { name: "Liam O'Connor", role: 'Growth', xp: 760, streak: 6 },
-    { name: 'Sofia Alvarez', role: 'Freelancer', xp: 590, streak: 5 },
-    { name: 'Devon Brooks', role: 'SDR', xp: 410, streak: 4 },
-    { name: 'Tessa Wu', role: 'Founder', xp: 280, streak: 3 },
-    { name: 'Noah Patel', role: 'Intern', xp: 160, streak: 2 },
-    { name: 'Chloe Martin', role: 'Intern', xp: 90, streak: 1 },
-  ]
+  // Only use real server players. If none yet, show just the current user.
+  const list = []
 
-  const merged = [...rivals]
   for (const sp of serverPlayers) {
-    if (!merged.some((m) => m.name === sp.name)) {
-      merged.push(sp)
-    }
+    list.push({
+      name: sp.isCurrentUser ? `${sp.name} (You)` : sp.name,
+      role: (sp.role || 'Builder').split('/')[0].trim(),
+      xp: sp.xp || 0,
+      streak: sp.streak || 1,
+      isCurrentUser: sp.isCurrentUser || false,
+    })
   }
-  if (!merged.some((m) => m.isCurrentUser)) {
-    merged.push({
+
+  // Add current user if not already in list
+  if (!list.some((m) => m.isCurrentUser)) {
+    list.push({
       name: `${record.profile.name} (You)`,
       role: record.profile.role.split('/')[0].trim(),
       xp: record.weeklyXp || record.xp || 0,
@@ -326,7 +322,7 @@ export function buildWeeklyLeaderboard(record, serverPlayers = []) {
     })
   }
 
-  return merged
+  return list
     .sort((a, b) => b.xp - a.xp)
     .slice(0, 10)
     .map((entry, idx) => ({

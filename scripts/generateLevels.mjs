@@ -233,6 +233,7 @@ function buildTurns(buyer, topic, roundsCount, levelNum) {
       options: [
         {
           id: 'a',
+          category: 'diagnostic',
           label: isFinal ? 'Lock Mutual Next Step' : r === 1 ? 'Diagnostic Pivot' : 'Quantify Impact + Proof',
           text: isFinal
             ? `Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for ${buyer.company}. Does that work?`
@@ -243,14 +244,15 @@ function buildTurns(buyer, topic, roundsCount, levelNum) {
           heartCost: 0,
           goodFlag: isFinal ? 'Locked specific next step' : `Strong ${topic} diagnosis`,
           coachTip: isFinal
-            ? 'Crisp mutual action step closes the loop cleanly!'
-            : 'Diagnostic questions and quantified risk move high-level buyers forward.',
+            ? `Locked concrete Thursday alignment for ${buyer.company} on ${topic}!`
+            : `Diagnostic framing around ${buyer.company}'s ${topic} bottleneck raised ${buyer.name}'s trust.`,
           buyerReply: isFinal
             ? `Thursday 10am works—send the invite!`
             : `Honestly, ${topic} conversion drop-off is costing us real pipeline right now.`,
         },
         {
           id: 'b',
+          category: r === 1 ? 'destructive' : 'risky',
           label: 'Generic Pitch / Concession',
           text:
             r === 1
@@ -259,7 +261,7 @@ function buildTurns(buyer, topic, roundsCount, levelNum) {
           interestDelta: interestDown,
           heartCost: 1,
           badFlag: 'Generic pitch / premature concession',
-          coachTip: 'Buzzwords, blind PDFs, and premature discounts sink buyer trust.',
+          coachTip: `Sending clichés or heavy demo demands to ${buyer.name} (${buyer.traits[0]}) destroys ${topic} leverage.`,
           buyerReply: `That sounds like every other vendor blast. Passing for now.`,
         },
       ],

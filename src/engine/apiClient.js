@@ -32,6 +32,26 @@ async function request(path, options = {}) {
   return data
 }
 
+// Debounced save: batches rapid state updates into a single PUT /api/me
+let _saveTimer = null
+let _pendingRecord = null
+
+export function scheduleSave(record, onSaved) {
+  _pendingRecord = record
+  if (_saveTimer) clearTimeout(_saveTimer)
+  _saveTimer = setTimeout(async () => {
+    if (!_pendingRecord) return
+    const toSave = _pendingRecord
+    _pendingRecord = null
+    try {
+      const res = await apiClient.updateMe(toSave)
+      if (onSaved) onSaved(res.user)
+    } catch {
+      // Best-effort — localStorage already has the data
+    }
+  }, 1500)
+}
+
 export const apiClient = {
   register(payload) {
     return request('/api/auth/register', {

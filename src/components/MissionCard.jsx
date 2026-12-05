@@ -1,9 +1,13 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ChevronDown, ChevronUp, Clock, DollarSign, Sparkles, Star, Target } from 'lucide-react'
 
-export default function MissionCard({ lesson, buyer }) {
-  const [expanded, setExpanded] = useState(false)
+export default function MissionCard({ lesson, buyer, isFirstAttempt = true }) {
+  const [expanded, setExpanded] = useState(isFirstAttempt)
+
+  useEffect(() => {
+    setExpanded(isFirstAttempt)
+  }, [lesson.id, isFirstAttempt])
 
   return (
     <motion.div

@@ -149,22 +149,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Opening the Call diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Opening the Call bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -178,22 +180,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Opening the Call!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -347,22 +351,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Opening the Call diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Opening the Call bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -376,22 +382,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Opening the Call!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -545,22 +553,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Opening the Call pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Opening the Call diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Opening the Call bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -574,22 +584,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Opening the Call lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Opening the Call diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Opening the Call bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Opening the Call conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -603,22 +615,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Opening the Call!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Opening the Call leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -782,22 +796,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Asking Diagnostic Questions bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -811,22 +827,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Asking Diagnostic Questions!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -980,22 +998,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Asking Diagnostic Questions!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1149,22 +1169,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Asking Diagnostic Questions pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Asking Diagnostic Questions bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1178,22 +1200,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like FreightGrid usually lose 20–30% margin on Asking Diagnostic Questions lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking Diagnostic Questions diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Asking Diagnostic Questions bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Asking Diagnostic Questions conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1207,22 +1231,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for FreightGrid on Asking Diagnostic Questions!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Asking Diagnostic Questions leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1386,22 +1412,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Uncovering Hidden Pain bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1415,22 +1443,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Uncovering Hidden Pain!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1584,22 +1614,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Uncovering Hidden Pain bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1613,22 +1645,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for FreightGrid on Uncovering Hidden Pain!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1782,22 +1816,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Uncovering Hidden Pain pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around StackFlow's Uncovering Hidden Pain bottleneck raised Jordan Vance's trust.",
                   "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1811,22 +1847,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like StackFlow usually lose 20–30% margin on Uncovering Hidden Pain lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Strong Uncovering Hidden Pain diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around StackFlow's Uncovering Hidden Pain bottleneck raised Jordan Vance's trust.",
                   "buyerReply": "Honestly, Uncovering Hidden Pain conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1840,22 +1878,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
                   "interestDelta": 24,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for StackFlow on Uncovering Hidden Pain!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -24,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Uncovering Hidden Pain leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]

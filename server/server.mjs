@@ -113,8 +113,8 @@ const server = http.createServer(async (req, res) => {
       const email = (body.email || '').trim().toLowerCase()
       const name = (body.name || '').trim()
       const password = (body.password || '').trim()
-      if (!email || !name || password.length < 4) {
-        return sendJson(res, 400, { error: 'Valid name, email, and 4+ char password required.' })
+      if (!email || !name || password.length < 8) {
+        return sendJson(res, 400, { error: 'Valid name, email, and 8+ char password required.' })
       }
 
       const existing = await getUserRecord(email)
@@ -151,7 +151,7 @@ const server = http.createServer(async (req, res) => {
       await persistUserRecord(record)
       const regEvent = { event: 'user_registered', email, role: record.profile.role }
       appendAnalytics(regEvent)
-      supabaseStore.insertAnalytics(regEvent).catch(() => {})
+      supabaseStore.insertAnalytics(regEvent).catch(() => { })
 
       // Fire branded Welcome email asynchronously via SMTP
       const origin = `http://${req.headers.host || `${HOST}:${PORT}`}`
@@ -163,7 +163,7 @@ const server = http.createServer(async (req, res) => {
           referralCode: record.profile.referralCode,
           appUrl: origin,
         })
-        .catch(() => {})
+        .catch(() => { })
 
       return sendJson(res, 201, {
         token: signToken(email),
@@ -195,7 +195,7 @@ const server = http.createServer(async (req, res) => {
       }
       const code = String(crypto.randomInt(100000, 999999))
       resetCodes.set(email, { code, expiresAt: Date.now() + 15 * 60 * 1000 })
-      await mailer.sendPasswordResetEmail({ to: email, name: existing.profile.name, resetCode: code }).catch(() => {})
+      await mailer.sendPasswordResetEmail({ to: email, name: existing.profile.name, resetCode: code }).catch(() => { })
       return sendJson(res, 200, { ok: true, message: '6-digit reset code sent to your email.' })
     }
 
@@ -208,8 +208,8 @@ const server = http.createServer(async (req, res) => {
       if (!entry || entry.code !== code || Date.now() > entry.expiresAt) {
         return sendJson(res, 400, { error: 'Invalid or expired reset code.' })
       }
-      if (newPassword.length < 4) {
-        return sendJson(res, 400, { error: 'New password must be at least 4 characters.' })
+      if (newPassword.length < 8) {
+        return sendJson(res, 400, { error: 'New password must be at least 8 characters.' })
       }
       const existing = await getUserRecord(email)
       if (!existing) return sendJson(res, 404, { error: 'User not found.' })
@@ -274,7 +274,7 @@ const server = http.createServer(async (req, res) => {
             xp: synced.xp,
             pipelineRevenue: synced.pipelineRevenue,
           })
-          .catch(() => {})
+          .catch(() => { })
       }
 
       return sendJson(res, 200, { user: sanitizeUserForClient(synced) })
@@ -301,7 +301,7 @@ const server = http.createServer(async (req, res) => {
         draftLength: (body.body || '').length,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => {})
+      supabaseStore.insertAnalytics(ev).catch(() => { })
       return sendJson(res, 200, result)
     }
 
@@ -323,7 +323,7 @@ const server = http.createServer(async (req, res) => {
         interest: result.interest,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => {})
+      supabaseStore.insertAnalytics(ev).catch(() => { })
       return sendJson(res, 200, result)
     }
 
@@ -340,7 +340,7 @@ const server = http.createServer(async (req, res) => {
         stars: result.stars,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => {})
+      supabaseStore.insertAnalytics(ev).catch(() => { })
       return sendJson(res, 200, result)
     }
 
@@ -348,7 +348,7 @@ const server = http.createServer(async (req, res) => {
       const body = await parseBody(req)
       const ev = { ...body, email: auth.email }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => {})
+      supabaseStore.insertAnalytics(ev).catch(() => { })
       return sendJson(res, 200, { ok: true })
     }
 

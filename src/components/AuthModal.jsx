@@ -73,8 +73,8 @@ export default function AuthModal({
       setError('Please enter your name to create your player profile.')
       return
     }
-    if (password.trim().length < 4) {
-      setError('Please enter a password (at least 4 characters).')
+    if (password.trim().length < 8) {
+      setError('Please enter a password (at least 8 characters).')
       return
     }
 
@@ -90,18 +90,18 @@ export default function AuthModal({
       const authRes =
         mode === 'register'
           ? await apiClient.register({
-              name: name.trim(),
-              email: cleanEmail,
-              password: password.trim(),
-              role,
-              startingLevel: startingTrack === 'level2' ? 2 : 1,
-              initialXp: earnedPoints,
-              referredBy: refCode,
-            })
+            name: name.trim(),
+            email: cleanEmail,
+            password: password.trim(),
+            role,
+            startingLevel: startingTrack === 'level2' ? 2 : 1,
+            initialXp: earnedPoints,
+            referredBy: refCode,
+          })
           : await apiClient.login({
-              email: cleanEmail,
-              password: password.trim(),
-            })
+            email: cleanEmail,
+            password: password.trim(),
+          })
 
       setAuthToken(authRes.token)
       const levelPayload = await apiClient.getLevels()
@@ -157,11 +157,10 @@ export default function AuthModal({
               setMode('register')
               setError('')
             }}
-            className={`min-h-[44px] rounded-xl text-sm font-extrabold cursor-pointer transition-colors ${
-              mode === 'register'
+            className={`min-h-[44px] rounded-xl text-sm font-extrabold cursor-pointer transition-colors ${mode === 'register'
                 ? 'bg-[#84CC16] text-[#0F172A]'
                 : 'text-[#94A3B8] hover:text-[#F8FAFC]'
-            }`}
+              }`}
           >
             Register Free
           </button>
@@ -171,11 +170,10 @@ export default function AuthModal({
               setMode('login')
               setError('')
             }}
-            className={`min-h-[44px] rounded-xl text-sm font-extrabold cursor-pointer transition-colors ${
-              mode === 'login'
+            className={`min-h-[44px] rounded-xl text-sm font-extrabold cursor-pointer transition-colors ${mode === 'login'
                 ? 'bg-[#84CC16] text-[#0F172A]'
                 : 'text-[#94A3B8] hover:text-[#F8FAFC]'
-            }`}
+              }`}
           >
             Login
           </button>
@@ -232,14 +230,33 @@ export default function AuthModal({
               )}
             </div>
             {(mode !== 'forgot' || resetSent) && (
-              <input
-                id="auth-password"
-                type="password"
-                value={password}
-                onChange={(e) => setPassword(e.target.value)}
-                placeholder="••••••••"
-                className="w-full min-h-[48px] px-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#84CC16] focus:outline-none text-sm text-[#F8FAFC] placeholder-[#64748B]"
-              />
+              <>
+                <input
+                  id="auth-password"
+                  type="password"
+                  value={password}
+                  onChange={(e) => setPassword(e.target.value)}
+                  placeholder="••••••••"
+                  className="w-full min-h-[48px] px-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#84CC16] focus:outline-none text-sm text-[#F8FAFC] placeholder-[#64748B]"
+                />
+                {(mode === 'register' || (mode === 'forgot' && resetSent)) && (() => {
+                  const len = password.length
+                  const hasMix = /[A-Za-z]/.test(password) && /[0-9!@#$%^&*()_+\-=[\]{};':"\\|,.<>/?]/.test(password)
+                  const tier = len === 0 ? 0 : len < 8 ? 1 : len >= 10 && hasMix ? 3 : 2
+                  const label = tier === 0 ? 'Minimum 8 characters' : tier === 1 ? 'Weak — needs 8+ chars' : tier === 2 ? 'Okay — add numbers or symbols' : 'Strong'
+                  const labelColor = tier === 0 ? 'text-[#64748B]' : tier === 1 ? 'text-[#EF4444]' : tier === 2 ? 'text-[#F59E0B]' : 'text-[#84CC16]'
+                  return (
+                    <div className="mt-2 space-y-1">
+                      <div className="grid grid-cols-3 gap-1.5" aria-hidden="true">
+                        <div className={`h-1 rounded-full transition-colors ${tier >= 1 ? (tier === 1 ? 'bg-[#EF4444]' : tier === 2 ? 'bg-[#F59E0B]' : 'bg-[#84CC16]') : 'bg-[#334155]'}`} />
+                        <div className={`h-1 rounded-full transition-colors ${tier >= 2 ? (tier === 2 ? 'bg-[#F59E0B]' : 'bg-[#84CC16]') : 'bg-[#334155]'}`} />
+                        <div className={`h-1 rounded-full transition-colors ${tier >= 3 ? 'bg-[#84CC16]' : 'bg-[#334155]'}`} />
+                      </div>
+                      <p className={`text-[11px] font-medium ${labelColor}`}>{label}</p>
+                    </div>
+                  )
+                })()}
+              </>
             )}
           </div>
 

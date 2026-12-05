@@ -13,7 +13,7 @@ import ProductShowcase from './components/ProductShowcase'
 import ProgressionRoadmap from './components/ProgressionRoadmap'
 import SellGymLogo from './components/SellGymLogo'
 import SimulatorWorld from './components/SimulatorWorld'
-import { apiClient, getAuthToken, setAuthToken } from './engine/apiClient'
+import { apiClient, getAuthToken, scheduleSave, setAuthToken } from './engine/apiClient'
 import { GAME_DATA, hydrateGameDataFromServer } from './engine/SimulationEngine'
 import { soundEngine } from './engine/soundEngine'
 
@@ -32,9 +32,12 @@ export default function App() {
     Promise.all([apiClient.getMe(), apiClient.getLevels()])
       .then(([meRes, lvlRes]) => {
         hydrateGameDataFromServer(lvlRes.levels, lvlRes.badges)
+        // Server is source of truth — always use server state on login
         setUserRecord(meRes.user)
       })
-      .catch(() => {
+      .catch((err) => {
+        // Token invalid or server unreachable — clear token so user is not stuck
+        console.warn('Session restore failed:', err.message)
         setAuthToken(null)
       })
   }, [])
@@ -67,7 +70,7 @@ export default function App() {
     setUserRecord((prev) => {
       if (!prev) return prev
       const next = typeof updater === 'function' ? updater(prev) : updater
-      apiClient.updateMe(next).catch(() => {})
+      scheduleSave(next)
       return next
     })
   }
@@ -176,7 +179,7 @@ export default function App() {
 
           <ProductShowcase />
 
-          <ComparisonSection />
+          <ComparisonSection onTryLevel1={scrollToMiniSim} />
 
           <FoundingPerks />
 

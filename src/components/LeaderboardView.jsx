@@ -7,14 +7,23 @@ const LEAGUE_TIERS = ['Bronze', 'Silver', 'Gold', 'Diamond']
 
 export default function LeaderboardView({ record, onBack }) {
   const [serverPlayers, setServerPlayers] = useState([])
+  const [loading, setLoading] = useState(true)
 
   useEffect(() => {
+    let active = true
+    setLoading(true)
     apiClient
       .getLeaderboard()
       .then((res) => {
-        if (res?.realPlayers) setServerPlayers(res.realPlayers)
+        if (active && res?.realPlayers) setServerPlayers(res.realPlayers)
       })
       .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false)
+      })
+    return () => {
+      active = false
+    }
   }, [])
 
   const rows = buildWeeklyLeaderboard(record, serverPlayers)
@@ -59,50 +68,83 @@ export default function LeaderboardView({ record, onBack }) {
         </div>
 
         <div className="space-y-2">
-          {rows.map((row) => (
-            <div
-              key={`${row.rank}-${row.name}`}
-              className={`rounded-2xl px-4 py-3 border flex items-center justify-between gap-3 ${
-                row.isCurrentUser
-                  ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
-                  : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
-              }`}
-            >
-              <div className="flex items-center gap-3 min-w-0">
-                <span className="w-7 text-center text-sm font-extrabold text-[#FBBF24]">
-                  {row.rank === 1 ? (
-                    <Crown className="w-4 h-4 mx-auto text-[#F59E0B]" />
-                  ) : (
-                    `#${row.rank}`
-                  )}
-                </span>
-                <div className="min-w-0">
-                  <p className="text-sm font-extrabold truncate">{row.name}</p>
-                  <p className="text-[11px] text-[#94A3B8]">{row.role}</p>
+          {loading ? (
+            [0, 1, 2].map((idx) => (
+              <div
+                key={`skeleton-${idx}`}
+                className="rounded-2xl px-4 py-3.5 border border-[#334155] bg-[#0F172A] flex items-center justify-between gap-3 animate-pulse"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-7 h-5 rounded bg-[#1E293B]" />
+                  <div className="space-y-1.5">
+                    <div className="w-28 h-3.5 rounded bg-[#1E293B]" />
+                    <div className="w-16 h-2.5 rounded bg-[#1E293B]" />
+                  </div>
+                </div>
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-3.5 rounded bg-[#1E293B]" />
+                  <div className="w-16 h-4 rounded bg-[#1E293B]" />
                 </div>
               </div>
+            ))
+          ) : (
+            <>
+              {rows.map((row) => (
+                <div
+                  key={`${row.rank}-${row.name}`}
+                  className={`rounded-2xl px-4 py-3 border flex items-center justify-between gap-3 ${
+                    row.isCurrentUser
+                      ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
+                      : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
+                  }`}
+                >
+                  <div className="flex items-center gap-3 min-w-0">
+                    <span className="w-7 text-center text-sm font-extrabold text-[#FBBF24]">
+                      {row.rank === 1 ? (
+                        <Crown className="w-4 h-4 mx-auto text-[#F59E0B]" />
+                      ) : (
+                        `#${row.rank}`
+                      )}
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-sm font-extrabold truncate">{row.name}</p>
+                      <p className="text-[11px] text-[#94A3B8]">{row.role}</p>
+                    </div>
+                  </div>
 
-              <div className="flex items-center gap-3 shrink-0">
-                <span className="inline-flex items-center gap-1 text-xs font-bold text-[#FBBF24]">
-                  <Flame className="w-3.5 h-3.5 fill-[#F59E0B] text-[#F59E0B]" />
-                  {row.streak}d
-                </span>
-                <span className="text-sm font-extrabold text-[#A3E635] tabular-nums">
-                  {row.xp} XP
-                </span>
-                {row.zone === 'promote' && (
-                  <span className="inline-flex items-center gap-0.5 text-[10px] font-extrabold text-[#84CC16] bg-[#84CC16]/15 px-2 py-0.5 rounded-full">
-                    <ArrowUp className="w-3 h-3" /> Promote
-                  </span>
-                )}
-                {row.zone === 'demote' && (
-                  <span className="inline-flex items-center gap-0.5 text-[10px] font-extrabold text-[#EF4444] bg-[#EF4444]/15 px-2 py-0.5 rounded-full">
-                    <ArrowDown className="w-3 h-3" /> Demote
-                  </span>
-                )}
-              </div>
-            </div>
-          ))}
+                  <div className="flex items-center gap-3 shrink-0">
+                    <span className="inline-flex items-center gap-1 text-xs font-bold text-[#FBBF24]">
+                      <Flame className="w-3.5 h-3.5 fill-[#F59E0B] text-[#F59E0B]" />
+                      {row.streak}d
+                    </span>
+                    <span className="text-sm font-extrabold text-[#A3E635] tabular-nums">
+                      {row.xp} XP
+                    </span>
+                    {row.zone === 'promote' && (
+                      <span className="inline-flex items-center gap-0.5 text-[10px] font-extrabold text-[#84CC16] bg-[#84CC16]/15 px-2 py-0.5 rounded-full">
+                        <ArrowUp className="w-3 h-3" /> Promote
+                      </span>
+                    )}
+                    {row.zone === 'demote' && (
+                      <span className="inline-flex items-center gap-0.5 text-[10px] font-extrabold text-[#EF4444] bg-[#EF4444]/15 px-2 py-0.5 rounded-full">
+                        <ArrowDown className="w-3 h-3" /> Demote
+                      </span>
+                    )}
+                  </div>
+                </div>
+              ))}
+              {rows.length < 3 && (
+                <div className="rounded-2xl border border-dashed border-[#334155] bg-[#0F172A]/60 px-4 py-4 text-center space-y-1">
+                  <p className="text-xs font-extrabold text-[#F8FAFC]">
+                    Real-player cohort is just warming up
+                  </p>
+                  <p className="text-[11px] text-[#94A3B8]">
+                    Only verified SellGym players appear here — complete lessons to climb as new challengers join.
+                  </p>
+                </div>
+              )}
+            </>
+          )}
         </div>
       </div>
     </main>

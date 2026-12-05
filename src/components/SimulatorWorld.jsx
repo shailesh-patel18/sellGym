@@ -120,8 +120,13 @@ export default function SimulatorWorld({
   const [selectedHeadline, setSelectedHeadline] = useState('pain')
   const [selectedOffer, setSelectedOffer] = useState('sandbox')
   const [prospectingPct, setProspectingPct] = useState(70)
+
+  // Ads attempt counter & result
   const [adAttempt, setAdAttempt] = useState(1)
   const [adSimResult, setAdSimResult] = useState(null)
+
+  // API error state — shown as a dismissible banner with Retry button
+  const [simError, setSimError] = useState(null)
 
   useEffect(() => {
     analytics.track('lesson_started', {
@@ -379,6 +384,7 @@ export default function SimulatorWorld({
   const handleSendColdEmail = async (e) => {
     e.preventDefault()
     if (inboxSimResult || record.hearts <= 0) return
+    setSimError(null)
     try {
       const result = await apiClient.simulateEmail(activeLesson.id, subject, emailBody)
       // Attach expertExample returned from server onto lesson copy for FastForward diff
@@ -400,7 +406,7 @@ export default function SimulatorWorld({
         })
       }, 2850)
     } catch {
-      // Ignore network hiccup
+      setSimError('Connection issue — the server did not respond. Check your connection and try again.')
     }
   }
 
@@ -409,7 +415,7 @@ export default function SimulatorWorld({
     if (isSuspense || missionOutcome || record.hearts <= 0) return
     const text = (rawText ?? option?.text ?? '').trim()
     if (!text) return
-
+    setSimError(null)
     const currentTurn = activeLesson.turns[turnIndex]
     soundEngine.playTap()
     setIsSuspense(true)
@@ -501,6 +507,7 @@ export default function SimulatorWorld({
       }, 1050)
     } catch {
       setIsSuspense(false)
+      setSimError('Connection issue — the server did not respond. Try submitting again.')
     }
   }
 
@@ -508,6 +515,7 @@ export default function SimulatorWorld({
   const handleLaunchCampaign = async () => {
     if (isSuspense || missionOutcome || record.hearts <= 0) return
     soundEngine.playTap()
+    setSimError(null)
     setIsSuspense(true)
     soundEngine.playSuspense()
 
@@ -558,6 +566,7 @@ export default function SimulatorWorld({
       }, 1200)
     } catch {
       setIsSuspense(false)
+      setSimError('Connection issue — campaign could not be evaluated. Try again.')
     }
   }
 
@@ -607,7 +616,7 @@ export default function SimulatorWorld({
         : `${activeBuyer.name} is weighing your reply...`
 
   return (
-    <div className="min-h-screen bg-[#0F172A] bg-gym-grid text-[#F8FAFC] flex flex-col relative pb-20 md:pb-0">
+    <div className="min-h-screen bg-[#0F172A] bg-gym-grid text-[#F8FAFC] flex flex-col relative pb-20 md:pb-0 overflow-x-hidden">
       {/* Red Vignette Flash on Failure / Heart Loss */}
       <AnimatePresence>
         {failureVignette && (
@@ -632,9 +641,8 @@ export default function SimulatorWorld({
             className="pointer-events-none fixed inset-0 z-50 flex items-center justify-center bg-[#0F172A]/75 backdrop-blur-xs px-4"
           >
             <div
-              className={`rounded-3xl bg-[#1E293B] border-2 px-8 py-6 text-center shadow-2xl ${
-                isBossLesson ? 'border-[#EF4444]' : 'border-[#84CC16]'
-              }`}
+              className={`rounded-3xl bg-[#1E293B] border-2 px-8 py-6 text-center shadow-2xl ${isBossLesson ? 'border-[#EF4444]' : 'border-[#84CC16]'
+                }`}
             >
               <div className="inline-flex items-center gap-2 text-xs font-extrabold uppercase tracking-[0.22em] text-[#22D3EE] mb-1">
                 {isBossLesson ? (
@@ -645,9 +653,8 @@ export default function SimulatorWorld({
                 <span>{isBossLesson ? 'Boss Encounter' : 'Simulation Engaged'}</span>
               </div>
               <p
-                className={`text-3xl sm:text-4xl font-extrabold tracking-tight ${
-                  isBossLesson ? 'text-[#EF4444]' : 'text-[#84CC16]'
-                }`}
+                className={`text-3xl sm:text-4xl font-extrabold tracking-tight ${isBossLesson ? 'text-[#EF4444]' : 'text-[#84CC16]'
+                  }`}
               >
                 {isBossLesson ? 'BOSS BATTLE!' : 'MISSION START'}
               </p>
@@ -706,20 +713,22 @@ export default function SimulatorWorld({
               {Array.from({ length: MAX_HEARTS }).map((_, idx) => (
                 <Heart
                   key={idx}
-                  className={`w-3.5 h-3.5 ${
-                    idx < record.hearts ? 'text-[#EF4444] fill-[#EF4444]' : 'text-[#475569]'
-                  }`}
+                  className={`w-3.5 h-3.5 ${idx < record.hearts ? 'text-[#EF4444] fill-[#EF4444]' : 'text-[#475569]'
+                    }`}
                 />
               ))}
               {record.hearts < MAX_HEARTS && countdownMs > 0 && (
-                <span className="text-[10px] font-extrabold text-[#22D3EE] ml-1 tabular-nums">
+                <span
+                  aria-live="off"
+                  className="text-[10px] font-extrabold text-[#22D3EE] ml-1 tabular-nums"
+                >
                   {formatCountdown(countdownMs)}
                 </span>
               )}
             </div>
 
             {/* XP Bar + 10-Tier Rank */}
-            <div className="hidden xl:flex items-center gap-2.5 rounded-xl bg-[#1E293B] border border-[#334155] px-3 py-1.5">
+            <div className="hidden lg:flex items-center gap-2.5 rounded-xl bg-[#1E293B] border border-[#334155] px-3 py-1.5">
               <div>
                 <div className="flex items-center justify-between gap-3 text-[11px] font-extrabold">
                   <span className="text-[#22D3EE]">{rankInfo.title}</span>
@@ -739,11 +748,10 @@ export default function SimulatorWorld({
               <button
                 type="button"
                 onClick={() => setScreen(screen === 'quests' ? 'lesson' : 'quests')}
-                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${
-                  screen === 'quests'
-                    ? 'bg-[#F59E0B] text-[#0F172A] border-[#B45309]'
-                    : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
-                }`}
+                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'quests'
+                  ? 'bg-[#F59E0B] text-[#0F172A] border-[#B45309]'
+                  : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
+                  }`}
               >
                 <Gift className="w-3.5 h-3.5" />
                 <span>Quests</span>
@@ -752,11 +760,10 @@ export default function SimulatorWorld({
               <button
                 type="button"
                 onClick={() => setScreen(screen === 'vault' ? 'lesson' : 'vault')}
-                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${
-                  screen === 'vault'
-                    ? 'bg-[#F59E0B] text-[#0F172A] border-[#B45309]'
-                    : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
-                }`}
+                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'vault'
+                  ? 'bg-[#F59E0B] text-[#0F172A] border-[#B45309]'
+                  : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
+                  }`}
               >
                 <BookmarkCheck className="w-3.5 h-3.5" />
                 <span>Vault ({record.swipeVault.length})</span>
@@ -765,11 +772,10 @@ export default function SimulatorWorld({
               <button
                 type="button"
                 onClick={() => setScreen(screen === 'leaderboard' ? 'lesson' : 'leaderboard')}
-                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${
-                  screen === 'leaderboard'
-                    ? 'bg-[#22D3EE] text-[#0F172A] border-[#0891B2]'
-                    : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
-                }`}
+                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'leaderboard'
+                  ? 'bg-[#22D3EE] text-[#0F172A] border-[#0891B2]'
+                  : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
+                  }`}
               >
                 <Trophy className="w-3.5 h-3.5" />
                 <span>{record.league}</span>
@@ -778,11 +784,10 @@ export default function SimulatorWorld({
               <button
                 type="button"
                 onClick={() => setScreen(screen === 'profile' ? 'lesson' : 'profile')}
-                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${
-                  screen === 'profile'
-                    ? 'bg-[#84CC16] text-[#0F172A] border-[#4D7C0F]'
-                    : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
-                }`}
+                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'profile'
+                  ? 'bg-[#84CC16] text-[#0F172A] border-[#4D7C0F]'
+                  : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
+                  }`}
               >
                 <User className="w-3.5 h-3.5" />
                 <span>Profile</span>
@@ -824,7 +829,7 @@ export default function SimulatorWorld({
 
       {/* SUB-VIEWS */}
       {screen === 'quests' && (
-        <main className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 flex-1 space-y-5">
+        <main className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-8 flex-1 space-y-5">
           <div className="flex items-center justify-between">
             <h1 className="text-2xl font-extrabold text-[#F8FAFC]">Daily Quests &amp; Streak</h1>
             <button
@@ -861,10 +866,37 @@ export default function SimulatorWorld({
 
       {/* 3-COLUMN GAME HUD LESSON SCREEN */}
       {screen === 'lesson' && (
-        <main className="max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 flex-1">
+        <main className="max-w-[1440px] w-full mx-auto px-4 sm:px-6 py-5 sm:py-6 pb-24 md:pb-6 flex-1">
+          {simError && (
+            <div className="mb-4 rounded-2xl bg-[#EF4444]/15 border border-[#EF4444]/60 px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div className="flex items-start gap-2 text-sm font-bold text-[#EF4444]">
+                <AlertTriangle className="w-4 h-4 shrink-0 mt-0.5" />
+                <span>{simError}</span>
+              </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <button
+                  type="button"
+                  onClick={() => { setSimError(null); setIsSuspense(false) }}
+                  className="px-3 py-1.5 rounded-xl bg-[#EF4444] text-white text-xs font-extrabold cursor-pointer hover:bg-[#DC2626]"
+                >
+                  Retry
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setSimError(null)}
+                  className="text-xs font-bold text-[#64748B] hover:text-[#F8FAFC] cursor-pointer"
+                >
+                  Dismiss
+                </button>
+              </div>
+            </div>
+          )}
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-start">
             {/* LEFT: Winding Vertical Path Map (10 Levels / 90 Lessons) */}
-            <aside className="lg:col-span-3 order-3 lg:order-1 rounded-3xl bg-[#1E293B] border-2 border-[#334155] p-4 max-h-[780px] overflow-y-auto">
+            <aside
+              id="path-map-drawer"
+              className="lg:col-span-3 order-3 lg:order-1 rounded-3xl bg-[#1E293B]/80 border-2 border-[#334155]/70 p-4 pb-0 max-h-[780px] overflow-y-auto relative"
+            >
               <PathMap
                 record={record}
                 activeLessonId={activeLesson.id}
@@ -873,11 +905,19 @@ export default function SimulatorWorld({
                 onOpenEarlyAccess={() => setEarlyAccessOpen(true)}
                 compact
               />
+              <div
+                aria-hidden="true"
+                className="sticky bottom-0 -mx-4 h-10 bg-gradient-to-t from-[#1E293B] via-[#1E293B]/80 to-transparent pointer-events-none"
+              />
             </aside>
 
             {/* CENTER: Mission Card + Action Workspace */}
-            <section className="lg:col-span-5 order-2 rounded-3xl bg-[#1E293B] border-2 border-[#334155] p-4 sm:p-6 shadow-[0_20px_50px_-15px_rgba(2,6,23,0.9)] space-y-5">
-              <MissionCard lesson={activeLesson} buyer={activeBuyer} />
+            <section className="lg:col-span-5 order-2 rounded-3xl bg-[#1E293B] border-2 border-[#475569] p-4 sm:p-6 shadow-[0_0_40px_-14px_rgba(34,211,238,0.16),0_20px_50px_-15px_rgba(2,6,23,0.9)] space-y-5">
+              <MissionCard
+                lesson={activeLesson}
+                buyer={activeBuyer}
+                isFirstAttempt={(record.lessonStars?.[activeLesson.id] || 0) === 0}
+              />
 
               {record.hearts <= 0 && (
                 <div className="rounded-2xl bg-[#EF4444]/15 border-2 border-[#EF4444] p-4 text-center space-y-2">
@@ -972,6 +1012,38 @@ export default function SimulatorWorld({
                             className="w-full p-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#22D3EE] focus:outline-none text-sm text-[#F8FAFC]"
                           />
 
+                          {/* Live Email Word Counter */}
+                          {(() => {
+                            const emailWords = emailBody.trim() ? emailBody.trim().split(/\s+/).length : 0
+                            const wcColor =
+                              emailWords === 0
+                                ? 'text-[#64748B]'
+                                : emailWords < 15
+                                  ? 'text-[#94A3B8]'
+                                  : emailWords <= 90
+                                    ? 'text-[#84CC16]'
+                                    : emailWords <= 130
+                                      ? 'text-[#F59E0B]'
+                                      : 'text-[#EF4444]'
+                            const wcLabel =
+                              emailWords === 0
+                                ? '0 words • target 40–90 words'
+                                : emailWords < 15
+                                  ? `${emailWords} words • add detail (target 40–90)`
+                                  : emailWords <= 90
+                                    ? `${emailWords} words • ideal length`
+                                    : emailWords <= 130
+                                      ? `${emailWords} words • getting long (keep ≤90)`
+                                      : `${emailWords} words • too long (>130 loses attention)`
+                            return (
+                              <div className="flex items-center justify-end">
+                                <span className={`text-[11px] font-extrabold tabular-nums ${wcColor}`}>
+                                  {wcLabel}
+                                </span>
+                              </div>
+                            )
+                          })()}
+
                           {/* Live Typing Feedback Chips */}
                           <LiveComposerChips
                             text={emailBody}
@@ -1064,23 +1136,33 @@ export default function SimulatorWorld({
                           </div>
 
                           <div className="space-y-2.5">
-                            {activeLesson.turns[turnIndex].options.map((opt) => (
-                              <motion.button
-                                key={opt.id}
-                                type="button"
-                                whileTap={{ scale: 0.99 }}
-                                disabled={record.hearts <= 0}
-                                onClick={() => handleChatReply(opt, null)}
-                                className="w-full min-h-[54px] text-left rounded-2xl bg-[#0F172A] border-2 border-[#334155] border-b-4 hover:border-[#22D3EE] p-3.5 cursor-pointer transition-colors disabled:opacity-50"
-                              >
-                                <span className="block text-[10px] font-extrabold uppercase text-[#22D3EE] mb-0.5">
-                                  {opt.label}
-                                </span>
-                                <span className="text-xs sm:text-sm font-semibold text-[#F8FAFC]">
-                                  {opt.text}
-                                </span>
-                              </motion.button>
-                            ))}
+                            {activeLesson.turns[turnIndex].options.map((opt) => {
+                              const catBorder =
+                                opt.category === 'destructive'
+                                  ? 'border-l-[#EF4444]'
+                                  : opt.category === 'risky'
+                                    ? 'border-l-[#F59E0B]'
+                                    : opt.category === 'diagnostic' || opt.category === 'value'
+                                      ? 'border-l-[#22D3EE]'
+                                      : ''
+                              return (
+                                <motion.button
+                                  key={opt.id}
+                                  type="button"
+                                  whileTap={{ scale: 0.99 }}
+                                  disabled={record.hearts <= 0}
+                                  onClick={() => handleChatReply(opt, null)}
+                                  className={`w-full min-h-[54px] text-left rounded-2xl bg-[#0F172A] border-2 border-[#334155] border-b-4 hover:border-[#22D3EE] p-3.5 cursor-pointer transition-colors disabled:opacity-50 ${catBorder ? `border-l-4 ${catBorder}` : ''}`}
+                                >
+                                  <span className="block text-[10px] font-extrabold uppercase text-[#22D3EE] mb-0.5">
+                                    {opt.label}
+                                  </span>
+                                  <span className="text-xs sm:text-sm font-semibold text-[#F8FAFC]">
+                                    {opt.text}
+                                  </span>
+                                </motion.button>
+                              )
+                            })}
                           </div>
 
                           {activeLesson.type !== 'pick' && (
@@ -1138,11 +1220,10 @@ export default function SimulatorWorld({
                               key={a.id}
                               type="button"
                               onClick={() => setSelectedAudience(a.id)}
-                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${
-                                selectedAudience === a.id
-                                  ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
-                                  : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
-                              }`}
+                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${selectedAudience === a.id
+                                ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
+                                : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
+                                }`}
                             >
                               {a.name}
                             </button>
@@ -1160,11 +1241,10 @@ export default function SimulatorWorld({
                               key={h.id}
                               type="button"
                               onClick={() => setSelectedHeadline(h.id)}
-                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${
-                                selectedHeadline === h.id
-                                  ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
-                                  : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
-                              }`}
+                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${selectedHeadline === h.id
+                                ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
+                                : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
+                                }`}
                             >
                               {h.text}
                             </button>
@@ -1182,11 +1262,10 @@ export default function SimulatorWorld({
                               key={o.id}
                               type="button"
                               onClick={() => setSelectedOffer(o.id)}
-                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${
-                                selectedOffer === o.id
-                                  ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
-                                  : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
-                              }`}
+                              className={`p-3 rounded-xl border-2 text-left text-xs font-bold cursor-pointer ${selectedOffer === o.id
+                                ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
+                                : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
+                                }`}
                             >
                               {o.text}
                             </button>
@@ -1250,11 +1329,10 @@ export default function SimulatorWorld({
                   <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     animate={{ opacity: 1, scale: 1 }}
-                    className={`rounded-2xl p-5 border-2 space-y-4 ${
-                      missionOutcome.won
-                        ? 'bg-[#84CC16]/10 border-[#84CC16]'
-                        : 'bg-[#EF4444]/10 border-[#EF4444]'
-                    }`}
+                    className={`rounded-2xl p-5 border-2 space-y-4 ${missionOutcome.won
+                      ? 'bg-[#84CC16]/10 border-[#84CC16]'
+                      : 'bg-[#EF4444]/10 border-[#EF4444]'
+                      }`}
                   >
                     <div className="flex flex-wrap items-center justify-between gap-3">
                       <div className="flex items-center gap-2">
@@ -1272,11 +1350,10 @@ export default function SimulatorWorld({
                         {[1, 2, 3].map((s) => (
                           <Star
                             key={s}
-                            className={`w-5 h-5 ${
-                              s <= missionOutcome.stars
-                                ? 'text-[#F59E0B] fill-[#F59E0B]'
-                                : 'text-[#334155]'
-                            }`}
+                            className={`w-5 h-5 ${s <= missionOutcome.stars
+                              ? 'text-[#F59E0B] fill-[#F59E0B]'
+                              : 'text-[#334155]'
+                              }`}
                           />
                         ))}
                       </div>
@@ -1441,11 +1518,15 @@ export default function SimulatorWorld({
               type="button"
               onClick={() => {
                 soundEngine.playTap()
-                setScreen(tab.id)
+                if (tab.id === 'lesson' && screen === 'lesson') {
+                  document.getElementById('path-map-drawer')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+                } else {
+                  setScreen(tab.id)
+                  window.scrollTo({ top: 0, behavior: 'smooth' })
+                }
               }}
-              className={`min-h-[48px] rounded-xl flex flex-col items-center justify-center gap-0.5 text-[10px] font-extrabold cursor-pointer ${
-                active ? 'bg-[#84CC16]/15 text-[#A3E635]' : 'text-[#94A3B8]'
-              }`}
+              className={`min-h-[48px] rounded-xl flex flex-col items-center justify-center gap-0.5 text-[10px] font-extrabold cursor-pointer ${active ? 'bg-[#84CC16]/15 text-[#A3E635]' : 'text-[#94A3B8]'
+                }`}
             >
               <Icon className="w-4 h-4" />
               <span>{tab.label}</span>

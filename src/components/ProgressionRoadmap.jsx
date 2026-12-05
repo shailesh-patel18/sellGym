@@ -61,7 +61,10 @@ export default function ProgressionRoadmap() {
                 >
                   <div className="flex flex-wrap items-center justify-between gap-2.5 mb-2.5">
                     <div className="flex flex-wrap items-center gap-2.5">
-                      <span className="text-xs font-extrabold uppercase tracking-wider text-[#94A3B8]">
+                      <span className="sm:hidden inline-flex items-center justify-center w-9 h-9 rounded-xl bg-[#0F172A] border-2 border-[#84CC16]/60 text-sm font-extrabold text-[#A3E635]">
+                        0{item.level}
+                      </span>
+                      <span className="text-xs sm:text-xs font-extrabold uppercase tracking-wider text-[#94A3B8]">
                         Level {item.level} • {item.rank}
                       </span>
                       <span

@@ -100,14 +100,22 @@ export default function SwipeVaultView({ swipeVault, onUpdateTemplate, onBack })
         )}
 
         {filtered.length === 0 ? (
-          <div className="py-10 text-center space-y-2">
+          <div className="py-10 text-center space-y-3">
             <p className="text-sm font-bold text-[#F8FAFC]">
               Your Swipe Vault is empty right now.
             </p>
             <p className="text-xs text-[#94A3B8]">
-              Score 3 stars on any simulation (or click &ldquo;Save to Swipe Vault&rdquo;) to lock
-              your first winning playbook!
+              Earn 3★ on any lesson to unlock your first template.
             </p>
+            {onBack && (
+              <button
+                type="button"
+                onClick={onBack}
+                className="btn-lime min-h-[48px] px-5 rounded-xl text-xs font-extrabold inline-flex items-center justify-center cursor-pointer"
+              >
+                Back to Lesson →
+              </button>
+            )}
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

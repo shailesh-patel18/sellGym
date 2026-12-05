@@ -17,29 +17,19 @@ export default function FoundingPerks() {
           </p>
         </div>
 
-        {/* 6 Core User Benefits Grid */}
+        {/* 6 Core User Benefits Grid — consistent card treatment + hover elevation */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
-          {CORE_BENEFITS.map((benefit, idx) => (
+          {CORE_BENEFITS.map((benefit) => (
             <div
               key={benefit.id}
-              className={`rounded-3xl bg-[#1E293B] border p-6 flex flex-col justify-between transition-transform hover:-translate-y-0.5 ${
-                idx === 0
-                  ? 'border-[#84CC16]/70 shadow-[0_14px_35px_-15px_rgba(132,204,22,0.22)]'
-                  : 'border-[#334155]'
-              }`}
+              className="rounded-3xl bg-[#1E293B] border border-[#334155] hover:border-[#84CC16]/60 hover:-translate-y-1 hover:shadow-[0_14px_35px_-15px_rgba(132,204,22,0.2)] p-6 flex flex-col justify-between transition-all duration-200"
             >
               <div>
                 <div className="flex items-center justify-between gap-2 mb-4">
                   <span className="w-11 h-11 rounded-2xl bg-[#0F172A] border border-[#334155] flex items-center justify-center text-2xl">
                     {benefit.emoji}
                   </span>
-                  <span
-                    className={`text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full ${
-                      idx === 0
-                        ? 'bg-[#84CC16]/15 text-[#A3E635] border border-[#84CC16]/40'
-                        : 'bg-[#0F172A] text-[#94A3B8] border border-[#334155]'
-                    }`}
-                  >
+                  <span className="text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-full bg-[#0F172A] text-[#94A3B8] border border-[#334155]">
                     {benefit.badge}
                   </span>
                 </div>

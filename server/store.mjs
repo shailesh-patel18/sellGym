@@ -253,6 +253,14 @@ export function syncUserTimeState(record) {
   return next
 }
 
+function inferMoveCategory(option) {
+  if (option.category) return option.category
+  const lbl = `${option.label || ''} ${option.badFlag || ''}`.toLowerCase()
+  if (/bash|bypass|insult|trash|spam|cave|attack|interrogation/.test(lbl)) return 'destructive'
+  if (/discount|pdf|brochure|hardball|dump|vague|open-ended|tour|wait/.test(lbl)) return 'risky'
+  return 'diagnostic'
+}
+
 /**
  * Strip secret scoring weights, moveMaps, replyVariants, badPhrases, and expertExample
  * before sending curriculum to the client so answer keys stay proprietary on the server.
@@ -299,13 +307,14 @@ export function sanitizeLevelsForClient() {
         starterBody: l.starterBody,
         presets: l.presets,
         adConfig: l.adConfig,
-        // For chat/call/boss/pick, send prompt & option text ONLY (strip interestDelta, heartCost, buyerReply, coachTip)
+        // For chat/call/boss/pick, send prompt, option text & category tag (strip interestDelta, heartCost, buyerReply, coachTip)
         turns: l.turns?.map((t) => ({
           buyerMessage: t.buyerMessage,
           options: t.options.map((o) => ({
             id: o.id,
             label: o.label,
             text: o.text,
+            category: inferMoveCategory(o),
           })),
         })),
       })),

@@ -149,22 +149,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Demo Storytelling diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Demo Storytelling bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -178,22 +180,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for FreightGrid on Demo Storytelling!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -347,22 +351,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for StackFlow on Demo Storytelling!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -516,22 +522,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Demo Storytelling pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Demo Storytelling diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's Demo Storytelling bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -545,22 +553,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like VeloceCloud usually lose 20–30% margin on Demo Storytelling lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Demo Storytelling diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's Demo Storytelling bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, Demo Storytelling conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -574,22 +584,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on Demo Storytelling!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Demo Storytelling leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -876,22 +888,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's Proposal & Pricing Framing bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Proposal & Pricing Framing leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -905,22 +919,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on Proposal & Pricing Framing!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Proposal & Pricing Framing leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1074,22 +1090,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Proposal & Pricing Framing pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Proposal & Pricing Framing bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Proposal & Pricing Framing leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1103,22 +1121,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Proposal & Pricing Framing lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Proposal & Pricing Framing diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Proposal & Pricing Framing bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Proposal & Pricing Framing conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Proposal & Pricing Framing leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1132,22 +1152,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Proposal & Pricing Framing!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Proposal & Pricing Framing leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1311,22 +1333,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking for the Close diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's Asking for the Close bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1340,22 +1364,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on Asking for the Close!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1509,22 +1535,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking for the Close diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Asking for the Close bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1538,22 +1566,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Asking for the Close!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1707,22 +1737,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Asking for the Close pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking for the Close diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Asking for the Close bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1736,22 +1768,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Asking for the Close lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Strong Asking for the Close diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Asking for the Close bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Asking for the Close conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1765,22 +1799,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 23,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Asking for the Close!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -27,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Asking for the Close leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]

@@ -149,22 +149,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Discount Pressure pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Discount Pressure diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around StackFlow's Discount Pressure bottleneck raised Jordan Vance's trust.",
                   "buyerReply": "Honestly, Discount Pressure conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -178,22 +180,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for StackFlow. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for StackFlow on Discount Pressure!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Jordan Vance (Loves data) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -347,22 +351,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Discount Pressure pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Discount Pressure diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's Discount Pressure bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, Discount Pressure conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -376,22 +382,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on Discount Pressure!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -545,22 +553,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Discount Pressure pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Discount Pressure diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Discount Pressure bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Discount Pressure conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -574,22 +584,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Discount Pressure lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Discount Pressure diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Discount Pressure bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Discount Pressure conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -603,22 +615,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Discount Pressure!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Discount Pressure leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -905,22 +919,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Procurement Battles pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Procurement Battles diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Procurement Battles bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Procurement Battles conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Procurement Battles leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -934,22 +950,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Procurement Battles!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Procurement Battles leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1103,22 +1121,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Procurement Battles pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Procurement Battles diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Procurement Battles bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Procurement Battles conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Procurement Battles leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1132,22 +1152,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Procurement Battles lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Procurement Battles diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Procurement Battles bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Procurement Battles conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Procurement Battles leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1161,22 +1183,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Procurement Battles!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Procurement Battles leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1340,22 +1364,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Multi-Stakeholder Rooms pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Multi-Stakeholder Rooms diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Multi-Stakeholder Rooms bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Multi-Stakeholder Rooms conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1369,22 +1395,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Multi-Stakeholder Rooms!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1538,22 +1566,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Multi-Stakeholder Rooms pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Multi-Stakeholder Rooms diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Multi-Stakeholder Rooms bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Multi-Stakeholder Rooms conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1567,22 +1597,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Multi-Stakeholder Rooms!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1736,22 +1768,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Multi-Stakeholder Rooms pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Multi-Stakeholder Rooms diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Multi-Stakeholder Rooms bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Multi-Stakeholder Rooms conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1765,22 +1799,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Multi-Stakeholder Rooms lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Strong Multi-Stakeholder Rooms diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Multi-Stakeholder Rooms bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Multi-Stakeholder Rooms conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1794,22 +1830,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 22,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Multi-Stakeholder Rooms!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -28,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Multi-Stakeholder Rooms leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]

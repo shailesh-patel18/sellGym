@@ -95,7 +95,7 @@ export default function BuyerCard({
   )}&backgroundColor=0f172a`
 
   return (
-    <div className="rounded-2xl bg-[#1E293B] border-2 border-[#334155] p-4 sm:p-5 shadow-[0_14px_35px_-15px_rgba(2,6,23,0.9)] space-y-4">
+    <div className="rounded-2xl bg-[#1E293B]/80 border-2 border-[#334155]/70 p-4 sm:p-5 shadow-[0_14px_35px_-15px_rgba(2,6,23,0.9)] space-y-4">
       {/* Header: Illustrated DiceBear Avatar + Name / Role / Company + Deal Value */}
       <div className="flex items-start gap-3.5">
         <motion.div
@@ -204,7 +204,7 @@ export default function BuyerCard({
             className="h-full rounded-full"
             initial={false}
             animate={{ width: `${Math.max(4, interest)}%`, backgroundColor: meterColor }}
-            transition={{ type: 'spring', stiffness: 240, damping: 13 }}
+            transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
           />
         </div>
 

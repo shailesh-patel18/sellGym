@@ -232,10 +232,12 @@ export function evaluateEmailServer(input, lesson) {
   const xp = stars >= 2 ? xpReward : stars === 1 ? Math.round(xpReward * 0.5) : 15
 
   const buyerReply = pickReplyFromLessonOrBank(lesson, buyer, outcome, `${subject}-${body}-${newInterest}`)
+  const lessonPositiveTip = lesson.coachTips?.[0] || `Strong trigger + buyer-first framing. ${goodFlags[0] || 'Clean diagnostic ask'} drove reply momentum.`
+  const lessonNegativeTip = lesson.coachTips?.[1] || lesson.coachTips?.[0] || `Reference ${buyer.company}'s trigger, remove cliches, and end with 1 easy diagnostic question.`
   const coachTip =
     outcome === 'booked' || outcome === 'replied'
-      ? `Strong trigger + buyer-first framing. ${goodFlags[0] || 'Clean diagnostic ask'} drove reply momentum.`
-      : `Reference ${buyer.company}'s trigger, remove cliches, and end with 1 easy diagnostic question.`
+      ? lessonPositiveTip
+      : lessonNegativeTip
 
   return {
     outcome,
@@ -287,29 +289,55 @@ export function evaluateChatReplyServer(input, conversationState, lesson) {
   }
 
   if (serverOption) {
-    if (delta === 0 || (serverOption.interestDelta > 0 && delta < serverOption.interestDelta)) {
-      delta = serverOption.interestDelta
-    }
+    // Server-defined option scores are authoritative — they always override regex detection
+    // This prevents users gaming keyword patterns when selecting predefined options
+    delta = serverOption.interestDelta
     if (serverOption.goodFlag) goodFlags.push(serverOption.goodFlag)
     if (serverOption.badFlag) badFlags.push(serverOption.badFlag)
+  } else if (delta !== 0) {
+    // Anti-gaming guard for free-text replies: prevent short keyword stuffing ("why when how")
+    const wordTokens = text.split(/\s+/).filter(Boolean)
+    const contextTerms = [
+      ...(lesson.triggers || []),
+      ...(lesson.idealKeywords || []),
+      buyer.name?.split(' ')[0],
+      buyer.company,
+    ]
+      .filter(Boolean)
+      .map((t) => String(t).toLowerCase())
+    const lowerText = text.toLowerCase()
+    const hasContextAnchor = contextTerms.some((term) => term.length > 2 && lowerText.includes(term))
+
+    if (delta > 0 && (wordTokens.length < 6 || text.length < 28)) {
+      delta = Math.min(delta, 5)
+      badFlags.push('Too brief — write a full conversational reply')
+    } else if (delta > 0 && detectedIntents.length >= 3 && wordTokens.length < 14 && !hasContextAnchor) {
+      delta = Math.min(delta, 8)
+      badFlags.push('Keyword-heavy without buyer context')
+    } else {
+      delta = Math.max(-20, Math.min(18, delta))
+    }
   }
 
-  if (detectedIntents.includes('asksQuestion')) {
-    nextStep += 2
-    clarity += 1
-    if (!goodFlags.length) goodFlags.push('Asked diagnostic question')
-  }
-  if (detectedIntents.includes('acknowledgesObjection') || detectedIntents.includes('mirrors')) {
-    empathy += 3
-    goodFlags.push('Validated concern')
-  }
-  if (detectedIntents.includes('quantifiesPain')) {
-    framing += 3
-    goodFlags.push('Quantified impact')
-  }
-  if (detectedIntents.includes('proposesNextStep')) {
-    nextStep += 3
-    goodFlags.push('Clear next step')
+  // Only apply regex-based score adjustments for free-text replies (no predefined option selected)
+  if (!serverOption) {
+    if (detectedIntents.includes('asksQuestion')) {
+      nextStep += 2
+      clarity += 1
+      if (!goodFlags.length) goodFlags.push('Asked diagnostic question')
+    }
+    if (detectedIntents.includes('acknowledgesObjection') || detectedIntents.includes('mirrors')) {
+      empathy += 3
+      goodFlags.push('Validated concern')
+    }
+    if (detectedIntents.includes('quantifiesPain')) {
+      framing += 3
+      goodFlags.push('Quantified impact')
+    }
+    if (detectedIntents.includes('proposesNextStep')) {
+      nextStep += 3
+      goodFlags.push('Clear next step')
+    }
   }
 
   let isAngry = false
@@ -365,11 +393,18 @@ export function evaluateChatReplyServer(input, conversationState, lesson) {
     buyerReply = pickReplyFromLessonOrBank(lesson, buyer, outcome, `${text}-${turnIndex}`)
   }
 
+  // Use option-specific coach tip, then lesson-level coachTip, then buyer-contextual guidance
+  const traitHint = buyer.traits?.[0] ? ` Remember their trait: "${buyer.traits[0]}".` : ''
+  const contextPositiveTip =
+    lesson.coachTips?.[0] ||
+    `Solid traction with ${buyer.name} (${buyer.company}). Anchor your next step directly to "${lesson.goal}".${traitHint}`
+  const contextNegativeTip =
+    lesson.coachTips?.[1] ||
+    lesson.coachTips?.[0] ||
+    `${buyer.name} (${buyer.personality}) cooled off. Validate their pushback first and ask one specific question toward "${lesson.goal}".${traitHint}`
   const coachTip =
     serverOption?.coachTip ||
-    (actualDelta >= 0
-      ? 'Great momentum! Validating before pivoting keeps buyer defenses low.'
-      : 'Avoid passive PDFs, instant discounts, or feature dumps—ask a diagnostic question first.')
+    (actualDelta >= 0 ? contextPositiveTip : contextNegativeTip)
 
   const xpReward = lesson.xp || 120
   const xp =

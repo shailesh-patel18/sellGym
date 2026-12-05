@@ -395,22 +395,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Cold Email Hooks pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Cold Email Hooks diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Cold Email Hooks bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Cold Email Hooks conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Cold Email Hooks leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -424,22 +426,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like NorthStar FinTech usually lose 20–30% margin on Cold Email Hooks lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Cold Email Hooks diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around NorthStar FinTech's Cold Email Hooks bottleneck raised Samira Patel's trust.",
                   "buyerReply": "Honestly, Cold Email Hooks conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Cold Email Hooks leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -453,22 +457,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on Cold Email Hooks!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys Cold Email Hooks leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -632,22 +638,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong LinkedIn DM Openers diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around VeloceCloud's LinkedIn DM Openers bottleneck raised Elena Rostova's trust.",
                   "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -661,22 +669,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on LinkedIn DM Openers!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -830,22 +840,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for NorthStar FinTech. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for NorthStar FinTech on LinkedIn DM Openers!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Samira Patel (Term-strict) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -999,22 +1011,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in LinkedIn DM Openers pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong LinkedIn DM Openers diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's LinkedIn DM Openers bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1028,22 +1042,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on LinkedIn DM Openers lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong LinkedIn DM Openers diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's LinkedIn DM Openers bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, LinkedIn DM Openers conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1057,22 +1073,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on LinkedIn DM Openers!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys LinkedIn DM Openers leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1359,22 +1377,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Subject Line Lab!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Subject Line Lab leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1528,22 +1548,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Subject Line Lab pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Subject Line Lab diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Subject Line Lab bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Subject Line Lab conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Subject Line Lab leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1557,22 +1579,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on Subject Line Lab lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Subject Line Lab diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Subject Line Lab bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Subject Line Lab conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Subject Line Lab leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1586,22 +1610,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Subject Line Lab!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -22,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Subject Line Lab leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]

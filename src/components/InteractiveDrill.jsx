@@ -246,6 +246,15 @@ export default function InteractiveDrill({ onEarnPoints, onEnterWithPoints }) {
             )}
           </AnimatePresence>
         </motion.div>
+
+        {/* Progress Indicator showing larger 90-lesson world */}
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-2 px-2 text-xs font-bold text-[#94A3B8]">
+          <span className="inline-flex items-center gap-2">
+            <span className="w-2 h-2 rounded-full bg-[#84CC16]" />
+            <span>Preview: Lesson 1 of 90 • Level 1 Foundations</span>
+          </span>
+          <span className="text-[#22D3EE]">89 more Inbox, Call, Ad &amp; Boss missions inside →</span>
+        </div>
       </div>
     </section>
   )

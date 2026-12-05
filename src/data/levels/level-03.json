@@ -149,22 +149,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for VeloceCloud. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for VeloceCloud on Ad Hook Arena!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Elena Rostova (Executive-first) destroys Ad Hook Arena leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -470,22 +472,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Ad Hook Arena pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Ad Hook Arena diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Ad Hook Arena bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Ad Hook Arena conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Ad Hook Arena leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -499,22 +503,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like PulseLogistics usually lose 20–30% margin on Ad Hook Arena lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Ad Hook Arena diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around PulseLogistics's Ad Hook Arena bottleneck raised Liam O'Connor's trust.",
                   "buyerReply": "Honestly, Ad Hook Arena conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Ad Hook Arena leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -528,22 +534,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Ad Hook Arena!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Ad Hook Arena leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1011,22 +1019,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in $1,000 Ad Budget Sandbox pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong $1,000 Ad Budget Sandbox diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's $1,000 Ad Budget Sandbox bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, $1,000 Ad Budget Sandbox conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys $1,000 Ad Budget Sandbox leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1040,22 +1050,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like MetricPulse usually lose 20–30% margin on $1,000 Ad Budget Sandbox lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong $1,000 Ad Budget Sandbox diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's $1,000 Ad Budget Sandbox bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, $1,000 Ad Budget Sandbox conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys $1,000 Ad Budget Sandbox leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1069,22 +1081,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on $1,000 Ad Budget Sandbox!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys $1,000 Ad Budget Sandbox leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1248,22 +1262,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for PulseLogistics. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for PulseLogistics on Landing Page Teardown!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Liam O'Connor (Quota-focused) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1417,22 +1433,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Landing Page Teardown diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around MetricPulse's Landing Page Teardown bottleneck raised Alex Rivera's trust.",
                   "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1446,22 +1464,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for MetricPulse. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for MetricPulse on Landing Page Teardown!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Alex Rivera (Hates fluff) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1615,22 +1635,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Diagnostic Pivot",
                   "text": "Totally fair to check timing—are you seeing bigger friction in Landing Page Teardown pipeline velocity or conversion drop-off right now?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Landing Page Teardown diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Landing Page Teardown bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "destructive",
                   "label": "Generic Pitch / Concession",
                   "text": "We are a best-in-class platform with revolutionary synergy! Let me send our 12-page PDF brochure and give you 20% off!",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1644,22 +1666,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Quantify Impact + Proof",
                   "text": "Fair skepticism—teams like FreightGrid usually lose 20–30% margin on Landing Page Teardown lag. Want a 5-day pilot scorecard to prove it first?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Strong Landing Page Teardown diagnosis",
-                  "coachTip": "Diagnostic questions and quantified risk move high-level buyers forward.",
+                  "coachTip": "Diagnostic framing around FreightGrid's Landing Page Teardown bottleneck raised Maya Chen's trust.",
                   "buyerReply": "Honestly, Landing Page Teardown conversion drop-off is costing us real pipeline right now."
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
@@ -1673,22 +1697,24 @@
               "options": [
                 {
                   "id": "a",
+                  "category": "diagnostic",
                   "label": "Lock Mutual Next Step",
                   "text": "Let's run a focused 10-min Thursday review at 10am with a 2-bullet ROI summary for FreightGrid. Does that work?",
                   "interestDelta": 25,
                   "heartCost": 0,
                   "goodFlag": "Locked specific next step",
-                  "coachTip": "Crisp mutual action step closes the loop cleanly!",
+                  "coachTip": "Locked concrete Thursday alignment for FreightGrid on Landing Page Teardown!",
                   "buyerReply": "Thursday 10am works—send the invite!"
                 },
                 {
                   "id": "b",
+                  "category": "risky",
                   "label": "Generic Pitch / Concession",
                   "text": "Just trust us—everyone loves our features! When can we book a 45-minute full tour?",
                   "interestDelta": -23,
                   "heartCost": 1,
                   "badFlag": "Generic pitch / premature concession",
-                  "coachTip": "Buzzwords, blind PDFs, and premature discounts sink buyer trust.",
+                  "coachTip": "Sending clichés or heavy demo demands to Maya Chen (Fears wasted spend) destroys Landing Page Teardown leverage.",
                   "buyerReply": "That sounds like every other vendor blast. Passing for now."
                 }
               ]
