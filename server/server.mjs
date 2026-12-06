@@ -152,6 +152,13 @@ async function getAuthUser(req) {
   return { email, record }
 }
 
+function withTimeout(promise, ms, fallback) {
+  return Promise.race([
+    promise,
+    new Promise((resolve) => setTimeout(() => resolve(fallback), ms)),
+  ])
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://${req.headers.host || '127.0.0.1'}`)
   const pathname = url.pathname
@@ -164,7 +171,10 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (req.method === 'GET' && pathname === '/api/health') {
-      const [sb, smtp] = await Promise.all([supabaseStore.testConnection(), mailer.verifySmtp()])
+      const [sb, smtp] = await Promise.all([
+        withTimeout(supabaseStore.testConnection(), 2000, { connected: false, reason: 'Timeout' }),
+        withTimeout(mailer.verifySmtp(), 2000, { configured: true, verified: false, reason: 'Timeout' }),
+      ])
       return sendJson(res, 200, { ok: true, supabase: sb, smtp })
     }
 
@@ -529,6 +539,13 @@ const server = http.createServer(async (req, res) => {
   fs.createReadStream(filePath).pipe(res)
 })
 
-server.listen(PORT, HOST, () => {
-  console.log(`SellGym server listening on http://${HOST}:${PORT}`)
-})
+if (IS_CLOUD_ENV) {
+  server.listen(PORT, () => {
+    const addr = server.address()
+    console.log(`SellGym server listening on port ${PORT} (${JSON.stringify(addr)})`)
+  })
+} else {
+  server.listen(PORT, HOST, () => {
+    console.log(`SellGym server listening on http://${HOST}:${PORT}`)
+  })
+}
