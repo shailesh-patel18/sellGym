@@ -1,4 +1,10 @@
 const TOKEN_KEY = 'sellgym_auth_token_v1'
+const API_BASE = (import.meta.env.VITE_API_URL || '').trim().replace(/\/+$/, '')
+
+function buildApiUrl(path) {
+  if (!API_BASE) return path
+  return path.startsWith('/') ? `${API_BASE}${path}` : `${API_BASE}/${path}`
+}
 
 export function getAuthToken() {
   try {
@@ -24,7 +30,7 @@ async function request(path, options = {}) {
     ...(token ? { Authorization: `Bearer ${token}` } : {}),
     ...(options.headers || {}),
   }
-  const res = await fetch(path, { ...options, headers })
+  const res = await fetch(buildApiUrl(path), { ...options, headers })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) {
     throw new Error(data.error || `Request failed (${res.status})`)

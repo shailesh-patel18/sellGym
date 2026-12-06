@@ -31,9 +31,58 @@ import { supabaseStore } from './supabaseClient.mjs'
 loadEnvFile()
 
 const PORT = Number(process.env.PORT || 4173)
-const HOST = process.env.HOST || '127.0.0.1'
+const IS_CLOUD_ENV = Boolean(
+  process.env.RENDER ||
+  process.env.RAILWAY_ENVIRONMENT ||
+  process.env.FLY_APP_NAME ||
+  process.env.KOYEB_PUBLIC_DOMAIN ||
+  process.env.NODE_ENV === 'production',
+)
+const HOST = process.env.HOST || (IS_CLOUD_ENV ? '0.0.0.0' : '127.0.0.1')
 const DIST_DIR = path.resolve('dist')
 const resetCodes = new Map() // email -> { code, expiresAt }
+
+const RAW_CORS_ORIGINS = (
+  process.env.CORS_ORIGINS ||
+  process.env.ALLOWED_ORIGIN ||
+  process.env.FRONTEND_URL ||
+  ''
+)
+  .split(',')
+  .map((s) => s.trim().replace(/\/+$/, ''))
+  .filter(Boolean)
+
+function isOriginAllowed(origin) {
+  if (!RAW_CORS_ORIGINS.length || RAW_CORS_ORIGINS.includes('*')) return true
+  if (!origin) return false
+  const clean = origin.replace(/\/+$/, '')
+  return RAW_CORS_ORIGINS.some((pattern) => {
+    if (pattern === clean) return true
+    if (pattern.startsWith('https://*.')) {
+      const domain = pattern.slice('https://*.'.length)
+      return clean.startsWith('https://') && (clean.endsWith(`.${domain}`) || clean === `https://${domain}`)
+    }
+    return false
+  })
+}
+
+function applyCorsHeaders(req, res) {
+  const origin = req.headers.origin
+  const allowOrigin =
+    !RAW_CORS_ORIGINS.length || RAW_CORS_ORIGINS.includes('*')
+      ? '*'
+      : isOriginAllowed(origin)
+        ? origin
+        : RAW_CORS_ORIGINS[0]
+
+  res.setHeader('Access-Control-Allow-Origin', allowOrigin)
+  res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, PATCH, DELETE, OPTIONS')
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization')
+  res.setHeader('Access-Control-Max-Age', '86400')
+  if (allowOrigin !== '*') {
+    res.setHeader('Vary', 'Origin')
+  }
+}
 
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
@@ -103,6 +152,12 @@ const server = http.createServer(async (req, res) => {
   const pathname = url.pathname
 
   if (pathname.startsWith('/api/')) {
+    applyCorsHeaders(req, res)
+    if (req.method === 'OPTIONS') {
+      res.writeHead(204)
+      return res.end()
+    }
+
     if (req.method === 'GET' && pathname === '/api/health') {
       const [sb, smtp] = await Promise.all([supabaseStore.testConnection(), mailer.verifySmtp()])
       return sendJson(res, 200, { ok: true, supabase: sb, smtp })
@@ -154,7 +209,10 @@ const server = http.createServer(async (req, res) => {
       supabaseStore.insertAnalytics(regEvent).catch(() => { })
 
       // Fire branded Welcome email asynchronously via SMTP
-      const origin = `http://${req.headers.host || `${HOST}:${PORT}`}`
+      const origin =
+        process.env.FRONTEND_URL ||
+        req.headers.origin ||
+        `http://${req.headers.host || `${HOST}:${PORT}`}`
       mailer
         .sendWelcomeEmail({
           to: email,
@@ -453,6 +511,13 @@ const server = http.createServer(async (req, res) => {
   let filePath = path.join(DIST_DIR, pathname === '/' ? 'index.html' : pathname)
   if (!filePath.startsWith(DIST_DIR) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
     filePath = path.join(DIST_DIR, 'index.html')
+  }
+  if (!fs.existsSync(filePath)) {
+    return sendJson(res, 200, {
+      ok: true,
+      service: 'SellGym API',
+      health: '/api/health',
+    })
   }
   const ext = path.extname(filePath)
   res.writeHead(200, { 'Content-Type': MIME_TYPES[ext] || 'application/octet-stream' })
