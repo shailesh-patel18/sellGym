@@ -33,12 +33,17 @@ loadEnvFile()
 const PORT = Number(process.env.PORT || 4173)
 const IS_CLOUD_ENV = Boolean(
   process.env.RENDER ||
+  process.env.RENDER_EXTERNAL_URL ||
   process.env.RAILWAY_ENVIRONMENT ||
   process.env.FLY_APP_NAME ||
   process.env.KOYEB_PUBLIC_DOMAIN ||
   process.env.NODE_ENV === 'production',
 )
-const HOST = process.env.HOST || (IS_CLOUD_ENV ? '0.0.0.0' : '127.0.0.1')
+const envHost = (process.env.HOST || '').trim()
+const HOST =
+  IS_CLOUD_ENV && (!envHost || envHost === '127.0.0.1' || envHost === 'localhost')
+    ? '0.0.0.0'
+    : envHost || (IS_CLOUD_ENV ? '0.0.0.0' : '127.0.0.1')
 const DIST_DIR = path.resolve('dist')
 const resetCodes = new Map() // email -> { code, expiresAt }
 
