@@ -454,6 +454,13 @@ export default function SimulatorWorld({
                 ? chatLog[chatLog.length - 1].buyerReaction
                 : currentTurn.buyerMessage,
             userReply: text,
+            category:
+              option?.category ||
+              (simRes.interestDelta >= 10
+                ? 'diagnostic'
+                : simRes.interestDelta < 0
+                  ? 'destructive'
+                  : 'risky'),
             coachTip: simRes.coachTip,
             buyerReaction: simRes.buyerReply,
           },
@@ -683,16 +690,16 @@ export default function SimulatorWorld({
 
             <div
               title={`You've closed $${(record.pipelineRevenue || 0).toLocaleString()} in simulated deals`}
-              className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-[#1E293B] border border-[#84CC16]/40 px-3 py-1.5 text-xs font-extrabold text-[#A3E635]"
+              className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-white/[0.04] border border-white/10 px-3 py-1.5 text-xs font-extrabold text-[#A3E635] font-mono-num"
             >
-              <DollarSign className="w-3.5 h-3.5" />
+              <DollarSign className="w-3.5 h-3.5 text-[#84CC16]" />
               <span>${(record.pipelineRevenue || 0).toLocaleString()} Pipeline</span>
             </div>
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
             {/* Streak Flame + Post-6pm Warning */}
-            <div className="inline-flex items-center gap-1.5 rounded-xl bg-[#1E293B] border border-[#334155] px-2.5 py-1.5 text-xs font-extrabold text-[#FBBF24]">
+            <div className="inline-flex items-center gap-1.5 rounded-xl bg-white/[0.04] border border-white/10 px-2.5 py-1.5 text-xs font-extrabold text-[#FBBF24] font-mono-num">
               <motion.span
                 animate={{ scale: [1, 1.2, 1], rotate: [-4, 4, -4] }}
                 transition={{ duration: 1.8, repeat: Infinity }}
@@ -709,7 +716,7 @@ export default function SimulatorWorld({
             </div>
 
             {/* 5 Hearts + 30m Regen Timer */}
-            <div className="inline-flex items-center gap-1 rounded-xl bg-[#1E293B] border border-[#334155] px-2.5 py-1.5">
+            <div className="inline-flex items-center gap-1 rounded-xl bg-white/[0.04] border border-white/10 px-2.5 py-1.5">
               {Array.from({ length: MAX_HEARTS }).map((_, idx) => (
                 <Heart
                   key={idx}
@@ -720,7 +727,7 @@ export default function SimulatorWorld({
               {record.hearts < MAX_HEARTS && countdownMs > 0 && (
                 <span
                   aria-live="off"
-                  className="text-[10px] font-extrabold text-[#22D3EE] ml-1 tabular-nums"
+                  className="font-mono-num text-[10px] font-extrabold text-[#22D3EE] ml-1"
                 >
                   {formatCountdown(countdownMs)}
                 </span>
@@ -728,11 +735,11 @@ export default function SimulatorWorld({
             </div>
 
             {/* XP Bar + 10-Tier Rank */}
-            <div className="hidden lg:flex items-center gap-2.5 rounded-xl bg-[#1E293B] border border-[#334155] px-3 py-1.5">
+            <div className="hidden lg:flex items-center gap-2.5 rounded-xl bg-white/[0.04] border border-white/10 px-3 py-1.5">
               <div>
                 <div className="flex items-center justify-between gap-3 text-[11px] font-extrabold">
                   <span className="text-[#22D3EE]">{rankInfo.title}</span>
-                  <span className="text-[#FBBF24]">{record.xp} XP</span>
+                  <span className="font-mono-num text-[#FBBF24]">{record.xp} XP</span>
                 </div>
                 <div className="w-24 h-2 rounded-full bg-[#0F172A] overflow-hidden mt-0.5">
                   <div
@@ -895,7 +902,7 @@ export default function SimulatorWorld({
             {/* LEFT: Winding Vertical Path Map (10 Levels / 90 Lessons) */}
             <aside
               id="path-map-drawer"
-              className="lg:col-span-3 order-3 lg:order-1 rounded-3xl bg-[#1E293B]/80 border-2 border-[#334155]/70 p-4 pb-0 max-h-[780px] overflow-y-auto relative"
+              className="lg:col-span-3 order-3 lg:order-1 surface-card rounded-3xl p-4 pb-0 max-h-[780px] overflow-y-auto relative"
             >
               <PathMap
                 record={record}
@@ -907,12 +914,12 @@ export default function SimulatorWorld({
               />
               <div
                 aria-hidden="true"
-                className="sticky bottom-0 -mx-4 h-10 bg-gradient-to-t from-[#1E293B] via-[#1E293B]/80 to-transparent pointer-events-none"
+                className="sticky bottom-0 -mx-4 h-10 bg-gradient-to-t from-[#131C2E] via-[#131C2E]/85 to-transparent pointer-events-none"
               />
             </aside>
 
             {/* CENTER: Mission Card + Action Workspace */}
-            <section className="lg:col-span-5 order-2 rounded-3xl bg-[#1E293B] border-2 border-[#475569] p-4 sm:p-6 shadow-[0_0_40px_-14px_rgba(34,211,238,0.16),0_20px_50px_-15px_rgba(2,6,23,0.9)] space-y-5">
+            <section className="lg:col-span-5 order-2 surface-card rounded-3xl border-[#22D3EE]/25 p-4 sm:p-6 shadow-[0_0_50px_-18px_rgba(34,211,238,0.16),0_22px_50px_-15px_rgba(2,6,23,0.9)] space-y-5">
               <MissionCard
                 lesson={activeLesson}
                 buyer={activeBuyer}
@@ -995,54 +1002,98 @@ export default function SimulatorWorld({
                         )}
 
                         <form onSubmit={handleSendColdEmail} className="space-y-3">
-                          <input
-                            type="text"
-                            value={subject}
-                            onChange={(e) => setSubject(e.target.value)}
-                            aria-label="Subject"
-                            placeholder="2–6 word lowercase subject..."
-                            className="w-full min-h-[46px] px-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#22D3EE] focus:outline-none text-sm font-semibold text-[#F8FAFC]"
-                          />
-                          <textarea
-                            rows={4}
-                            value={emailBody}
-                            onChange={(e) => setEmailBody(e.target.value)}
-                            aria-label="Email body"
-                            placeholder={`Write to ${activeBuyer.name}...`}
-                            className="w-full p-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#22D3EE] focus:outline-none text-sm text-[#F8FAFC]"
-                          />
-
-                          {/* Live Email Word Counter */}
-                          {(() => {
-                            const emailWords = emailBody.trim() ? emailBody.trim().split(/\s+/).length : 0
-                            const wcColor =
-                              emailWords === 0
-                                ? 'text-[#64748B]'
-                                : emailWords < 15
-                                  ? 'text-[#94A3B8]'
-                                  : emailWords <= 90
-                                    ? 'text-[#84CC16]'
-                                    : emailWords <= 130
-                                      ? 'text-[#F59E0B]'
-                                      : 'text-[#EF4444]'
-                            const wcLabel =
-                              emailWords === 0
-                                ? '0 words • target 40–90 words'
-                                : emailWords < 15
-                                  ? `${emailWords} words • add detail (target 40–90)`
-                                  : emailWords <= 90
-                                    ? `${emailWords} words • ideal length`
-                                    : emailWords <= 130
-                                      ? `${emailWords} words • getting long (keep ≤90)`
-                                      : `${emailWords} words • too long (>130 loses attention)`
-                            return (
-                              <div className="flex items-center justify-end">
-                                <span className={`text-[11px] font-extrabold tabular-nums ${wcColor}`}>
-                                  {wcLabel}
+                          <div className="surface-well rounded-2xl overflow-hidden focus-within:border-[#22D3EE]/50 transition-colors">
+                            {/* Inbox Header Bar */}
+                            <div className="px-4 py-2.5 bg-white/[0.02] border-b border-white/10 flex items-center justify-between gap-2 text-[11px]">
+                              <div className="flex items-center gap-2 min-w-0">
+                                <span className="font-bold uppercase tracking-wider text-[#64748B]">To</span>
+                                <span className="font-bold text-[#CBD5E1] truncate">
+                                  {activeBuyer.name} &lt;{activeBuyer.role.split(' ')[0].toLowerCase()}@{activeBuyer.company.toLowerCase().replace(/[^a-z0-9]/g, '')}.io&gt;
                                 </span>
                               </div>
-                            )
-                          })()}
+                              <span className="font-mono-num text-[10px] font-bold text-[#64748B] shrink-0">
+                                DRAFT
+                              </span>
+                            </div>
+
+                            {/* Subject Line Row */}
+                            <div className="px-4 py-1.5 border-b border-white/10 flex items-center gap-2.5">
+                              <span className="text-[11px] font-bold uppercase tracking-wider text-[#64748B] shrink-0">
+                                Subject
+                              </span>
+                              <input
+                                type="text"
+                                value={subject}
+                                onChange={(e) => setSubject(e.target.value)}
+                                aria-label="Subject"
+                                placeholder="2–6 word lowercase subject..."
+                                className="w-full min-h-[38px] bg-transparent focus:outline-none text-sm font-semibold text-[#F8FAFC] placeholder-[#475569]"
+                              />
+                            </div>
+
+                            {/* Email Body Canvas */}
+                            <textarea
+                              rows={5}
+                              value={emailBody}
+                              onChange={(e) => setEmailBody(e.target.value)}
+                              aria-label="Email body"
+                              placeholder={`Write to ${activeBuyer.name}...`}
+                              className="w-full p-4 bg-transparent focus:outline-none text-sm text-[#F8FAFC] placeholder-[#475569] leading-relaxed resize-y"
+                            />
+
+                            {/* Live Word-Target Ruler Footer */}
+                            {(() => {
+                              const emailWords = emailBody.trim() ? emailBody.trim().split(/\s+/).length : 0
+                              const pct = Math.min(100, Math.round((emailWords / 150) * 100))
+                              const barColor =
+                                emailWords === 0
+                                  ? 'bg-[#334155]'
+                                  : emailWords < 15
+                                    ? 'bg-[#94A3B8]'
+                                    : emailWords <= 90
+                                      ? 'bg-[#84CC16]'
+                                      : emailWords <= 130
+                                        ? 'bg-[#F59E0B]'
+                                        : 'bg-[#EF4444]'
+                              const wcColor =
+                                emailWords === 0
+                                  ? 'text-[#64748B]'
+                                  : emailWords < 15
+                                    ? 'text-[#94A3B8]'
+                                    : emailWords <= 90
+                                      ? 'text-[#A3E635]'
+                                      : emailWords <= 130
+                                        ? 'text-[#FBBF24]'
+                                        : 'text-[#EF4444]'
+                              const wcLabel =
+                                emailWords === 0
+                                  ? '0w • target 40–90 words'
+                                  : emailWords < 15
+                                    ? `${emailWords}w • too brief (40–90 ideal)`
+                                    : emailWords <= 90
+                                      ? `${emailWords}w • ideal executive length`
+                                      : emailWords <= 130
+                                        ? `${emailWords}w • getting long (≤90 ideal)`
+                                        : `${emailWords}w • too long (>130 loses replies)`
+                              return (
+                                <div className="px-4 py-2 bg-white/[0.02] border-t border-white/10 flex items-center justify-between gap-3">
+                                  <div className="flex-1 h-1.5 rounded-full bg-white/[0.06] overflow-hidden relative">
+                                    <div
+                                      className="absolute inset-y-0 left-[26%] w-[34%] bg-[#84CC16]/15 pointer-events-none"
+                                      title="40–90 word sweet spot"
+                                    />
+                                    <div
+                                      className={`h-full rounded-full transition-all duration-200 ${barColor}`}
+                                      style={{ width: `${pct}%` }}
+                                    />
+                                  </div>
+                                  <span className={`font-mono-num text-[11px] font-bold shrink-0 ${wcColor}`}>
+                                    {wcLabel}
+                                  </span>
+                                </div>
+                              )
+                            })()}
+                          </div>
 
                           {/* Live Typing Feedback Chips */}
                           <LiveComposerChips
@@ -1099,70 +1150,87 @@ export default function SimulatorWorld({
                   activeLesson.turns && (
                     <div className="space-y-4">
                       {chatLog.length > 0 && (
-                        <div className="space-y-2.5">
-                          {chatLog.map((item, idx) => (
-                            <div key={idx} className="space-y-2 animate-pop-in">
-                              <div className="rounded-2xl bg-[#0F172A] border border-[#334155] p-3 text-xs sm:text-sm text-[#CBD5E1] max-w-[92%]">
-                                {item.buyerPrompt}
+                        <div className="space-y-3">
+                          {chatLog.map((item, idx) => {
+                            const catBadge =
+                              item.category === 'destructive'
+                                ? { label: 'Trust Breaker', cls: 'text-rose-300 bg-[#EF4444]/15 border-[#EF4444]/40' }
+                                : item.category === 'risky'
+                                  ? { label: 'Risky Move', cls: 'text-[#FBBF24] bg-[#F59E0B]/15 border-[#F59E0B]/40' }
+                                  : { label: 'Diagnostic Move', cls: 'text-[#22D3EE] bg-[#22D3EE]/15 border-[#22D3EE]/40' }
+                            return (
+                              <div key={idx} className="space-y-2 animate-pop-in">
+                                <div className="flex items-start gap-2 max-w-[92%]">
+                                  <img
+                                    src={`https://api.dicebear.com/9.x/adventurer/svg?seed=${encodeURIComponent(activeBuyer.id)}&backgroundColor=0b1220`}
+                                    alt=""
+                                    className="w-6 h-6 rounded-full border border-white/10 shrink-0 mt-1"
+                                  />
+                                  <div className="surface-well rounded-2xl rounded-tl-sm p-3 text-xs sm:text-sm text-[#CBD5E1]">
+                                    {item.buyerPrompt}
+                                  </div>
+                                </div>
+                                <div className="rounded-2xl rounded-tr-sm bg-[#84CC16]/12 border border-[#84CC16]/35 p-3 text-xs sm:text-sm text-[#F8FAFC] ml-auto max-w-[88%]">
+                                  {item.userReply}
+                                </div>
+                                <div className="surface-well rounded-xl px-3 py-2.5 text-xs text-[#94A3B8] space-y-1">
+                                  <div className="flex items-center justify-between gap-2">
+                                    <span className="font-extrabold text-[#22D3EE]">Coach Debrief</span>
+                                    <span className={`text-[10px] font-extrabold px-2 py-0.5 rounded-full border ${catBadge.cls}`}>
+                                      {catBadge.label}
+                                    </span>
+                                  </div>
+                                  <p>{item.coachTip}</p>
+                                  <p className="text-[#CBD5E1] font-medium pt-0.5">
+                                    {activeBuyer.name}: &ldquo;{item.buyerReaction}&rdquo;
+                                  </p>
+                                </div>
                               </div>
-                              <div className="rounded-2xl bg-[#84CC16]/15 border border-[#84CC16]/50 p-3 text-xs sm:text-sm text-[#F8FAFC] ml-auto max-w-[92%]">
-                                {item.userReply}
-                              </div>
-                              <div className="rounded-xl bg-[#0F172A] border border-[#334155] px-3 py-2 text-xs text-[#94A3B8]">
-                                <strong className="text-[#F59E0B]">Coach:</strong> {item.coachTip}{' '}
-                                <span className="text-[#22D3EE]">
-                                  → &ldquo;{item.buyerReaction}&rdquo;
-                                </span>
-                              </div>
-                            </div>
-                          ))}
+                            )
+                          })}
                         </div>
                       )}
 
                       {!missionOutcome && !isSuspense && (
                         <div className="space-y-3">
-                          <div className="rounded-2xl bg-[#0F172A] border-2 border-[#22D3EE]/50 p-4">
-                            <span className="block text-[11px] font-extrabold uppercase text-[#22D3EE] mb-1">
-                              Round {turnIndex + 1}/{activeLesson.turns.length} • {activeBuyer.name}{' '}
-                              says:
-                            </span>
-                            <p className="text-sm sm:text-base font-bold text-[#F8FAFC]">
-                              &ldquo;
-                              {chatLog.length > 0
-                                ? chatLog[chatLog.length - 1].buyerReaction
-                                : activeLesson.turns[turnIndex].buyerMessage}
-                              &rdquo;
-                            </p>
+                          <div className="surface-well rounded-2xl border-[#22D3EE]/35 p-4 flex items-start gap-3">
+                            <img
+                              src={`https://api.dicebear.com/9.x/adventurer/svg?seed=${encodeURIComponent(activeBuyer.id)}&backgroundColor=0b1220`}
+                              alt=""
+                              className="w-8 h-8 rounded-full border border-[#22D3EE]/40 shrink-0 mt-0.5"
+                            />
+                            <div className="min-w-0">
+                              <span className="block font-mono-num text-[11px] font-extrabold uppercase text-[#22D3EE] mb-1">
+                                Turn {turnIndex + 1}/{activeLesson.turns.length} • {activeBuyer.name}
+                              </span>
+                              <p className="text-sm sm:text-base font-bold text-[#F8FAFC]">
+                                &ldquo;
+                                {chatLog.length > 0
+                                  ? chatLog[chatLog.length - 1].buyerReaction
+                                  : activeLesson.turns[turnIndex].buyerMessage}
+                                &rdquo;
+                              </p>
+                            </div>
                           </div>
 
                           <div className="space-y-2.5">
-                            {activeLesson.turns[turnIndex].options.map((opt) => {
-                              const catBorder =
-                                opt.category === 'destructive'
-                                  ? 'border-l-[#EF4444]'
-                                  : opt.category === 'risky'
-                                    ? 'border-l-[#F59E0B]'
-                                    : opt.category === 'diagnostic' || opt.category === 'value'
-                                      ? 'border-l-[#22D3EE]'
-                                      : ''
-                              return (
-                                <motion.button
-                                  key={opt.id}
-                                  type="button"
-                                  whileTap={{ scale: 0.99 }}
-                                  disabled={record.hearts <= 0}
-                                  onClick={() => handleChatReply(opt, null)}
-                                  className={`w-full min-h-[54px] text-left rounded-2xl bg-[#0F172A] border-2 border-[#334155] border-b-4 hover:border-[#22D3EE] p-3.5 cursor-pointer transition-colors disabled:opacity-50 ${catBorder ? `border-l-4 ${catBorder}` : ''}`}
-                                >
-                                  <span className="block text-[10px] font-extrabold uppercase text-[#22D3EE] mb-0.5">
-                                    {opt.label}
-                                  </span>
-                                  <span className="text-xs sm:text-sm font-semibold text-[#F8FAFC]">
-                                    {opt.text}
-                                  </span>
-                                </motion.button>
-                              )
-                            })}
+                            {activeLesson.turns[turnIndex].options.map((opt) => (
+                              <motion.button
+                                key={opt.id}
+                                type="button"
+                                whileTap={{ scale: 0.99 }}
+                                disabled={record.hearts <= 0}
+                                onClick={() => handleChatReply(opt, null)}
+                                className="surface-well w-full min-h-[54px] text-left rounded-2xl border border-white/10 border-b-4 border-b-[#020617] hover:border-[#22D3EE]/60 hover:bg-white/[0.03] p-3.5 cursor-pointer transition-colors disabled:opacity-50"
+                              >
+                                <span className="block font-mono-num text-[10px] font-extrabold uppercase text-[#94A3B8] mb-0.5">
+                                  {opt.label}
+                                </span>
+                                <span className="text-xs sm:text-sm font-semibold text-[#F8FAFC]">
+                                  {opt.text}
+                                </span>
+                              </motion.button>
+                            ))}
                           </div>
 
                           {activeLesson.type !== 'pick' && (
@@ -1304,18 +1372,29 @@ export default function SimulatorWorld({
                   </div>
                 )}
 
-                {/* IN-CHARACTER SUSPENSE / LOADING STATE */}
+                {/* IN-CHARACTER SUSPENSE / TYPING BUBBLE */}
                 <AnimatePresence>
                   {isSuspense && (
                     <motion.div
                       initial={{ opacity: 0, y: 6 }}
                       animate={{ opacity: 1, y: 0 }}
                       exit={{ opacity: 0 }}
-                      className="rounded-2xl bg-[#0F172A] border-2 border-[#22D3EE]/70 p-4 flex items-center gap-3.5"
+                      className="surface-well rounded-2xl border-[#22D3EE]/40 p-4 flex items-center gap-3.5"
                     >
-                      <span className="w-3.5 h-3.5 rounded-full bg-[#22D3EE] animate-ping shrink-0" />
-                      <div>
-                        <p className="text-sm font-extrabold text-[#22D3EE]">{inCharacterWaitMsg}</p>
+                      <img
+                        src={`https://api.dicebear.com/9.x/adventurer/svg?seed=${encodeURIComponent(activeBuyer.id)}&backgroundColor=0b1220`}
+                        alt=""
+                        className="w-8 h-8 rounded-full border border-[#22D3EE]/50 shrink-0"
+                      />
+                      <div className="min-w-0">
+                        <div className="flex items-center gap-2">
+                          <p className="text-sm font-extrabold text-[#22D3EE]">{inCharacterWaitMsg}</p>
+                          <span className="inline-flex items-center gap-1" aria-hidden="true">
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#22D3EE] animate-bounce" style={{ animationDelay: '0ms' }} />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#22D3EE] animate-bounce" style={{ animationDelay: '150ms' }} />
+                            <span className="w-1.5 h-1.5 rounded-full bg-[#22D3EE] animate-bounce" style={{ animationDelay: '300ms' }} />
+                          </span>
+                        </div>
                         <p className="text-xs text-[#94A3B8]">
                           Evaluating intent, mood shift, and deal momentum...
                         </p>

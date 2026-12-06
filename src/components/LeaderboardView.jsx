@@ -30,9 +30,9 @@ export default function LeaderboardView({ record, onBack }) {
   const currentLeague = record.league || 'Bronze'
 
   return (
-    <main className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
-      <div className="rounded-3xl bg-[#1E293B] border-2 border-[#334155] p-6 sm:p-8 space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#334155]">
+    <main className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-8 flex-1">
+      <div className="surface-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
           <div>
             <p className="text-xs font-extrabold uppercase tracking-wider text-[#F59E0B] flex items-center gap-1.5">
               <Trophy className="w-4 h-4" />
@@ -94,12 +94,12 @@ export default function LeaderboardView({ record, onBack }) {
                   key={`${row.rank}-${row.name}`}
                   className={`rounded-2xl px-4 py-3 border flex items-center justify-between gap-3 ${
                     row.isCurrentUser
-                      ? 'bg-[#84CC16]/15 border-[#84CC16] text-[#F8FAFC]'
-                      : 'bg-[#0F172A] border-[#334155] text-[#CBD5E1]'
+                      ? 'bg-[#84CC16]/12 border-[#84CC16]/60 text-[#F8FAFC]'
+                      : 'surface-well text-[#CBD5E1]'
                   }`}
                 >
                   <div className="flex items-center gap-3 min-w-0">
-                    <span className="w-7 text-center text-sm font-extrabold text-[#FBBF24]">
+                    <span className="font-mono-num w-7 text-center text-sm font-extrabold text-[#FBBF24]">
                       {row.rank === 1 ? (
                         <Crown className="w-4 h-4 mx-auto text-[#F59E0B]" />
                       ) : (
@@ -113,11 +113,11 @@ export default function LeaderboardView({ record, onBack }) {
                   </div>
 
                   <div className="flex items-center gap-3 shrink-0">
-                    <span className="inline-flex items-center gap-1 text-xs font-bold text-[#FBBF24]">
+                    <span className="font-mono-num inline-flex items-center gap-1 text-xs font-bold text-[#FBBF24]">
                       <Flame className="w-3.5 h-3.5 fill-[#F59E0B] text-[#F59E0B]" />
                       {row.streak}d
                     </span>
-                    <span className="text-sm font-extrabold text-[#A3E635] tabular-nums">
+                    <span className="font-mono-num text-sm font-extrabold text-[#A3E635]">
                       {row.xp} XP
                     </span>
                     {row.zone === 'promote' && (

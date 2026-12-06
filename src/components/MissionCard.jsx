@@ -15,11 +15,11 @@ export default function MissionCard({ lesson, buyer, isFirstAttempt = true }) {
       initial={{ x: 24, opacity: 0 }}
       animate={{ x: 0, opacity: 1 }}
       transition={{ type: 'spring', stiffness: 260, damping: 24 }}
-      className="rounded-2xl bg-[#0F172A] border-2 border-[#334155] p-4"
+      className="surface-well rounded-2xl p-4"
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex items-start gap-2.5 min-w-0">
-          <span className="w-8 h-8 rounded-xl bg-[#22D3EE]/15 border border-[#22D3EE]/40 flex items-center justify-center shrink-0 mt-0.5">
+          <span className="w-8 h-8 rounded-xl bg-[#22D3EE]/12 border border-[#22D3EE]/30 flex items-center justify-center shrink-0 mt-0.5">
             <Target className="w-4 h-4 text-[#22D3EE]" />
           </span>
           <div className="min-w-0">
@@ -33,21 +33,21 @@ export default function MissionCard({ lesson, buyer, isFirstAttempt = true }) {
         </div>
       </div>
 
-      <div className="mt-3 pt-3 border-t border-[#334155]/80 flex flex-wrap items-center justify-between gap-2">
+      <div className="mt-3 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="inline-flex items-center gap-1 rounded-lg bg-[#1E293B] border border-[#334155] px-2.5 py-1 text-[11px] font-extrabold text-[#A3E635]">
-            <DollarSign className="w-3 h-3" />
-            <span>${lesson.dealValue.toLocaleString()} Stakes</span>
+          <span className="font-mono-num inline-flex items-center gap-1 rounded-lg bg-white/[0.04] border border-white/10 px-2.5 py-1 text-[11px] font-bold text-[#CBD5E1]">
+            <DollarSign className="w-3 h-3 text-[#84CC16]" />
+            <span>${lesson.dealValue.toLocaleString()}</span>
           </span>
-          <span className="inline-flex items-center gap-1 rounded-lg bg-[#1E293B] border border-[#334155] px-2.5 py-1 text-[11px] font-bold text-[#CBD5E1]">
-            <Clock className="w-3 h-3 text-[#22D3EE]" />
-            <span>{lesson.durationMin || 3} min</span>
+          <span className="font-mono-num inline-flex items-center gap-1 rounded-lg bg-white/[0.04] border border-white/10 px-2.5 py-1 text-[11px] font-bold text-[#94A3B8]">
+            <Clock className="w-3 h-3" />
+            <span>{lesson.durationMin || 3}m</span>
           </span>
-          <span className="inline-flex items-center gap-1 rounded-lg bg-[#F59E0B]/15 border border-[#F59E0B]/40 px-2.5 py-1 text-[11px] font-extrabold text-[#FBBF24]">
+          <span className="font-mono-num inline-flex items-center gap-1 rounded-lg bg-[#F59E0B]/12 border border-[#F59E0B]/30 px-2.5 py-1 text-[11px] font-extrabold text-[#FBBF24]">
             <Sparkles className="w-3 h-3" />
             <span>+{lesson.xp} XP</span>
           </span>
-          <span className="inline-flex items-center gap-1 rounded-lg bg-[#F59E0B]/15 border border-[#F59E0B]/40 px-2.5 py-1 text-[11px] font-extrabold text-[#FBBF24]">
+          <span className="font-mono-num inline-flex items-center gap-1 rounded-lg bg-[#F59E0B]/12 border border-[#F59E0B]/30 px-2.5 py-1 text-[11px] font-extrabold text-[#FBBF24]">
             <Star className="w-3 h-3 fill-[#F59E0B]" />
             <span>1–3 ★</span>
           </span>
@@ -71,7 +71,7 @@ export default function MissionCard({ lesson, buyer, isFirstAttempt = true }) {
             exit={{ height: 0, opacity: 0 }}
             className="overflow-hidden"
           >
-            <div className="mt-3 rounded-xl bg-[#1E293B] border border-[#334155] p-3 text-xs text-[#CBD5E1] space-y-1.5">
+            <div className="mt-3 rounded-xl bg-white/[0.03] border border-white/10 p-3 text-xs text-[#CBD5E1] space-y-1.5">
               <p className="font-semibold text-[#F8FAFC]">{lesson.context}</p>
               {lesson.coachTips?.map((tip) => (
                 <p key={tip} className="text-[#94A3B8]">

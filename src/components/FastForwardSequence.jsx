@@ -410,7 +410,7 @@ export default function FastForwardSequence({
         <motion.div
           initial={{ opacity: 0, y: 8 }}
           animate={{ opacity: 1, y: 0 }}
-          className="rounded-2xl bg-[#0F172A] border border-[#334155] p-4 space-y-3"
+          className="surface-well rounded-2xl p-4 space-y-3"
         >
           <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#94A3B8]">
             Score Breakdown
@@ -427,9 +427,11 @@ export default function FastForwardSequence({
                 <div key={metric.key}>
                   <div className="flex justify-between text-xs font-bold mb-1">
                     <span className="text-[#CBD5E1]">{metric.label}</span>
-                    <span style={{ color: barColor }}>{active ? `${metric.value}/10` : '0/10'}</span>
+                    <span className="font-mono-num" style={{ color: barColor }}>
+                      {active ? `${metric.value}/10` : '0/10'}
+                    </span>
                   </div>
-                  <div className="h-2.5 rounded-full bg-[#1E293B] border border-[#334155] overflow-hidden">
+                  <div className="h-2.5 rounded-full bg-[#131C2E] border border-white/10 overflow-hidden">
                     <motion.div
                       className="h-full rounded-full"
                       initial={{ width: 0 }}
@@ -471,15 +473,15 @@ export default function FastForwardSequence({
         <motion.div
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
-          className="rounded-2xl bg-[#0F172A] border-2 border-[#334155] p-5 space-y-4"
+          className="surface-well rounded-2xl p-5 space-y-4"
         >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <p className="text-xs font-extrabold uppercase tracking-wider text-[#22D3EE]">
+              <p className="font-mono-num text-xs font-extrabold uppercase tracking-wider text-[#22D3EE]">
                 {rankInfo.title} • {totalPoints} Total XP
               </p>
               <div className="flex items-center gap-2 mt-1">
-                <span className="inline-flex items-center gap-1 text-lg font-extrabold text-[#FBBF24]">
+                <span className="font-mono-num inline-flex items-center gap-1 text-lg font-extrabold text-[#FBBF24]">
                   <Sparkles className="w-5 h-5" />+{xpCounter} XP
                 </span>
               </div>
@@ -573,10 +575,10 @@ export default function FastForwardSequence({
                 exit={{ height: 0, opacity: 0 }}
                 className="overflow-hidden pt-2"
               >
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t border-[#334155]">
-                  <div className="rounded-xl bg-[#1E293B] border border-[#334155] p-3.5">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3 pt-3 border-t border-white/10">
+                  <div className="surface-card rounded-xl p-3.5">
                     <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#94A3B8] mb-1.5">
-                      Your Email
+                      Your Draft
                     </p>
                     <p className="text-xs font-bold text-[#F8FAFC] mb-1">
                       Subj: {userEmail.subject}
@@ -584,9 +586,9 @@ export default function FastForwardSequence({
                     <p className="text-xs text-[#CBD5E1] leading-relaxed">{userEmail.body}</p>
                   </div>
 
-                  <div className="rounded-xl bg-[#84CC16]/10 border border-[#84CC16]/60 p-3.5">
+                  <div className="rounded-xl bg-[#84CC16]/10 border border-[#84CC16]/50 p-3.5">
                     <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#A3E635] mb-1.5">
-                      Expert Version (95+ Score)
+                      Expert Benchmark (95+ Score)
                     </p>
                     <p className="text-xs font-bold text-[#F8FAFC] mb-1">
                       Subj: {lesson.expertExample.subject}
@@ -597,7 +599,7 @@ export default function FastForwardSequence({
                   </div>
                 </div>
 
-                <div className="mt-3 rounded-xl bg-[#1E293B] border border-[#22D3EE]/30 p-3 text-xs space-y-1">
+                <div className="mt-3 rounded-xl bg-white/[0.03] border border-[#22D3EE]/30 p-3 text-xs space-y-1">
                   <p className="font-extrabold text-[#22D3EE]">Highlighted Improvements:</p>
                   {lesson.expertExample.improvements?.map((imp) => (
                     <p key={imp} className="text-[#CBD5E1]">

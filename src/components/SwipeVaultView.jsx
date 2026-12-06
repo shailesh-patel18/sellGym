@@ -43,9 +43,9 @@ export default function SwipeVaultView({ swipeVault, onUpdateTemplate, onBack })
   }
 
   return (
-    <main className="max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 flex-1">
-      <div className="rounded-3xl bg-[#1E293B] border-2 border-[#334155] p-6 sm:p-8 space-y-6">
-        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#334155]">
+    <main className="max-w-4xl w-full mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-8 flex-1">
+      <div className="surface-card rounded-3xl p-6 sm:p-8 space-y-6">
+        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-white/10">
           <div>
             <h1 className="text-xl sm:text-2xl font-extrabold text-[#F8FAFC] flex items-center gap-2">
               <BookmarkCheck className="w-6 h-6 text-[#F59E0B]" />
@@ -124,7 +124,7 @@ export default function SwipeVaultView({ swipeVault, onUpdateTemplate, onBack })
               return (
                 <div
                   key={`${item.title}-${item.originalIdx}`}
-                  className="rounded-2xl bg-[#0F172A] border border-[#334155] p-5 flex flex-col justify-between gap-3"
+                  className="surface-well rounded-2xl p-5 flex flex-col justify-between gap-3"
                 >
                   {isEditing ? (
                     <div className="space-y-2.5">

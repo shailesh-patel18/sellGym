@@ -1,7 +1,9 @@
+import { useState } from 'react'
 import { motion } from 'framer-motion'
 import {
   Check,
   ChevronDown,
+  ChevronRight,
   Lock,
   Mail,
   MessageSquare,
@@ -46,6 +48,7 @@ export default function PathMap({
   onOpenEarlyAccess,
   compact = false,
 }) {
+  const [expandedLevels, setExpandedLevels] = useState({})
   const level10Complete =
     isLevelComplete('lvl-10', record.lessonStars) ||
     record.completedLevels?.includes('lvl-10')
@@ -82,6 +85,12 @@ export default function PathMap({
       {/* Levels & Chapter Zones */}
       {GAME_DATA.levels.map((level) => {
         const chapters = GAME_DATA.chapters.filter((c) => c.levelId === level.id)
+        const levelLessons = chapters.flatMap((c) => getChapterLessons(c.id))
+        const levelCompleted = isLevelComplete(level.id, record.lessonStars)
+        const containsActive = levelLessons.some((l) => l.id === activeLessonId)
+        const isCollapsed = levelCompleted && !containsActive && !expandedLevels[level.id]
+        const levelStars = levelLessons.reduce((acc, l) => acc + (record.lessonStars[l.id] || 0), 0)
+        const maxLevelStars = levelLessons.length * 3
 
         return (
           <PremiumGate
@@ -89,40 +98,72 @@ export default function PathMap({
             isPremium={level.isPremium}
             title={`Level ${level.number}: ${level.title}`}
           >
-          <div className="space-y-5">
-            {/* Level Header */}
-            <div className="flex items-center justify-between px-1">
-              <div>
-                <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#84CC16]">
-                  Level {level.number} • {level.belt}
-                </span>
-                <h2 className="text-sm sm:text-base font-extrabold text-[#F8FAFC]">{level.title}</h2>
+          <div className="space-y-4">
+            {/* Level Header (Collapsible when completed) */}
+            <button
+              type="button"
+              onClick={() =>
+                setExpandedLevels((prev) => ({
+                  ...prev,
+                  [level.id]: levelCompleted ? !prev[level.id] : true,
+                }))
+              }
+              className={`w-full text-left flex items-center justify-between gap-2 px-2.5 py-2 rounded-xl transition-colors ${
+                isCollapsed
+                  ? 'surface-card hover:border-[#84CC16]/50 cursor-pointer'
+                  : 'hover:bg-white/[0.03] cursor-pointer'
+              }`}
+            >
+              <div className="min-w-0">
+                <div className="flex items-center gap-1.5">
+                  {levelCompleted && (
+                    <span className="inline-flex items-center justify-center w-4 h-4 rounded-full bg-[#84CC16] text-[#0F172A]">
+                      <Check className="w-2.5 h-2.5 stroke-[3]" />
+                    </span>
+                  )}
+                  <span className="text-[10px] font-extrabold uppercase tracking-[0.18em] text-[#84CC16]">
+                    Level {level.number} • {level.belt}
+                  </span>
+                </div>
+                <h2 className="text-sm sm:text-base font-extrabold text-[#F8FAFC] truncate mt-0.5">
+                  {level.title}
+                </h2>
               </div>
-              <span className="text-[11px] font-bold text-[#94A3B8]">{level.rankUnlocked}</span>
-            </div>
+              <div className="flex items-center gap-2 shrink-0">
+                <span className="font-mono-num text-[11px] font-bold text-[#FBBF24]">
+                  {levelStars}/{maxLevelStars} ★
+                </span>
+                {levelCompleted && (
+                  <ChevronRight
+                    className={`w-4 h-4 text-[#94A3B8] transition-transform ${
+                      isCollapsed ? '' : 'rotate-90'
+                    }`}
+                  />
+                )}
+              </div>
+            </button>
 
-            {chapters.map((chapter) => {
+            {!isCollapsed && chapters.map((chapter) => {
               const lessons = getChapterLessons(chapter.id)
               const theme = chapter.themeColor || '#22D3EE'
+              const seg1Done = (record.lessonStars[lessons[0]?.id] || 0) >= 1
+              const seg2Done = (record.lessonStars[lessons[1]?.id] || 0) >= 1
 
               return (
                 <div key={chapter.id} className="space-y-5">
                   {/* Chapter Zone Banner */}
                   <div
-                    className="rounded-2xl p-3.5 border-2 border-b-4 shadow-md"
-                    style={{
-                      backgroundColor: '#1E293B',
-                      borderColor: theme,
-                    }}
+                    className="surface-card rounded-2xl p-3.5 border-l-4"
+                    style={{ borderLeftColor: theme }}
                   >
                     <div className="flex items-center justify-between gap-2">
                       <span
                         className="text-[10px] font-extrabold uppercase tracking-wider px-2 py-0.5 rounded-full"
-                        style={{ backgroundColor: `${theme}22`, color: theme }}
+                        style={{ backgroundColor: `${theme}18`, color: theme }}
                       >
                         {chapter.badgeName} Zone
                       </span>
-                      <span className="text-[11px] font-bold text-[#94A3B8]">
+                      <span className="font-mono-num text-[11px] font-bold text-[#94A3B8]">
                         {lessons.filter((l) => (record.lessonStars[l.id] || 0) >= 1).length}/
                         {lessons.length}
                       </span>
@@ -133,8 +174,35 @@ export default function PathMap({
                     )}
                   </div>
 
-                  {/* Winding Path of Circular Nodes */}
+                  {/* Winding Path of Circular Nodes with SVG Spine */}
                   <div className="relative flex flex-col items-center gap-6 py-2">
+                    {lessons.length >= 2 && (
+                      <svg
+                        viewBox="0 0 240 220"
+                        preserveAspectRatio="none"
+                        className="pointer-events-none absolute inset-y-8 left-1/2 -translate-x-1/2 w-[240px] h-[calc(100%-4rem)]"
+                        aria-hidden="true"
+                      >
+                        <path
+                          d="M 120 12 C 120 62, 68 62, 68 110"
+                          fill="none"
+                          stroke={seg1Done ? '#84CC16' : 'rgba(148, 163, 184, 0.22)'}
+                          strokeWidth={seg1Done ? '3.5' : '2.5'}
+                          strokeDasharray={seg1Done ? undefined : '6 6'}
+                          strokeLinecap="round"
+                        />
+                        {lessons.length >= 3 && (
+                          <path
+                            d="M 68 110 C 68 158, 120 158, 120 208"
+                            fill="none"
+                            stroke={seg2Done ? '#84CC16' : 'rgba(148, 163, 184, 0.22)'}
+                            strokeWidth={seg2Done ? '3.5' : '2.5'}
+                            strokeDasharray={seg2Done ? undefined : '6 6'}
+                            strokeLinecap="round"
+                          />
+                        )}
+                      </svg>
+                    )}
                     {lessons.map((lesson, idx) => {
                       const nodeState = getLessonNodeState(lesson, record)
                       const isCurrent =
@@ -236,7 +304,7 @@ export default function PathMap({
                           >
                             {lesson.title}
                           </p>
-                          <span className="text-[10px] font-bold text-[#84CC16]">
+                          <span className="font-mono-num text-[10px] font-bold text-[#94A3B8]">
                             ${lesson.dealValue.toLocaleString()} • {lesson.xp} XP
                           </span>
 
