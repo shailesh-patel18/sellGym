@@ -93,7 +93,7 @@ export default function InteractiveDrill({ onEarnPoints, onEnterWithPoints }) {
           <div className="mt-5 rounded-2xl bg-[#0F172A] border border-[#334155] p-4 sm:p-5 flex items-start justify-between gap-3">
             <div>
               <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#22D3EE] mb-1">
-                Incoming Reply from {buyer.name}
+                Sample Prospect Reply • {buyer.name}
               </p>
               <p className="text-base sm:text-lg font-bold text-[#F8FAFC] leading-snug">
                 {MINI_SIM_DATA.prompt}

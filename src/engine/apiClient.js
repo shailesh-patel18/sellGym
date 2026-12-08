@@ -33,7 +33,9 @@ async function request(path, options = {}) {
   const res = await fetch(buildApiUrl(path), { ...options, headers })
   const data = await res.json().catch(() => ({}))
   if (!res.ok) {
-    throw new Error(data.error || `Request failed (${res.status})`)
+    const err = new Error(data.error || `Request failed (${res.status})`)
+    err.status = res.status
+    throw err
   }
   return data
 }
@@ -41,21 +43,61 @@ async function request(path, options = {}) {
 // Debounced save: batches rapid state updates into a single PUT /api/me
 let _saveTimer = null
 let _pendingRecord = null
+let _pendingEmail = null
+
+export function cancelPendingSave() {
+  if (_saveTimer) {
+    clearTimeout(_saveTimer)
+    _saveTimer = null
+  }
+  _pendingRecord = null
+  _pendingEmail = null
+}
+
+export async function flushPendingSave() {
+  if (_saveTimer) {
+    clearTimeout(_saveTimer)
+    _saveTimer = null
+  }
+  if (!_pendingRecord || !getAuthToken()) {
+    _pendingRecord = null
+    _pendingEmail = null
+    return
+  }
+  const toSave = _pendingRecord
+  _pendingRecord = null
+  _pendingEmail = null
+  try {
+    await apiClient.updateMe(toSave)
+  } catch {
+    // Best-effort flush on logout/unload
+  }
+}
 
 export function scheduleSave(record, onSaved) {
+  const email = record?.profile?.email?.toLowerCase() || null
+  if (_pendingEmail && email && _pendingEmail !== email) {
+    cancelPendingSave()
+  }
   _pendingRecord = record
+  _pendingEmail = email
   if (_saveTimer) clearTimeout(_saveTimer)
   _saveTimer = setTimeout(async () => {
-    if (!_pendingRecord) return
+    if (!_pendingRecord || !getAuthToken()) {
+      _pendingRecord = null
+      _pendingEmail = null
+      return
+    }
     const toSave = _pendingRecord
     _pendingRecord = null
+    _pendingEmail = null
     try {
       const res = await apiClient.updateMe(toSave)
       if (onSaved) onSaved(res.user)
     } catch {
-      // Best-effort — localStorage already has the data
+      // Ignore transient network errors
     }
-  }, 1500)
+  }, 900)
 }
 
 export const apiClient = {
@@ -92,8 +134,19 @@ export const apiClient = {
       body: JSON.stringify(record),
     })
   },
+  deleteMe() {
+    return request('/api/me', {
+      method: 'DELETE',
+    })
+  },
   getLevels() {
     return request('/api/levels')
+  },
+  getPublicStats() {
+    return request('/api/public/stats')
+  },
+  getYouTubeVideos() {
+    return request('/api/youtube/videos')
   },
   simulateEmail(lessonId, subject, body) {
     return request('/api/simulate/email', {

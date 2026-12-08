@@ -114,6 +114,14 @@ export default function BuyerCard({
         style={{ backgroundColor: haloGlow }}
       />
 
+      {/* Clear Practice Opponent Label */}
+      <div className="flex items-center justify-between gap-2 pb-2 border-b border-white/10">
+        <span className="text-[10px] font-extrabold uppercase tracking-[0.14em] text-[#22D3EE]">
+          Simulated Practice Buyer
+        </span>
+        <span className="text-[10px] font-bold text-[#64748B]">AI Scenario Target</span>
+      </div>
+
       {/* Header: Illustrated DiceBear Avatar + Name / Role / Company + Deal Value */}
       <div className="flex items-start gap-3.5 relative">
         <motion.div

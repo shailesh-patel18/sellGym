@@ -24,6 +24,7 @@ import {
   Volume2,
   VolumeX,
   XCircle,
+  Youtube,
   Zap,
 } from 'lucide-react'
 import {
@@ -38,6 +39,7 @@ import { prefersReducedMotion, soundEngine } from '../engine/soundEngine'
 import {
   evaluateBadges,
   getHeartCountdownMs,
+  getLessonNodeState,
   getTodayKey,
   isChapterComplete,
   isLevelComplete,
@@ -72,11 +74,18 @@ export default function SimulatorWorld({
   onUpdateRecord,
   onBackToWebsite,
   onLogout,
+  onDeleteAccount,
 }) {
-  const firstLesson =
-    (record.profile.startingLevel >= 2
-      ? GAME_DATA.lessons.find((l) => l.levelNumber === 2)
-      : GAME_DATA.lessons[0]) || GAME_DATA.lessons[0]
+  const firstLesson = (() => {
+    const nextAvailable = GAME_DATA.lessons.find(
+      (l) => getLessonNodeState(l, record).status === 'available',
+    )
+    if (nextAvailable) return nextAvailable
+    if (record.profile.startingLevel >= 2) {
+      return GAME_DATA.lessons.find((l) => l.levelNumber === 2) || GAME_DATA.lessons[0]
+    }
+    return GAME_DATA.lessons[0]
+  })()
 
   const [screen, setScreen] = useState('lesson')
   const [activeLesson, setActiveLesson] = useState(firstLesson)
@@ -688,6 +697,17 @@ export default function SimulatorWorld({
               <SellGymLogo size="sm" />
             </button>
 
+            <button
+              type="button"
+              onClick={() => setScreen('profile')}
+              className="hidden sm:inline-flex items-center gap-1.5 rounded-xl bg-[#84CC16]/12 border border-[#84CC16]/40 px-3 py-1.5 text-xs font-extrabold text-[#F8FAFC] hover:border-[#84CC16] cursor-pointer"
+              title={`Logged in as ${record.profile.name} (${record.profile.email})`}
+            >
+              <User className="w-3.5 h-3.5 text-[#84CC16]" />
+              <span className="max-w-[140px] truncate">{record.profile.name}</span>
+              <span className="text-[#94A3B8] font-bold">• {Object.keys(record.lessonStars || {}).length}/90</span>
+            </button>
+
             <div
               title={`You've closed $${(record.pipelineRevenue || 0).toLocaleString()} in simulated deals`}
               className="hidden sm:inline-flex items-center gap-1 rounded-xl bg-white/[0.04] border border-white/10 px-3 py-1.5 text-xs font-extrabold text-[#A3E635] font-mono-num"
@@ -814,6 +834,18 @@ export default function SimulatorWorld({
               )}
             </button>
 
+            <a
+              href="https://www.youtube.com/@veertheboos/videos"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="YouTube channel @veertheboos"
+              title="Watch sales & marketing videos on YouTube (@veertheboos)"
+              className="hidden xl:inline-flex min-h-[38px] px-2.5 rounded-xl bg-[#EF4444]/10 border border-[#EF4444]/40 hover:border-[#EF4444] text-xs font-extrabold text-[#F8FAFC] items-center gap-1.5"
+            >
+              <Youtube className="w-3.5 h-3.5 text-[#EF4444]" />
+              <span>Videos</span>
+            </a>
+
             <button
               type="button"
               onClick={onBackToWebsite}
@@ -869,7 +901,14 @@ export default function SimulatorWorld({
         <LeaderboardView record={record} onBack={() => setScreen('lesson')} />
       )}
 
-      {screen === 'profile' && <ProfileView record={record} onBack={() => setScreen('lesson')} />}
+      {screen === 'profile' && (
+        <ProfileView
+          record={record}
+          onBack={() => setScreen('lesson')}
+          onMarkProInterested={() => onUpdateRecord((prev) => ({ ...prev, proInterested: true }))}
+          onDeleteAccount={onDeleteAccount}
+        />
+      )}
 
       {/* 3-COLUMN GAME HUD LESSON SCREEN */}
       {screen === 'lesson' && (
@@ -910,6 +949,7 @@ export default function SimulatorWorld({
                 onSelectLesson={startLesson}
                 onOpenPlacementTest={() => setPlacementOpen(true)}
                 onOpenEarlyAccess={() => setEarlyAccessOpen(true)}
+                onMarkProInterested={() => onUpdateRecord((prev) => ({ ...prev, proInterested: true }))}
                 compact
               />
               <div

@@ -46,6 +46,7 @@ export default function PathMap({
   onSelectLesson,
   onOpenPlacementTest,
   onOpenEarlyAccess,
+  onMarkProInterested,
   compact = false,
 }) {
   const [expandedLevels, setExpandedLevels] = useState({})
@@ -411,7 +412,10 @@ export default function PathMap({
         </div>
       </div>
 
-      <ComingSoonProCard initialInterested={Boolean(record.proInterested)} />
+      <ComingSoonProCard
+        initialInterested={Boolean(record.proInterested)}
+        onMarkInterested={onMarkProInterested}
+      />
     </div>
   )
 }

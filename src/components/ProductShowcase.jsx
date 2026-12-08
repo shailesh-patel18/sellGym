@@ -1,6 +1,15 @@
 import { BarChart3, BookmarkCheck, Mail, MessageSquare } from 'lucide-react'
 
-export default function ProductShowcase() {
+export default function ProductShowcase({ publicStats, userRecord }) {
+  const activePlayers = publicStats?.totalPlayers ?? 0
+  const totalSimulations = publicStats?.totalSimulations ?? 0
+  const totalLessonsCompleted = publicStats?.totalLessonsCompleted ?? 0
+  const totalPipeline = publicStats?.totalPipeline ?? 0
+
+  const userMissions = userRecord ? Object.keys(userRecord.lessonStars || {}).length : null
+  const userVaultCount = userRecord ? (userRecord.swipeVault || []).length : null
+  const userPipeline = userRecord ? userRecord.pipelineRevenue || 0 : null
+
   return (
     <section className="py-14 sm:py-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
@@ -35,18 +44,20 @@ export default function ProductShowcase() {
               </h3>
               <p className="mt-2 text-sm text-[#94A3B8] leading-relaxed">
                 Write a cold email or LinkedIn opener, hit &ldquo;Send &amp; Fast-Forward
-                24h,&rdquo; and see if the AI buyer opens, archives, or replies with an objection.
+                24h,&rdquo; and see if the simulated buyer opens, archives, or replies with an objection.
               </p>
             </div>
 
             <div className="mt-5 rounded-2xl bg-[#0F172A] border border-[#334155] p-3.5 text-xs">
               <div className="flex items-center justify-between text-[#94A3B8] mb-1">
-                <span>Simulated Open Rate</span>
-                <span className="font-extrabold text-[#A3E635]">74%</span>
+                <span>{userRecord ? 'Your Missions Completed' : 'Live Simulations Run'}</span>
+                <span className="font-extrabold text-[#A3E635]">
+                  {userRecord ? `${userMissions} / 90` : totalSimulations}
+                </span>
               </div>
               <div className="flex items-center justify-between text-[#94A3B8]">
-                <span>Buyer Reply</span>
-                <span className="font-bold text-[#FBBF24]">&ldquo;Tell me more...&rdquo;</span>
+                <span>Scoring Engine</span>
+                <span className="font-bold text-[#22D3EE]">Real-Time Server Grader</span>
               </div>
             </div>
           </div>
@@ -68,18 +79,22 @@ export default function ProductShowcase() {
               </h3>
               <p className="mt-2 text-sm text-[#94A3B8] leading-relaxed">
                 Face skeptical founders and VPs across multi-turn conversations with a live{' '}
-                <strong className="text-[#F8FAFC]">Deal Momentum Meter</strong> and AI Scorecard.
+                <strong className="text-[#F8FAFC]">Deal Momentum Meter</strong> and 4-metric Scorecard.
               </p>
             </div>
 
             <div className="mt-5 rounded-2xl bg-[#0F172A] border border-[#334155] p-3.5 text-xs space-y-2">
               <div className="flex items-center justify-between">
-                <span className="text-[#94A3B8]">Scorecard: Clarity &amp; Control</span>
-                <span className="font-extrabold text-[#A3E635]">93 / 100</span>
+                <span className="text-[#94A3B8]">
+                  {userRecord ? 'Your Swipe Vault Scripts' : 'Active Registered Players'}
+                </span>
+                <span className="font-extrabold text-[#A3E635]">
+                  {userRecord ? `${userVaultCount} Saved` : activePlayers}
+                </span>
               </div>
               <div className="flex items-center gap-1.5 text-[#FBBF24] font-bold">
                 <BookmarkCheck className="w-3.5 h-3.5" />
-                <span>Winning play saved to Swipe Vault</span>
+                <span>3★ winning plays auto-save to your Vault</span>
               </div>
             </div>
           </div>
@@ -101,18 +116,22 @@ export default function ProductShowcase() {
               </h3>
               <p className="mt-2 text-sm text-[#94A3B8] leading-relaxed">
                 Pick target audience, scroll-stopping headline, and landing page offer—hit
-                &ldquo;Launch&rdquo; and watch simulated CTR, CPL, and ROAS play out.
+                &ldquo;Launch&rdquo; and watch simulated CTR, CPL, and ROAS play out dynamically.
               </p>
             </div>
 
             <div className="mt-5 rounded-2xl bg-[#0F172A] border border-[#334155] p-3.5 text-xs">
               <div className="flex items-center justify-between text-[#94A3B8] mb-1">
-                <span>Simulated CTR / CPL</span>
-                <span className="font-extrabold text-[#A3E635]">3.8% • $11.40</span>
+                <span>{userRecord ? 'Your Pipeline Closed' : 'Total Community Pipeline'}</span>
+                <span className="font-extrabold text-[#A3E635]">
+                  ${(userRecord ? userPipeline : totalPipeline).toLocaleString()}
+                </span>
               </div>
               <div className="flex items-center justify-between text-[#94A3B8]">
-                <span>Simulated ROAS</span>
-                <span className="font-extrabold text-[#FBBF24]">4.2x Return</span>
+                <span>{userRecord ? 'Your XP' : 'Missions Cleared'}</span>
+                <span className="font-extrabold text-[#FBBF24]">
+                  {userRecord ? `${userRecord.xp || 0} XP` : `${totalLessonsCompleted} Cleared`}
+                </span>
               </div>
             </div>
           </div>

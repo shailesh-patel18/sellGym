@@ -72,7 +72,7 @@ function wrapBrandedLayout({ preheader, badge, headline, bodyHtml, ctaLabel, cta
                 Flight Simulator for Sales &amp; Marketing • Daily 5-Minute Reps
               </p>
               <p style="margin:0;">
-                Watch daily teardowns on <a href="https://www.youtube.com/@veertheboos" style="color:#EF4444;font-weight:700;text-decoration:none;">YouTube (@veertheboos)</a>
+                Watch daily sales &amp; marketing videos on <a href="https://www.youtube.com/@veertheboos/videos" style="color:#EF4444;font-weight:700;text-decoration:none;">YouTube (@veertheboos)</a>
               </p>
             </td>
           </tr>
@@ -131,7 +131,7 @@ export const mailer = {
       headline: `Welcome to the Sales World, ${name}!`,
       bodyHtml: `
         <p style="margin:0 0 12px 0;">Your free <strong>SellGym</strong> player profile is active (Track: <strong>${role}</strong>).</p>
-        <p style="margin:0 0 12px 0;">Start with Zone 1: break through Alex Rivera's inbox, beat your first Chapter Boss, and build your Swipe Vault.</p>
+        <p style="margin:0 0 12px 0;">Start with Zone 1: break through your first simulated SaaS founder's inbox, beat your first Chapter Boss, and build your Swipe Vault.</p>
         <div style="background-color:#0F172A;border:1px solid #334155;border-radius:12px;padding:14px;margin-top:16px;">
           <strong style="color:#F59E0B;">🎁 Invite 2 Friends Bonus:</strong><br/>
           Share your referral link (<code style="color:#84CC16;">${appUrl}/?ref=${referralCode}</code>) to unlock <strong>+200 XP &amp; +1 Streak Freeze</strong>.

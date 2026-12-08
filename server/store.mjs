@@ -81,6 +81,32 @@ export function verifyToken(token) {
   }
 }
 
+const USER_CACHE_TTL_MS = 5 * 60 * 1000
+const userCache = new Map() // email -> { record, expiresAt }
+
+export function getCachedUser(email) {
+  if (!email) return null
+  const clean = email.toLowerCase()
+  const hit = userCache.get(clean)
+  if (!hit) return null
+  if (Date.now() > hit.expiresAt) {
+    userCache.delete(clean)
+    return null
+  }
+  return hit.record
+}
+
+export function setCachedUser(record) {
+  const email = record?.profile?.email?.toLowerCase()
+  if (!email) return
+  userCache.set(email, { record, expiresAt: Date.now() + USER_CACHE_TTL_MS })
+}
+
+export function deleteCachedUser(email) {
+  if (!email) return
+  userCache.delete(email.toLowerCase())
+}
+
 export function loadUsers() {
   try {
     if (!fs.existsSync(USERS_FILE)) return {}
@@ -94,6 +120,33 @@ export function saveUsers(users) {
   fs.writeFileSync(USERS_FILE, JSON.stringify(users, null, 2))
 }
 
+export function deleteLocalUser(email) {
+  const clean = (email || '').toLowerCase()
+  if (!clean) return
+  deleteCachedUser(clean)
+  const users = loadUsers()
+  if (users[clean]) {
+    delete users[clean]
+    saveUsers(users)
+  }
+  try {
+    if (fs.existsSync(ANALYTICS_FILE)) {
+      const lines = fs.readFileSync(ANALYTICS_FILE, 'utf8').split('\n').filter(Boolean)
+      const kept = lines.filter((line) => {
+        try {
+          const parsed = JSON.parse(line)
+          return (parsed.email || '').toLowerCase() !== clean
+        } catch {
+          return true
+        }
+      })
+      fs.writeFileSync(ANALYTICS_FILE, kept.length ? `${kept.join('\n')}\n` : '')
+    }
+  } catch {
+    // Ignore cleanup errors
+  }
+}
+
 export function appendAnalytics(eventObj) {
   const line = JSON.stringify({ ...eventObj, timestamp: new Date().toISOString() })
   fs.appendFileSync(ANALYTICS_FILE, `${line}\n`)
@@ -104,44 +157,87 @@ export function appendEarlyAccessFeedback(entry) {
   fs.appendFileSync(EARLY_ACCESS_FILE, `${line}\n`)
 }
 
+export function summarizeAnalyticsRows(events = []) {
+  const count = (name) => events.filter((e) => e.event === name).length
+  const dropoffs = events.filter((e) => e.event === 'dropoff_point')
+  const lastDropoff = dropoffs[0] || null
+
+  return {
+    totalEvents: events.length,
+    lessonStarted: count('lesson_started'),
+    lessonCompleted: count('lesson_completed'),
+    starsEarned: events
+      .filter((e) => e.event === 'stars_earned')
+      .reduce((sum, e) => sum + (e.stars || 0), 0),
+    heartLost: count('heart_lost'),
+    streakLost: count('streak_lost'),
+    levelCompleted: count('level_completed'),
+    dropoffCount: dropoffs.length,
+    lastDropoffLessonId: lastDropoff?.lesson_id || lastDropoff?.lessonId || null,
+    proInterestClicked: count('pro_waitlist_interest'),
+  }
+}
+
+export function readUserAnalyticsSummary(email) {
+  const clean = (email || '').toLowerCase()
+  try {
+    if (!fs.existsSync(ANALYTICS_FILE)) {
+      return summarizeAnalyticsRows([])
+    }
+    const lines = fs.readFileSync(ANALYTICS_FILE, 'utf8').trim().split('\n').filter(Boolean)
+    const events = lines
+      .map((l) => JSON.parse(l))
+      .filter((e) => (e.email || '').toLowerCase() === clean)
+      .reverse()
+    return summarizeAnalyticsRows(events)
+  } catch {
+    return summarizeAnalyticsRows([])
+  }
+}
+
+export function readLocalPublicStats() {
+  const users = Object.values(loadUsers())
+  const totalPlayers = users.length
+  const totalXp = users.reduce((sum, u) => sum + (u.xp || 0), 0)
+  const totalPipeline = users.reduce((sum, u) => sum + (u.pipelineRevenue || 0), 0)
+  const totalLessonsCompleted = users.reduce(
+    (sum, u) => sum + Object.keys(u.lessonStars || {}).length,
+    0,
+  )
+  let totalSimulations = 0
+  try {
+    if (fs.existsSync(ANALYTICS_FILE)) {
+      const lines = fs.readFileSync(ANALYTICS_FILE, 'utf8').trim().split('\n').filter(Boolean)
+      totalSimulations = lines
+        .map((l) => JSON.parse(l))
+        .filter((e) =>
+          ['sim_email_submitted', 'sim_chat_submitted', 'sim_ads_submitted', 'lesson_completed'].includes(e.event),
+        ).length
+    }
+  } catch {
+    // Ignore
+  }
+  const topPlayers = [...users]
+    .sort((a, b) => (b.xp || 0) - (a.xp || 0))
+    .slice(0, 3)
+    .map((u) => ({
+      name: u.profile?.name || 'Player',
+      role: (u.profile?.role || 'Builder').split('/')[0].trim(),
+      xp: u.xp || 0,
+    }))
+  return { totalPlayers, totalXp, totalPipeline, totalLessonsCompleted, totalSimulations, topPlayers }
+}
+
 export function readAnalyticsSummary() {
   try {
     if (!fs.existsSync(ANALYTICS_FILE)) {
-      return {
-        totalEvents: 0,
-        lessonStarted: 0,
-        lessonCompleted: 0,
-        starsEarned: 0,
-        heartLost: 0,
-        streakLost: 0,
-        levelCompleted: 0,
-        dropoffCount: 0,
-        lastDropoffLessonId: null,
-        proInterestClicked: 0,
-      }
+      return summarizeAnalyticsRows([])
     }
     const lines = fs.readFileSync(ANALYTICS_FILE, 'utf8').trim().split('\n').filter(Boolean)
-    const events = lines.map((l) => JSON.parse(l))
-    const count = (name) => events.filter((e) => e.event === name).length
-    const dropoffs = events.filter((e) => e.event === 'dropoff_point')
-    const lastDropoff = dropoffs[dropoffs.length - 1] || null
-
-    return {
-      totalEvents: events.length,
-      lessonStarted: count('lesson_started'),
-      lessonCompleted: count('lesson_completed'),
-      starsEarned: events
-        .filter((e) => e.event === 'stars_earned')
-        .reduce((sum, e) => sum + (e.stars || 0), 0),
-      heartLost: count('heart_lost'),
-      streakLost: count('streak_lost'),
-      levelCompleted: count('level_completed'),
-      dropoffCount: dropoffs.length,
-      lastDropoffLessonId: lastDropoff?.lessonId || null,
-      proInterestClicked: count('pro_waitlist_interest'),
-    }
+    const events = lines.map((l) => JSON.parse(l)).reverse()
+    return summarizeAnalyticsRows(events)
   } catch {
-    return { totalEvents: 0 }
+    return summarizeAnalyticsRows([])
   }
 }
 
@@ -321,5 +417,7 @@ export function sanitizeLevelsForClient() {
     })),
   }))
 }
+
+export const SANITIZED_LEVELS = sanitizeLevelsForClient()
 
 export { REPLY_BANK }

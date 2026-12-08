@@ -1,50 +1,86 @@
 import { apiClient } from './apiClient'
 
-const ANALYTICS_KEY = 'sellgym_analytics_events_v1'
+const ANALYTICS_PREFIX = 'sellgym_analytics_events_v2_'
+let activeUserEmail = null
 
-function loadEvents() {
+function getStorageKey(email = activeUserEmail) {
+  const clean = (email || '').trim().toLowerCase()
+  return clean ? `${ANALYTICS_PREFIX}${clean}` : null
+}
+
+function loadEvents(email = activeUserEmail) {
+  const key = getStorageKey(email)
+  if (!key) return []
   try {
-    const raw = localStorage.getItem(ANALYTICS_KEY)
+    const raw = localStorage.getItem(key)
     return raw ? JSON.parse(raw) : []
   } catch {
     return []
   }
 }
 
-function saveEvents(events) {
+function saveEvents(events, email = activeUserEmail) {
+  const key = getStorageKey(email)
+  if (!key) return
   try {
-    localStorage.setItem(ANALYTICS_KEY, JSON.stringify(events.slice(-500)))
+    localStorage.setItem(key, JSON.stringify(events.slice(-500)))
+  } catch {
+    // Ignore storage errors
+  }
+}
+
+export function clearAllLocalUserCaches() {
+  activeUserEmail = null
+  try {
+    const toRemove = []
+    for (let i = 0; i < localStorage.length; i++) {
+      const k = localStorage.key(i)
+      if (
+        k &&
+        (k.startsWith('sellgym_analytics_events') ||
+          k.startsWith('sellgym_user_db') ||
+          k.startsWith('sellgym_active_email'))
+      ) {
+        toRemove.push(k)
+      }
+    }
+    toRemove.forEach((k) => localStorage.removeItem(k))
+    if (typeof window !== 'undefined') {
+      delete window.__SELLGYM_ANALYTICS__
+    }
   } catch {
     // Ignore storage errors
   }
 }
 
 export const analytics = {
+  setActiveUser(email) {
+    activeUserEmail = email ? email.trim().toLowerCase() : null
+  },
+
   track(eventName, properties = {}) {
     const entry = {
       event: eventName,
       timestamp: new Date().toISOString(),
       ...properties,
     }
-    const events = loadEvents()
-    events.push(entry)
-    saveEvents(events)
-
-    if (typeof window !== 'undefined') {
-      window.__SELLGYM_ANALYTICS__ = events
+    if (activeUserEmail) {
+      const events = loadEvents(activeUserEmail)
+      events.push(entry)
+      saveEvents(events, activeUserEmail)
     }
 
-    // Stream telemetry to backend database for proprietary dataset ownership
+    // Stream telemetry to backend database scoped to authenticated user
     apiClient.trackAnalytics(entry)
     return entry
   },
 
-  getEvents() {
-    return loadEvents()
+  getEvents(email = activeUserEmail) {
+    return loadEvents(email)
   },
 
-  getSummary() {
-    const events = loadEvents()
+  getSummary(email = activeUserEmail) {
+    const events = loadEvents(email)
     const count = (name) => events.filter((e) => e.event === name).length
     const dropoffs = events.filter((e) => e.event === 'dropoff_point')
     const lastDropoff = dropoffs[dropoffs.length - 1] || null

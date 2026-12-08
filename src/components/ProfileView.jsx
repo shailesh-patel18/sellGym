@@ -10,6 +10,7 @@ import {
   Share2,
   Snowflake,
   Star,
+  Trash2,
   Trophy,
   Youtube,
 } from 'lucide-react'
@@ -19,12 +20,14 @@ import { GAME_DATA, getPlayerRank } from '../engine/SimulationEngine'
 import { isLevelComplete } from '../engine/userDatabase'
 import ComingSoonProCard from './ComingSoonProCard'
 
-export default function ProfileView({ record, onBack }) {
+export default function ProfileView({ record, onBack, onMarkProInterested, onDeleteAccount }) {
   const canvasRef = useRef(null)
   const [certPreviewUrl, setCertPreviewUrl] = useState('')
   const [copiedProfile, setCopiedProfile] = useState(false)
   const [copiedRef, setCopiedRef] = useState(false)
-  const [telemetry, setTelemetry] = useState(() => analytics.getSummary())
+  const [confirmDelete, setConfirmDelete] = useState(false)
+  const [deleting, setDeleting] = useState(false)
+  const [telemetry, setTelemetry] = useState(() => analytics.getSummary(record.profile.email))
 
   useEffect(() => {
     apiClient
@@ -228,7 +231,7 @@ export default function ProfileView({ record, onBack }) {
           </div>
 
           <a
-            href="https://www.youtube.com/@veertheboos"
+            href="https://www.youtube.com/@veertheboos/videos"
             target="_blank"
             rel="noreferrer"
             className="rounded-2xl bg-[#0F172A] border border-[#EF4444]/50 hover:border-[#EF4444] p-4 flex items-center justify-between gap-3 transition-colors"
@@ -324,14 +327,17 @@ export default function ProfileView({ record, onBack }) {
         </div>
       </div>
 
-      {/* Coming Soon & Live Server Analytics */}
+      {/* Coming Soon & Live Personal Telemetry */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-        <ComingSoonProCard initialInterested={Boolean(record.proInterested)} />
+        <ComingSoonProCard
+          initialInterested={Boolean(record.proInterested)}
+          onMarkInterested={onMarkProInterested}
+        />
 
         <div className="rounded-3xl bg-[#1E293B] border-2 border-[#334155] p-5 space-y-3">
           <div className="flex items-center gap-2 text-xs font-extrabold uppercase tracking-wider text-[#22D3EE]">
             <Activity className="w-4 h-4" />
-            <span>Server Playtest Telemetry (Proprietary Dataset)</span>
+            <span>Your Activity Telemetry ({record.profile.name})</span>
           </div>
           <div className="grid grid-cols-2 gap-2 text-xs">
             <div className="rounded-xl bg-[#0F172A] border border-[#334155] p-2.5">
@@ -360,6 +366,54 @@ export default function ProfileView({ record, onBack }) {
           </div>
         </div>
       </div>
+
+      {/* Account Management / Delete Data */}
+      {onDeleteAccount && (
+        <div className="rounded-3xl bg-[#1E293B] border-2 border-[#EF4444]/40 p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 className="text-base font-extrabold text-[#F8FAFC]">Delete Account &amp; Data</h2>
+            <p className="text-xs text-[#94A3B8] mt-1">
+              Permanently remove <strong className="text-[#CBD5E1]">{record.profile.email}</strong> and all saved progress from the database.
+            </p>
+          </div>
+          {!confirmDelete ? (
+            <button
+              type="button"
+              onClick={() => setConfirmDelete(true)}
+              className="min-h-[44px] px-4 rounded-xl bg-[#EF4444]/15 border border-[#EF4444]/50 hover:bg-[#EF4444]/25 text-xs font-extrabold text-rose-300 inline-flex items-center gap-1.5 cursor-pointer shrink-0"
+            >
+              <Trash2 className="w-4 h-4" />
+              <span>Delete My Account</span>
+            </button>
+          ) : (
+            <div className="flex flex-wrap items-center gap-2 shrink-0">
+              <button
+                type="button"
+                disabled={deleting}
+                onClick={async () => {
+                  setDeleting(true)
+                  try {
+                    await onDeleteAccount()
+                  } finally {
+                    setDeleting(false)
+                  }
+                }}
+                className="min-h-[44px] px-4 rounded-xl bg-[#EF4444] hover:bg-[#DC2626] text-xs font-extrabold text-white cursor-pointer disabled:opacity-50"
+              >
+                {deleting ? 'Deleting...' : 'Confirm Permanent Delete'}
+              </button>
+              <button
+                type="button"
+                disabled={deleting}
+                onClick={() => setConfirmDelete(false)}
+                className="btn-slate min-h-[44px] px-3.5 rounded-xl text-xs font-bold cursor-pointer"
+              >
+                Cancel
+              </button>
+            </div>
+          )}
+        </div>
+      )}
     </main>
   )
 }

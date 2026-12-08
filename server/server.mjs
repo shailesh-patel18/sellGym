@@ -13,15 +13,21 @@ import {
   appendAnalytics,
   appendEarlyAccessFeedback,
   createUserRecord,
+  deleteCachedUser,
+  deleteLocalUser,
+  getCachedUser,
   hashPassword,
   loadUsers,
-  readAnalyticsSummary,
-  sanitizeLevelsForClient,
+  readLocalPublicStats,
+  readUserAnalyticsSummary,
+  SANITIZED_LEVELS,
   sanitizeUserForClient,
   saveUsers,
   SERVER_BADGES,
   SERVER_LESSONS,
+  setCachedUser,
   signToken,
+  summarizeAnalyticsRows,
   syncUserTimeState,
   verifyPassword,
   verifyToken,
@@ -46,6 +52,13 @@ const HOST =
     : envHost || (IS_CLOUD_ENV ? '0.0.0.0' : '127.0.0.1')
 const DIST_DIR = path.resolve('dist')
 const resetCodes = new Map() // email -> { code, expiresAt }
+
+const YOUTUBE_CHANNEL_ID = 'UC_glaBczM4t4TTtVhZA6xlw'
+const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@veertheboos/videos'
+const YOUTUBE_SUBSCRIBE_URL = 'https://www.youtube.com/@veertheboos?sub_confirmation=1'
+
+let publicStatsCache = { data: null, expiresAt: 0 }
+let youtubeCache = { data: null, expiresAt: 0 }
 
 const RAW_CORS_ORIGINS = (
   process.env.CORS_ORIGINS ||
@@ -125,16 +138,30 @@ function parseBody(req) {
   })
 }
 
-async function getUserRecord(email) {
+async function getUserRecord(email, { bypassCache = false } = {}) {
   const clean = email.toLowerCase()
+  if (!bypassCache) {
+    const cached = getCachedUser(clean)
+    if (cached) return syncUserTimeState(cached)
+  }
   const remote = await supabaseStore.getUser(clean)
-  if (remote) return syncUserTimeState(remote)
+  if (remote) {
+    const synced = syncUserTimeState(remote)
+    setCachedUser(synced)
+    return synced
+  }
   const users = loadUsers()
-  return users[clean] ? syncUserTimeState(users[clean]) : null
+  if (users[clean]) {
+    const synced = syncUserTimeState(users[clean])
+    setCachedUser(synced)
+    return synced
+  }
+  return null
 }
 
 async function persistUserRecord(record) {
   const clean = record.profile.email.toLowerCase()
+  setCachedUser(record)
   const users = loadUsers()
   users[clean] = record
   saveUsers(users)
@@ -159,6 +186,69 @@ function withTimeout(promise, ms, fallback) {
   ])
 }
 
+function decodeXmlEntities(str) {
+  return String(str || '')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+}
+
+async function fetchYouTubeVideos() {
+  if (youtubeCache.data && Date.now() < youtubeCache.expiresAt) {
+    return youtubeCache.data
+  }
+  const basePayload = {
+    channelName: 'VEER | The Boss Monkey',
+    channelHandle: '@veertheboos',
+    channelUrl: YOUTUBE_CHANNEL_URL,
+    subscribeUrl: YOUTUBE_SUBSCRIBE_URL,
+    videos: [],
+  }
+  try {
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 3500)
+    const res = await fetch(
+      `https://www.youtube.com/feeds/videos.xml?channel_id=${YOUTUBE_CHANNEL_ID}`,
+      { signal: controller.signal },
+    )
+    clearTimeout(timer)
+    if (res.ok) {
+      const xml = await res.text()
+      const titleMatch = xml.match(/<feed[\s\S]*?<title>([^<]+)<\/title>/)
+      const entries = [...xml.matchAll(/<entry>([\s\S]*?)<\/entry>/g)].slice(0, 6)
+      const videos = entries
+        .map((m) => {
+          const block = m[1]
+          const videoId = block.match(/<yt:videoId>([^<]+)<\/yt:videoId>/)?.[1]
+          const title = decodeXmlEntities(block.match(/<title>([^<]+)<\/title>/)?.[1] || '')
+          const published = block.match(/<published>([^<]+)<\/published>/)?.[1] || ''
+          if (!videoId || !title) return null
+          return {
+            id: videoId,
+            title,
+            published,
+            url: `https://www.youtube.com/watch?v=${videoId}`,
+            thumbnail: `https://i.ytimg.com/vi/${videoId}/hqdefault.jpg`,
+          }
+        })
+        .filter(Boolean)
+
+      const payload = {
+        ...basePayload,
+        channelName: titleMatch ? decodeXmlEntities(titleMatch[1]) : basePayload.channelName,
+        videos,
+      }
+      youtubeCache = { data: payload, expiresAt: Date.now() + 15 * 60 * 1000 }
+      return payload
+    }
+  } catch {
+    // Fallback to clean channel CTA with empty videos list (never fake titles)
+  }
+  return basePayload
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || '/', `http://${req.headers.host || '127.0.0.1'}`)
   const pathname = url.pathname
@@ -178,6 +268,21 @@ const server = http.createServer(async (req, res) => {
       return sendJson(res, 200, { ok: true, supabase: sb, smtp })
     }
 
+    if (req.method === 'GET' && pathname === '/api/public/stats') {
+      if (publicStatsCache.data && Date.now() < publicStatsCache.expiresAt) {
+        return sendJson(res, 200, publicStatsCache.data)
+      }
+      const remoteStats = await withTimeout(supabaseStore.getPublicStats(), 2500, null)
+      const stats = remoteStats || readLocalPublicStats()
+      publicStatsCache = { data: stats, expiresAt: Date.now() + 15 * 1000 }
+      return sendJson(res, 200, stats)
+    }
+
+    if (req.method === 'GET' && pathname === '/api/youtube/videos') {
+      const data = await fetchYouTubeVideos()
+      return sendJson(res, 200, data)
+    }
+
     if (req.method === 'POST' && pathname === '/api/auth/register') {
       const body = await parseBody(req)
       const email = (body.email || '').trim().toLowerCase()
@@ -185,11 +290,6 @@ const server = http.createServer(async (req, res) => {
       const password = (body.password || '').trim()
       if (!email || !name || password.length < 8) {
         return sendJson(res, 400, { error: 'Valid name, email, and 8+ char password required.' })
-      }
-
-      const existing = await getUserRecord(email)
-      if (existing) {
-        return sendJson(res, 409, { error: 'Account already exists. Please login instead.' })
       }
 
       const record = createUserRecord({
@@ -202,28 +302,52 @@ const server = http.createServer(async (req, res) => {
         referredBy: body.referredBy || null,
       })
 
-      if (body.referredBy) {
-        const users = loadUsers()
-        for (const k of Object.keys(users)) {
-          if (users[k].profile?.referralCode === body.referredBy) {
-            users[k].referralCount = (users[k].referralCount || 0) + 1
-            if (users[k].referralCount >= 2 && !users[k].referralClaimed) {
-              users[k].referralClaimed = true
-              users[k].xp = (users[k].xp || 0) + 200
-              users[k].streakFreezes = (users[k].streakFreezes || 0) + 1
-            }
-            await supabaseStore.upsertUser(users[k])
+      // Single-roundtrip DB insert (catches 409 duplicate directly without a pre-read)
+      if (supabaseStore.isConfigured()) {
+        const insertRes = await supabaseStore.insertUser(record)
+        if (insertRes.conflict) {
+          return sendJson(res, 409, { error: 'Account already exists. Please login instead.' })
+        }
+        if (!insertRes.ok) {
+          const users = loadUsers()
+          if (users[email]) {
+            return sendJson(res, 409, { error: 'Account already exists. Please login instead.' })
           }
         }
-        saveUsers(users)
+      } else {
+        const users = loadUsers()
+        if (users[email]) {
+          return sendJson(res, 409, { error: 'Account already exists. Please login instead.' })
+        }
       }
 
-      await persistUserRecord(record)
+      setCachedUser(record)
+      const users = loadUsers()
+      users[email] = record
+      saveUsers(users)
+      publicStatsCache.expiresAt = 0
+
+      // Handle referrals, analytics, and welcome email in the background so auth responds fast
+      if (body.referredBy) {
+        const localUsers = loadUsers()
+        for (const k of Object.keys(localUsers)) {
+          if (localUsers[k].profile?.referralCode === body.referredBy) {
+            localUsers[k].referralCount = (localUsers[k].referralCount || 0) + 1
+            if (localUsers[k].referralCount >= 2 && !localUsers[k].referralClaimed) {
+              localUsers[k].referralClaimed = true
+              localUsers[k].xp = (localUsers[k].xp || 0) + 200
+              localUsers[k].streakFreezes = (localUsers[k].streakFreezes || 0) + 1
+            }
+          }
+        }
+        saveUsers(localUsers)
+        supabaseStore.incrementReferrer(body.referredBy).catch(() => {})
+      }
+
       const regEvent = { event: 'user_registered', email, role: record.profile.role }
       appendAnalytics(regEvent)
-      supabaseStore.insertAnalytics(regEvent).catch(() => { })
+      supabaseStore.insertAnalytics(regEvent).catch(() => {})
 
-      // Fire branded Welcome email asynchronously via SMTP
       const origin =
         process.env.FRONTEND_URL ||
         req.headers.origin ||
@@ -236,11 +360,13 @@ const server = http.createServer(async (req, res) => {
           referralCode: record.profile.referralCode,
           appUrl: origin,
         })
-        .catch(() => { })
+        .catch(() => {})
 
       return sendJson(res, 201, {
         token: signToken(email),
         user: sanitizeUserForClient(record),
+        levels: SANITIZED_LEVELS,
+        badges: SERVER_BADGES,
       })
     }
 
@@ -248,27 +374,40 @@ const server = http.createServer(async (req, res) => {
       const body = await parseBody(req)
       const email = (body.email || '').trim().toLowerCase()
       const password = (body.password || '').trim()
-      const existing = await getUserRecord(email)
+      if (!email || !password) {
+        return sendJson(res, 401, { error: 'Invalid email or password.' })
+      }
+      // Single DB round-trip (bypass cache on explicit login so DB is always authoritative)
+      const existing = await getUserRecord(email, { bypassCache: true })
       if (!existing || !verifyPassword(password, existing.passwordHash)) {
         return sendJson(res, 401, { error: 'Invalid email or password.' })
       }
-      await persistUserRecord(existing)
+
+      // Update local cache immediately; sync DB asynchronously only in background
+      setCachedUser(existing)
+      const users = loadUsers()
+      users[email] = existing
+      saveUsers(users)
+      supabaseStore.upsertUser(existing).catch(() => {})
+
       return sendJson(res, 200, {
         token: signToken(email),
         user: sanitizeUserForClient(existing),
+        levels: SANITIZED_LEVELS,
+        badges: SERVER_BADGES,
       })
     }
 
     if (req.method === 'POST' && pathname === '/api/auth/forgot-password') {
       const body = await parseBody(req)
       const email = (body.email || '').trim().toLowerCase()
-      const existing = await getUserRecord(email)
+      const existing = await getUserRecord(email, { bypassCache: true })
       if (!existing) {
         return sendJson(res, 200, { ok: true, message: 'If that email exists, a reset code was sent.' })
       }
       const code = String(crypto.randomInt(100000, 999999))
       resetCodes.set(email, { code, expiresAt: Date.now() + 15 * 60 * 1000 })
-      await mailer.sendPasswordResetEmail({ to: email, name: existing.profile.name, resetCode: code }).catch(() => { })
+      await mailer.sendPasswordResetEmail({ to: email, name: existing.profile.name, resetCode: code }).catch(() => {})
       return sendJson(res, 200, { ok: true, message: '6-digit reset code sent to your email.' })
     }
 
@@ -284,7 +423,7 @@ const server = http.createServer(async (req, res) => {
       if (newPassword.length < 8) {
         return sendJson(res, 400, { error: 'New password must be at least 8 characters.' })
       }
-      const existing = await getUserRecord(email)
+      const existing = await getUserRecord(email, { bypassCache: true })
       if (!existing) return sendJson(res, 404, { error: 'User not found.' })
       existing.passwordHash = hashPassword(newPassword)
       await persistUserRecord(existing)
@@ -299,8 +438,18 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (req.method === 'GET' && pathname === '/api/me') {
-      await persistUserRecord(auth.record)
-      return sendJson(res, 200, { user: sanitizeUserForClient(auth.record) })
+      return sendJson(res, 200, {
+        user: sanitizeUserForClient(auth.record),
+        levels: SANITIZED_LEVELS,
+        badges: SERVER_BADGES,
+      })
+    }
+
+    if (req.method === 'DELETE' && pathname === '/api/me') {
+      deleteLocalUser(auth.email)
+      await supabaseStore.deleteUser(auth.email)
+      publicStatsCache.expiresAt = 0
+      return sendJson(res, 200, { ok: true })
     }
 
     if (req.method === 'PUT' && pathname === '/api/me') {
@@ -335,6 +484,7 @@ const server = http.createServer(async (req, res) => {
       }
       const synced = syncUserTimeState(updated)
       await persistUserRecord(synced)
+      publicStatsCache.expiresAt = 0
 
       // Send branded Achievement email when a new level is completed!
       if ((synced.completedLevels || []).length > prevLevelCount) {
@@ -347,7 +497,7 @@ const server = http.createServer(async (req, res) => {
             xp: synced.xp,
             pipelineRevenue: synced.pipelineRevenue,
           })
-          .catch(() => { })
+          .catch(() => {})
       }
 
       return sendJson(res, 200, { user: sanitizeUserForClient(synced) })
@@ -355,7 +505,7 @@ const server = http.createServer(async (req, res) => {
 
     if (req.method === 'GET' && pathname === '/api/levels') {
       return sendJson(res, 200, {
-        levels: sanitizeLevelsForClient(),
+        levels: SANITIZED_LEVELS,
         badges: SERVER_BADGES,
       })
     }
@@ -374,7 +524,7 @@ const server = http.createServer(async (req, res) => {
         draftLength: (body.body || '').length,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => { })
+      supabaseStore.insertAnalytics(ev).catch(() => {})
       return sendJson(res, 200, result)
     }
 
@@ -396,7 +546,7 @@ const server = http.createServer(async (req, res) => {
         interest: result.interest,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => { })
+      supabaseStore.insertAnalytics(ev).catch(() => {})
       return sendJson(res, 200, result)
     }
 
@@ -413,7 +563,7 @@ const server = http.createServer(async (req, res) => {
         stars: result.stars,
       }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => { })
+      supabaseStore.insertAnalytics(ev).catch(() => {})
       return sendJson(res, 200, result)
     }
 
@@ -421,7 +571,7 @@ const server = http.createServer(async (req, res) => {
       const body = await parseBody(req)
       const ev = { ...body, email: auth.email }
       appendAnalytics(ev)
-      supabaseStore.insertAnalytics(ev).catch(() => { })
+      supabaseStore.insertAnalytics(ev).catch(() => {})
       return sendJson(res, 200, { ok: true })
     }
 
@@ -493,29 +643,33 @@ const server = http.createServer(async (req, res) => {
     }
 
     if (req.method === 'GET' && pathname === '/api/analytics/summary') {
-      return sendJson(res, 200, readAnalyticsSummary())
+      const sbRows = await supabaseStore.getUserAnalytics(auth.email)
+      if (sbRows) {
+        return sendJson(res, 200, summarizeAnalyticsRows(sbRows))
+      }
+      return sendJson(res, 200, readUserAnalyticsSummary(auth.email))
     }
 
     if (req.method === 'GET' && pathname === '/api/leaderboard') {
       const sbRows = await supabaseStore.listLeaderboard()
       if (sbRows && sbRows.length > 0) {
         const realPlayers = sbRows.map((u) => ({
-          name: u.email === auth.email ? `${u.name} (You)` : u.name,
+          name: u.name,
           role: (u.role || 'Builder').split('/')[0].trim(),
-          xp: u.weekly_xp || 0,
+          xp: u.weekly_xp ?? u.xp ?? 0,
           streak: u.streak || 1,
-          isCurrentUser: u.email === auth.email,
+          isCurrentUser: u.email.toLowerCase() === auth.email,
         }))
         return sendJson(res, 200, { realPlayers })
       }
 
       const users = loadUsers()
       const realPlayers = Object.values(users).map((u) => ({
-        name: u.profile.email === auth.email ? `${u.profile.name} (You)` : u.profile.name,
+        name: u.profile.name,
         role: (u.profile.role || 'Builder').split('/')[0].trim(),
-        xp: u.weeklyXp || u.xp || 0,
+        xp: u.weeklyXp ?? u.xp ?? 0,
         streak: u.streak || 1,
-        isCurrentUser: u.profile.email === auth.email,
+        isCurrentUser: u.profile.email.toLowerCase() === auth.email,
       }))
       return sendJson(res, 200, { realPlayers })
     }

@@ -104,8 +104,12 @@ export default function AuthModal({
           })
 
       setAuthToken(authRes.token)
-      const levelPayload = await apiClient.getLevels()
-      hydrateGameDataFromServer(levelPayload.levels, levelPayload.badges)
+      if (authRes.levels && authRes.levels.length > 0) {
+        hydrateGameDataFromServer(authRes.levels, authRes.badges)
+      } else {
+        const levelPayload = await apiClient.getLevels()
+        hydrateGameDataFromServer(levelPayload.levels, levelPayload.badges)
+      }
       onAuthSuccess(authRes.user)
     } catch (err) {
       setError(err.message || 'Authentication failed. Please try again.')
@@ -190,7 +194,7 @@ export default function AuthModal({
                 type="text"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                placeholder="e.g. Alex Patel"
+                placeholder="Enter your full name"
                 className="w-full min-h-[48px] px-3.5 rounded-xl bg-[#0F172A] border border-[#334155] focus:border-[#84CC16] focus:outline-none text-sm text-[#F8FAFC] placeholder-[#64748B]"
               />
             </div>
@@ -315,9 +319,22 @@ export default function AuthModal({
           )}
 
           {error && (
-            <p role="alert" className="text-xs font-semibold text-rose-400">
-              {error}
-            </p>
+            <div role="alert" className="space-y-2">
+              <p className="text-xs font-semibold text-rose-400">{error}</p>
+              {mode === 'register' && error.toLowerCase().includes('already exists') && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMode('login')
+                    setError('')
+                    setInfoMsg('Switched to Login — enter your password to continue.')
+                  }}
+                  className="text-xs font-extrabold text-[#22D3EE] hover:underline cursor-pointer"
+                >
+                  Switch to Login with {email.trim()} →
+                </button>
+              )}
+            </div>
           )}
 
           <button

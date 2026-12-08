@@ -13,7 +13,16 @@ import ProductShowcase from './components/ProductShowcase'
 import ProgressionRoadmap from './components/ProgressionRoadmap'
 import SellGymLogo from './components/SellGymLogo'
 import SimulatorWorld from './components/SimulatorWorld'
-import { apiClient, getAuthToken, scheduleSave, setAuthToken } from './engine/apiClient'
+import YouTubeSection from './components/YouTubeSection'
+import { analytics, clearAllLocalUserCaches } from './engine/analytics'
+import {
+  apiClient,
+  cancelPendingSave,
+  flushPendingSave,
+  getAuthToken,
+  scheduleSave,
+  setAuthToken,
+} from './engine/apiClient'
 import { GAME_DATA, hydrateGameDataFromServer } from './engine/SimulationEngine'
 import { soundEngine } from './engine/soundEngine'
 
@@ -24,21 +33,38 @@ export default function App() {
   const [legalModal, setLegalModal] = useState({ open: false, tab: 'terms' })
   const [earnedMiniSimPoints, setEarnedMiniSimPoints] = useState(0)
   const [userRecord, setUserRecord] = useState(null)
+  const [publicStats, setPublicStats] = useState(null)
+  const [justLoggedOut, setJustLoggedOut] = useState(false)
 
-  // Hydrate authenticated session & protected levels from server on load
+  const refreshPublicStats = () => {
+    apiClient
+      .getPublicStats()
+      .then((stats) => setPublicStats(stats))
+      .catch(() => {})
+  }
+
+  // Hydrate authenticated session & protected levels in a single fast call + load live platform stats
   useEffect(() => {
+    refreshPublicStats()
+
     const token = getAuthToken()
     if (!token) return
-    Promise.all([apiClient.getMe(), apiClient.getLevels()])
-      .then(([meRes, lvlRes]) => {
-        hydrateGameDataFromServer(lvlRes.levels, lvlRes.badges)
-        // Server is source of truth — always use server state on login
+    apiClient
+      .getMe()
+      .then(async (meRes) => {
+        if (meRes.levels && meRes.levels.length > 0) {
+          hydrateGameDataFromServer(meRes.levels, meRes.badges)
+        } else {
+          const lvlRes = await apiClient.getLevels()
+          hydrateGameDataFromServer(lvlRes.levels, lvlRes.badges)
+        }
+        analytics.setActiveUser(meRes.user?.profile?.email)
         setUserRecord(meRes.user)
       })
       .catch((err) => {
-        // Token invalid or server unreachable — clear token so user is not stuck
         console.warn('Session restore failed:', err.message)
         setAuthToken(null)
+        clearAllLocalUserCaches()
       })
   }, [])
 
@@ -50,9 +76,12 @@ export default function App() {
 
   const handleAuthSuccess = (user) => {
     soundEngine.playWin()
+    setJustLoggedOut(false)
+    analytics.setActiveUser(user?.profile?.email)
     setUserRecord(user)
     setAuthModalOpen(false)
     setView('simulator')
+    refreshPublicStats()
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
@@ -62,7 +91,7 @@ export default function App() {
       setView('simulator')
       window.scrollTo({ top: 0, behavior: 'smooth' })
     } else {
-      openAuth('register')
+      openAuth(justLoggedOut ? 'login' : 'register')
     }
   }
 
@@ -75,11 +104,32 @@ export default function App() {
     })
   }
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
     soundEngine.playTap()
+    await flushPendingSave()
+    cancelPendingSave()
     setAuthToken(null)
+    clearAllLocalUserCaches()
     setUserRecord(null)
+    setEarnedMiniSimPoints(0)
+    setJustLoggedOut(true)
     setView('landing')
+    refreshPublicStats()
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  }
+
+  const handleDeleteAccount = async () => {
+    soundEngine.playTap()
+    cancelPendingSave()
+    await apiClient.deleteMe()
+    setAuthToken(null)
+    clearAllLocalUserCaches()
+    setUserRecord(null)
+    setEarnedMiniSimPoints(0)
+    setJustLoggedOut(false)
+    setView('landing')
+    refreshPublicStats()
+    window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
   const scrollToMiniSim = () => {
@@ -91,13 +141,16 @@ export default function App() {
     return (
       <MotionConfig reducedMotion="user">
         <SimulatorWorld
+          key={userRecord.profile.email}
           record={userRecord}
           onUpdateRecord={handleUpdateRecord}
           onBackToWebsite={() => {
             setView('landing')
+            refreshPublicStats()
             window.scrollTo({ top: 0, behavior: 'smooth' })
           }}
           onLogout={handleLogout}
+          onDeleteAccount={handleDeleteAccount}
         />
       </MotionConfig>
     )
@@ -114,7 +167,7 @@ export default function App() {
 
             <div className="flex items-center gap-2.5">
               <a
-                href="https://www.youtube.com/@veertheboos"
+                href="https://www.youtube.com/@veertheboos/videos"
                 target="_blank"
                 rel="noreferrer"
                 className="hidden sm:inline-flex items-center gap-1.5 rounded-full bg-[#1E293B] border border-[#334155] hover:border-[#EF4444]/60 px-3.5 py-2 text-xs font-bold text-[#CBD5E1] transition-colors"
@@ -133,7 +186,7 @@ export default function App() {
                   }}
                   className="btn-lime min-h-[48px] px-5 rounded-full font-extrabold text-sm inline-flex items-center gap-2 cursor-pointer"
                 >
-                  <span>Enter Sales World</span>
+                  <span>Enter Sales World ({userRecord.profile.name.split(' ')[0]})</span>
                   <ArrowRight className="w-4 h-4 stroke-[2.75]" />
                 </button>
               ) : (
@@ -161,7 +214,9 @@ export default function App() {
 
         <main>
           <HeroSection
-            user={userRecord?.profile}
+            userRecord={userRecord}
+            publicStats={publicStats}
+            justLoggedOut={justLoggedOut}
             earnedPoints={earnedMiniSimPoints}
             onOpenAuth={openAuth}
             onEnterSimulator={() => {
@@ -177,7 +232,7 @@ export default function App() {
             onEnterWithPoints={handleEnterWithPoints}
           />
 
-          <ProductShowcase />
+          <ProductShowcase publicStats={publicStats} userRecord={userRecord} />
 
           <ComparisonSection onTryLevel1={scrollToMiniSim} />
 
@@ -186,6 +241,8 @@ export default function App() {
           <ProgressionRoadmap />
 
           <AudienceTabs />
+
+          <YouTubeSection />
 
           <BottomCtaSection
             user={userRecord?.profile}
@@ -204,7 +261,7 @@ export default function App() {
 
             <div className="flex flex-wrap items-center justify-center gap-4 text-xs sm:text-sm text-[#94A3B8]">
               <a
-                href="https://www.youtube.com/@veertheboos"
+                href="https://www.youtube.com/@veertheboos/videos"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-1.5 text-[#CBD5E1] hover:text-[#EF4444] font-bold"

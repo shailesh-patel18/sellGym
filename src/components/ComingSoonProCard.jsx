@@ -1,12 +1,14 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Bot, Check, Crown, Sparkles } from 'lucide-react'
 import { analytics } from '../engine/analytics'
 import { soundEngine } from '../engine/soundEngine'
 
 export default function ComingSoonProCard({ initialInterested = false, onMarkInterested }) {
-  const [interested, setInterested] = useState(
-    () => initialInterested || analytics.getSummary().proInterestClicked > 0,
-  )
+  const [interested, setInterested] = useState(Boolean(initialInterested))
+
+  useEffect(() => {
+    setInterested(Boolean(initialInterested))
+  }, [initialInterested])
 
   const handleInterest = () => {
     if (interested) return
