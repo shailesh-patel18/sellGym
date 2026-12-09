@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { MotionConfig } from 'framer-motion'
 import { ArrowRight, LogIn, Youtube } from 'lucide-react'
+import AcademySection from './components/AcademySection'
 import AudienceTabs from './components/AudienceTabs'
 import AuthModal from './components/AuthModal'
 import BottomCtaSection from './components/BottomCtaSection'
@@ -166,6 +167,33 @@ export default function App() {
             </a>
 
             <div className="flex items-center gap-2.5">
+              <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-1 mr-1">
+                <a
+                  href="#play-sim"
+                  className="px-2.5 py-1.5 rounded-full text-xs font-bold text-[#CBD5E1] hover:text-[#F8FAFC] hover:bg-[#1E293B] transition-colors"
+                >
+                  Live Sim
+                </a>
+                <a
+                  href="#academy"
+                  className="px-2.5 py-1.5 rounded-full text-xs font-bold text-[#CBD5E1] hover:text-[#A3E635] hover:bg-[#1E293B] transition-colors"
+                >
+                  Learn Sales
+                </a>
+                <a
+                  href="#academy-resources"
+                  className="px-2.5 py-1.5 rounded-full text-xs font-bold text-[#CBD5E1] hover:text-[#FBBF24] hover:bg-[#1E293B] transition-colors"
+                >
+                  Templates &amp; Quizzes
+                </a>
+                <a
+                  href="#calculators"
+                  className="px-2.5 py-1.5 rounded-full text-xs font-bold text-[#CBD5E1] hover:text-[#22D3EE] hover:bg-[#1E293B] transition-colors"
+                >
+                  Calculators
+                </a>
+              </nav>
+
               <a
                 href="https://www.youtube.com/@veertheboos/videos"
                 target="_blank"
@@ -241,6 +269,8 @@ export default function App() {
           <ProgressionRoadmap />
 
           <AudienceTabs />
+
+          <AcademySection />
 
           <YouTubeSection />
 

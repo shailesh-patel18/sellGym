@@ -5,6 +5,7 @@ import {
   AlertTriangle,
   ArrowRight,
   BarChart3,
+  BookOpen,
   BookmarkCheck,
   CheckCircle2,
   DollarSign,
@@ -47,6 +48,7 @@ import {
   MAX_HEARTS,
   syncTimeBasedUserState,
 } from '../engine/userDatabase'
+import AcademySection from './AcademySection'
 import BuyerCard from './BuyerCard'
 import { ChapterCompleteModal, LevelUpModal } from './CelebrationModals'
 import EarlyAccessModal from './EarlyAccessModal'
@@ -774,6 +776,18 @@ export default function SimulatorWorld({
             <div className="hidden md:flex items-center gap-2">
               <button
                 type="button"
+                onClick={() => setScreen(screen === 'academy' ? 'lesson' : 'academy')}
+                className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'academy'
+                  ? 'bg-[#22D3EE] text-[#0F172A] border-[#0891B2]'
+                  : 'bg-[#1E293B] text-[#F8FAFC] border-[#334155]'
+                  }`}
+              >
+                <BookOpen className="w-3.5 h-3.5" />
+                <span>Learn &amp; Calc</span>
+              </button>
+
+              <button
+                type="button"
                 onClick={() => setScreen(screen === 'quests' ? 'lesson' : 'quests')}
                 className={`min-h-[38px] px-2.5 rounded-xl text-xs font-extrabold inline-flex items-center gap-1 cursor-pointer border ${screen === 'quests'
                   ? 'bg-[#F59E0B] text-[#0F172A] border-[#B45309]'
@@ -867,6 +881,10 @@ export default function SimulatorWorld({
       </header>
 
       {/* SUB-VIEWS */}
+      {screen === 'academy' && (
+        <AcademySection inSimulator onBack={() => setScreen('lesson')} />
+      )}
+
       {screen === 'quests' && (
         <main className="max-w-3xl w-full mx-auto px-4 sm:px-6 py-8 pb-24 md:pb-8 flex-1 space-y-5">
           <div className="flex items-center justify-between">
@@ -1620,10 +1638,11 @@ export default function SimulatorWorld({
       {/* MOBILE BOTTOM NAV (Thumb-friendly >= 48px targets) */}
       <nav
         aria-label="Mobile simulator navigation"
-        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-t border-[#334155] px-2 py-1.5 grid grid-cols-5 gap-1"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-40 bg-[#0F172A]/95 backdrop-blur-md border-t border-[#334155] px-1.5 py-1.5 grid grid-cols-6 gap-1"
       >
         {[
           { id: 'lesson', label: 'Map', icon: Map },
+          { id: 'academy', label: 'Learn', icon: BookOpen },
           { id: 'quests', label: 'Quests', icon: Gift },
           { id: 'vault', label: 'Vault', icon: BookmarkCheck },
           { id: 'leaderboard', label: 'League', icon: Trophy },
