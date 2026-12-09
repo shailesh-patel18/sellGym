@@ -1,3 +1,6 @@
+import { ARTICLES_PART_1 } from './academy/articlesPart1'
+import { ARTICLES_PART_2 } from './academy/articlesPart2'
+
 export const ACADEMY_META = {
   author: 'SellGym Curriculum Editorial Team',
   reviewedDate: 'December 2026',
@@ -5,689 +8,249 @@ export const ACADEMY_META = {
     'Every framework, legal rule, financial formula, and case study on this platform is grounded in primary empirical research or official documentation—never hypothetical metrics.',
 }
 
+export const ACADEMY_TOPICS = [...ARTICLES_PART_1, ...ARTICLES_PART_2]
+
+export function getTopicBySlug(slug) {
+  return ACADEMY_TOPICS.find((t) => t.slug === slug || t.id === slug) || null
+}
+
 export const CATEGORY_DIRECTORY = {
   core15: [
     {
       num: 1,
       title: 'Sales Fundamentals',
-      pillarId: 'sales-fundamentals',
+      slug: 'what-is-sales-fundamentals',
       topics: [
         'What Is Sales? Complete Beginner Guide',
         'Types of Sales: B2B, B2C, SaaS & Enterprise',
         '7 Stages of the Sales Cycle',
         'Sales Funnel vs. Sales Pipeline',
         'Inbound vs. Outbound Sales',
-        'How to Become a Sales Representative',
       ],
     },
     {
       num: 2,
       title: 'Lead Generation & Prospecting',
-      pillarId: 'leads-mql-sql-prospects',
+      slug: 'lead-generation-mql-sql-prospects',
       topics: [
         'What Is Lead Generation?',
         'ICP & Qualified Lead Lists',
         'Cold Emailing Strategies',
         'Cold Calling for Beginners',
-        'LinkedIn Prospecting Guide',
         'MQL vs. SQL: Key Differences',
-        'Organic Lead Gen Without Paid Ads',
       ],
     },
     {
       num: 3,
       title: 'Sales Techniques & Strategies',
-      pillarId: 'discovery-frameworks',
+      slug: 'consultative-and-spin-selling',
       topics: [
-        'Consultative Selling Explained',
-        'Solution vs. Product Selling',
+        'Consultative & Solution Selling',
         'SPIN Selling Method (35,000-Call Study)',
         'Challenger Sales Method (CEB/Gartner)',
         'Sandler Selling System & Pain Funnel',
-        'Value-Based Selling',
         'Cross-Selling vs. Upselling',
       ],
     },
     {
       num: 4,
       title: 'Sales Psychology & Negotiation',
-      pillarId: 'psychology-negotiation',
+      slug: 'sales-psychology-and-persuasion',
       topics: [
         'Psychology Behind Buying Decisions',
         'Cialdini’s 7 Principles of Persuasion',
         'How to Build Trust With Customers',
         'Handling Price Objections Without Discounting',
-        'Negotiation Techniques & Ethical Urgency',
+        'Negotiation & Ethical Urgency',
       ],
     },
     {
       num: 5,
       title: 'Sales Communication & Closing',
-      pillarId: 'communication-closing',
+      slug: 'pitching-followups-and-whatsapp-sales',
       topics: [
-        'How to Start a Sales Conversation',
-        'Product Pitching & Presentation Structure',
+        'Structuring Demos & Presentations',
         'Handling Customer Objections',
-        'How to Close a B2B Deal',
+        'Mutual Action Plans & B2B Closing',
         'Follow-Up Cadences That Get Replies',
-        'WhatsApp & Conversational Selling',
+        'WhatsApp Business Selling',
       ],
     },
     {
       num: 6,
       title: 'B2B & SaaS Sales',
-      pillarId: 'icp-persona-committee',
+      slug: 'b2b-saas-plg-and-churn-retention',
       topics: [
         'Complete B2B & SaaS Sales Process',
         'Buying Committees (6–10 Decision-Makers)',
-        'Account-Based Selling (ABM / ABS)',
-        'Product-Led Growth vs. Sales-Led Growth',
-        'SaaS Pricing & Packaging',
+        'Account-Based Marketing (1-to-1 / 1-to-few)',
+        'Product-Led vs. Sales-Led Growth',
         'Reducing Customer Churn',
       ],
     },
     {
       num: 7,
       title: 'Marketing & Customer Acquisition',
-      pillarId: 'cold-email-mastery',
+      slug: 'cold-email-mastery-deliverability',
       topics: [
-        'Sales vs. Marketing Alignment',
         'Cold Emailing vs. Email Marketing',
-        'Content & Performance Marketing',
-        'Conversion Rate Optimization (CRO)',
+        'SPF, DKIM, DMARC & <0.3% Spam Threshold',
+        'FTC CAN-SPAM Compliance',
         'CAC & Customer Lifetime Value (CLV)',
       ],
     },
     {
       num: 8,
       title: 'CRM & Sales Technology',
-      pillarId: 'crm-sales-tech',
+      slug: 'crm-sales-tech-and-ai-workflows',
       topics: [
         'What Is CRM Software?',
         'HubSpot vs. Salesforce vs. Zoho Overview',
-        'Managing a Clean Sales Pipeline',
-        'Sales Automation & Follow-Up Workflows',
-        'CRM Implementation Best Practices',
+        'Managing Clean Pipeline Stages',
+        'Sales Automation & Hygiene',
       ],
     },
     {
       num: 9,
       title: 'Sales Management & Leadership',
-      pillarId: 'metrics-management',
+      slug: 'sales-kpis-velocity-and-ote-compensation',
       topics: [
         'Building & Coaching a Sales Team',
         'Setting Quotas & OTE 50/50 Splits',
         'Quota Accelerators & Incentives',
-        'Territory Management & Forecasting',
+        'Pipeline Coverage & Forecasting',
       ],
     },
     {
       num: 10,
       title: 'Sales Metrics & Analytics',
-      pillarId: 'unit-economics-cac-ltv',
+      slug: 'unit-economics-cac-ltv-payback',
       topics: [
         'Sales Velocity Formula',
         'Conversion Rate & Win Rate',
-        'CAC, LTV & Payback Period',
-        'Average Deal Size & Revenue Forecasting',
+        'CAC, Gross-Margin LTV & Payback Period',
+        'Break-Even CPA & ROAS',
       ],
     },
     {
       num: 11,
       title: 'Entrepreneurship & Business Dev',
-      pillarId: 'entrepreneurship-validation',
+      slug: 'entrepreneurship-validation-and-seo-growth',
       topics: [
         'Customer Development (Steve Blank)',
         'Lean Startup & MVP Validation (Eric Ries)',
         'Finding Your First 10 Customers',
-        'Value Proposition Design & Partnerships',
+        'Pillar-Cluster SEO Strategy',
       ],
     },
     {
       num: 12,
       title: 'AI in Sales & Marketing',
-      pillarId: 'crm-sales-tech',
+      slug: 'crm-sales-tech-and-ai-workflows',
       topics: [
-        'AI-Assisted Prospect Research',
-        'Human-Edited Cold Email Personalization',
-        'AI Call Summaries & CRM Hygiene',
-        'People-First Content Quality Standards',
+        'AI Account Research & Briefs',
+        'Human-Edited Email Personalization',
+        'AI Call Summaries & CRM Updates',
+        'People-First Content Standards',
       ],
     },
     {
       num: 13,
       title: 'Sales Careers & Growth',
-      pillarId: 'sales-fundamentals',
+      slug: 'what-is-sales-fundamentals',
       topics: [
         'SDR vs. BDR vs. Account Executive',
         'Breaking Into Your First Sales Role',
-        'Sales Interview Prep & Compensation',
-        'Remote & International Sales Careers',
+        'Cold Calling & Discovery Skills',
+        'Compensation & Career Progression',
       ],
     },
     {
       num: 14,
       title: 'Customer Success & Retention',
-      pillarId: 'entrepreneurship-validation',
+      slug: 'b2b-saas-plg-and-churn-retention',
       topics: [
         'Customer Success vs. Support',
         'Onboarding & Time-to-Value',
-        'Net Dollar Retention (NDR) & Expansion',
-        'Handling At-Risk Accounts',
+        'Net Dollar Retention (NDR)',
+        'Proactive Churn Prevention',
       ],
     },
     {
       num: 15,
       title: 'Templates, Scripts & Tools',
-      pillarId: 'cold-email-mastery',
+      slug: 'objection-handling-and-negotiation',
       topics: [
         'Cold Email & Follow-Up Templates',
-        'Cold Calling Openers & Voicemails',
-        'Discovery Question Banks (SPIN/MEDDIC)',
-        'Interactive Sales & Finance Calculators',
+        'Cold Call Openers (Gong Labs Data)',
+        'SPIN / MEDDIC Discovery Questions',
+        '6 Interactive Calculators',
       ],
     },
   ],
   specialized10: [
-    { num: 16, title: 'E-commerce Sales', focus: 'Online product pages, checkout UX & cart recovery (Baymard 70.22% research)' },
-    { num: 17, title: 'Retail Sales', focus: 'Consultative floor selling, merchandising & basket building' },
-    { num: 18, title: 'International Sales', focus: 'Export sales & ICC Incoterms® 2020 (EXW, FOB, CIF, DDP)' },
-    { num: 19, title: 'Pricing Strategies', focus: 'Value-based pricing, tier anchoring & margin protection' },
-    { num: 20, title: 'Sales Case Studies', focus: 'Verified growth loops: Dropbox, Slack & Baymard checkout fixes' },
-    { num: 21, title: 'Marketing Psychology', focus: 'Brand positioning, Cialdini persuasion & ethical urgency' },
-    { num: 22, title: 'Affiliate & Partner Marketing', focus: 'Commission models, partner enablement & attribution' },
-    { num: 23, title: 'Personal Branding', focus: 'LinkedIn authority, social proof & founder-led distribution' },
-    { num: 24, title: 'Sales Tools & Comparisons', focus: 'CRM evaluations (HubSpot, Salesforce, Zoho) & stack hygiene' },
-    { num: 25, title: 'Business Growth Strategies', focus: 'Pillar-cluster SEO (Google E-E-A-T), PLG loops & market expansion' },
+    {
+      num: 16,
+      title: 'E-commerce Sales',
+      slug: 'ecommerce-cro-and-international-incoterms',
+      focus: 'Checkout UX, guest checkout & cart recovery (Baymard 70.22% research)',
+    },
+    {
+      num: 17,
+      title: 'Retail Sales',
+      slug: 'consultative-and-spin-selling',
+      focus: 'Consultative needs discovery & value-based customer service',
+    },
+    {
+      num: 18,
+      title: 'International Sales',
+      slug: 'ecommerce-cro-and-international-incoterms',
+      focus: 'Export contracts & ICC Incoterms® 2020 (EXW, FOB, CIF, DDP)',
+    },
+    {
+      num: 19,
+      title: 'Pricing Strategies',
+      slug: 'objection-handling-and-negotiation',
+      focus: 'Value pricing, tier anchoring & Give-to-Get margin protection',
+    },
+    {
+      num: 20,
+      title: 'Sales Case Studies',
+      route: '/case-studies',
+      focus: 'Verified growth loops: Dropbox, Slack & Baymard checkout research',
+    },
+    {
+      num: 21,
+      title: 'Marketing Psychology',
+      slug: 'sales-psychology-and-persuasion',
+      focus: 'Cialdini’s 7 principles of persuasion & trust building',
+    },
+    {
+      num: 22,
+      title: 'Affiliate & Partner Marketing',
+      slug: 'b2b-saas-plg-and-churn-retention',
+      focus: 'Partner enablement, referral incentives & attribution',
+    },
+    {
+      num: 23,
+      title: 'Personal Branding',
+      slug: 'cold-calling-and-linkedin-prospecting',
+      focus: 'LinkedIn Social Selling pillars, authority & buyer trust',
+    },
+    {
+      num: 24,
+      title: 'Sales Tools & Comparisons',
+      slug: 'crm-sales-tech-and-ai-workflows',
+      focus: 'HubSpot vs. Salesforce vs. Zoho CRM evaluation',
+    },
+    {
+      num: 25,
+      title: 'Business Growth Strategies',
+      slug: 'entrepreneurship-validation-and-seo-growth',
+      focus: 'Customer Development, PLG loops & Google E-E-A-T SEO',
+    },
   ],
 }
-
-export const ACADEMY_TOPICS = [
-  {
-    id: 'sales-fundamentals',
-    category: '1. Sales Fundamentals & Careers',
-    title: 'What Is Sales? Process, Cycle Stages, Pipeline vs. Funnel & Roles',
-    readTime: '5 min read',
-    summary:
-      'Complete beginner foundation covering B2B vs. B2C vs. SaaS, the 7-stage sales cycle, Inbound vs. Outbound, and SDR/BDR/AE career paths.',
-    keyTakeaway:
-      'Modern sales is structured problem-solving: helping a qualified buyer quantify a real bottleneck and reach a confident decision—not pressuring unqualified leads.',
-    sections: [
-      {
-        heading: '1. Types of Sales: B2B, B2C, SaaS & Enterprise',
-        body: 'Sales models differ by deal complexity, buyer count, and contract structure:',
-        bullets: [
-          'B2C (Business-to-Consumer): Shorter cycles, individual buyers, emotional + convenience triggers.',
-          'B2B (Business-to-Business): Multi-week to multi-month cycles driven by ROI, risk reduction, and team consensus.',
-          'SaaS & Recurring Revenue: Subscription models where onboarding and retention matter just as much as the initial close.',
-          'Enterprise Sales: High contract values ($50k–$1M+), procurement/security reviews, and 6–10 decision-makers (Gartner).',
-        ],
-      },
-      {
-        heading: '2. The 7 Stages of the Sales Cycle',
-        body: 'Across HubSpot and Salesforce B2B methodologies, repeatable sales teams execute seven distinct stages:',
-        bullets: [
-          '1. Prospecting — Researching ICP accounts and initiating outreach (Inbound or Outbound).',
-          '2. Qualification — Verifying pain, fit, urgency, and decision process (MQL → SQL).',
-          '3. Discovery — Uncovering root business impact through diagnostic questions.',
-          '4. Tailored Demo / Pitch — Mapping specific product capabilities only to confirmed pain.',
-          '5. Objection Handling — Resolving budget, risk, timing, or stakeholder concerns calmly.',
-          '6. Negotiation & Closing — Confirming mutual action plan, legal terms, and start date.',
-          '7. Onboarding & Expansion — Delivering promised value to prevent churn and earn referrals.',
-        ],
-      },
-      {
-        heading: '3. Sales Funnel vs. Sales Pipeline & Core Roles (SDR vs. BDR vs. AE)',
-        body: 'A Sales Funnel tracks conversion percentages from visitor to customer (marketing + sales volume). A Sales Pipeline tracks specific active deals by stage toward close. Standard B2B teams split roles cleanly: SDRs (Inbound qualification), BDRs (Outbound prospecting), and Account Executives / AEs (running discovery, demos, and closing).',
-        bullets: [
-          'Inbound Sales: Responding quickly to buyers who requested info, demos, or trials.',
-          'Outbound Sales: Proactively reaching target ICP accounts via cold email, calls, and LinkedIn.',
-        ],
-      },
-    ],
-    relatedIds: ['icp-persona-committee', 'leads-mql-sql-prospects', 'discovery-frameworks'],
-    sources: [
-      { label: 'HubSpot — The 7-Stage Sales Process', url: 'https://blog.hubspot.com/sales/sales-process' },
-      { label: 'Salesforce — Sales Pipeline vs. Funnel Guide', url: 'https://www.salesforce.com/sales/pipeline/management/' },
-    ],
-  },
-  {
-    id: 'icp-persona-committee',
-    category: '2 & 6. ICP, B2B & SaaS Strategy',
-    title: 'ICP vs. Buyer Persona vs. Buying Committee (Gartner Research)',
-    readTime: '5 min read',
-    summary:
-      'Define your Ideal Customer Profile before prospecting, understand buying committees, and compare Product-Led vs. Sales-Led Growth.',
-    keyTakeaway:
-      'An ICP defines the right company; a Buyer Persona defines the role; a Buying Committee is the 6–10 stakeholders who approve complex B2B purchases.',
-    sections: [
-      {
-        heading: '1. Ideal Customer Profile (ICP) & Anti-ICP',
-        body: 'An ICP describes the exact company type that achieves rapid value, low churn, and high Lifetime Value (LTV). Define it with objective firmographic and technographic filters: industry, employee headcount, revenue band, tech stack, and active hiring/growth triggers.',
-        bullets: [
-          'Positive ICP example: B2B SaaS teams with 15–100 employees using HubSpot CRM and hiring outbound reps.',
-          'Anti-ICP filter: Explicitly exclude segments with chronic churn or unsupported compliance demands.',
-        ],
-      },
-      {
-        heading: '2. Buying Committees & "Looping" (Gartner B2B Research)',
-        body: 'Gartner’s empirical research on complex B2B buying shows that a typical purchase involves 6 to 10 decision-makers, each independently gathering 4 to 5 pieces of research. Rather than moving in a straight line, buying groups loop backward as new stakeholders (Finance, IT, Legal) join.',
-        bullets: [
-          'Equip your internal Champion with a concise 3-bullet business case they can forward to the CFO or VP.',
-          'Tailor messaging by persona: efficiency for end-users, ROI and payback period for Economic Buyers.',
-        ],
-      },
-      {
-        heading: '3. Product-Led Growth (PLG) vs. Sales-Led Growth (SLG)',
-        body: 'PLG lets users experience product value via free trials or freemium tiers before speaking to sales (e.g., Slack). SLG pairs dedicated reps with buyers from day one for complex or custom deployments. Many modern SaaS companies combine both ("Product-Led Sales").',
-        bullets: [
-          'Use PLG when time-to-value is minutes and self-serve onboarding is clear.',
-          'Use SLG when deals exceed ~$10k ACV or require security/custom integration reviews.',
-        ],
-      },
-    ],
-    relatedIds: ['leads-mql-sql-prospects', 'cold-email-mastery', 'case-studies'],
-    sources: [
-      { label: 'Gartner — The B2B Buying Journey (6–10 Decision Makers)', url: 'https://www.gartner.com/en/sales/insights/b2b-buying-journey' },
-      { label: 'Saleshandy — Cold Email Masterclass (ICP & Targeting)', url: 'https://www.saleshandy.com/cold-email-masterclass/introduction-cold-emailing' },
-    ],
-  },
-  {
-    id: 'leads-mql-sql-prospects',
-    category: '2. Lead Generation & Prospecting',
-    title: 'Leads, MQLs, SQLs, Prospects & Multi-Channel Prospecting',
-    readTime: '5 min read',
-    summary:
-      'Clarify the difference between raw leads and qualified prospects, and combine cold email, cold calling, LinkedIn, and organic content.',
-    keyTakeaway:
-      'A Lead has not yet shown verified buying intent; a Prospect (SQL) matches your ICP AND has entered active two-way evaluation.',
-    sections: [
-      {
-        heading: '1. Lead vs. MQL vs. SQL vs. Prospect',
-        body: 'Mixing up funnel stages causes reps to send hard closing pitches to people who only downloaded a beginner guide:',
-        bullets: [
-          'Lead: An early contact matching ICP criteria or opting into a top-of-funnel resource (e.g., guide, newsletter).',
-          'MQL (Marketing Qualified Lead): An ICP lead showing meaningful engagement (pricing page visits, webinar, calculator usage).',
-          'SQL / Prospect: A lead verified for fit, pain, and active interest—ready for structured sales discovery.',
-          'Opportunity: A formal CRM deal with estimated value, stage, and target close date.',
-        ],
-      },
-      {
-        heading: '2. Cold Calling & LinkedIn Prospecting Basics',
-        body: 'Effective outbound blends channels respectfully without spamming. On cold calls, use a permission-based opener ("Hi [Name], this is [You] from [Company]. Do you have 30 seconds so I can tell you why I called—and you can tell me if it’s relevant?"). On LinkedIn, lead with thoughtful observations on a post or company trigger before requesting a call.',
-        bullets: [
-          'Never pitch a full product monologue in the first 20 seconds of a cold call.',
-          'Keep LinkedIn connection notes under 250 characters and avoid immediate automated pitch blasts.',
-        ],
-      },
-      {
-        heading: '3. Generating Leads Without Paid Ads (Organic Authority)',
-        body: 'Follow Google’s Helpful Content and E-E-A-T principles by building pillar-and-cluster guides, free calculators, templates, and YouTube breakdowns that solve real buyer problems—turning search and video viewers into high-intent inbound leads.',
-        bullets: [
-          'Combine 1 actionable interactive tool (like calculators) with step-by-step guides.',
-        ],
-      },
-    ],
-    relatedIds: ['cold-email-mastery', 'sales-fundamentals', 'seo-content-strategy'],
-    sources: [
-      { label: 'HubSpot — What Is a Sales Prospect vs. Lead?', url: 'https://blog.hubspot.com/sales/what-is-a-sales-prospect' },
-      { label: 'Google — Creating Helpful, People-First Content', url: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content' },
-    ],
-  },
-  {
-    id: 'cold-email-mastery',
-    category: '2 & 7. Cold Email & Deliverability',
-    title: 'Cold Email Mastery, Technical DNS & FTC CAN-SPAM Compliance',
-    readTime: '6 min read',
-    summary:
-      'Structured outbound blueprint combining Saleshandy’s Cold Email Masterclass with Google Sender Guidelines and FTC legal rules.',
-    keyTakeaway:
-      'Cold email is 1-to-1 personalized business outreach—never mass newsletter blasting. Deliverability (SPF/DKIM/DMARC, <0.3% spam) and relevance govern inbox placement.',
-    sections: [
-      {
-        heading: '1. Cold Emailing vs. Email Marketing (Saleshandy Masterclass)',
-        body: 'As taught in Saleshandy’s Cold Email Masterclass ("Introduction to Cold Emailing"), cold emailing is a targeted, 1-to-1 message sent to a prospect with no prior relationship to start a legitimate business conversation. Unlike email marketing (bulk opt-in newsletters/promos), cold email succeeds through tight ICP filtering, plain-text simplicity, and low-friction interest CTAs.',
-        bullets: [
-          'Keep emails concise (50–100 words), plain-text, focused on 1 specific observation/pain.',
-          'Follow-up sequences: Most replies arrive on follow-up touches—add fresh value or context instead of "just checking in."',
-        ],
-      },
-      {
-        heading: '2. Technical Authentication & Spam Limits (Google Sender Guidelines)',
-        body: 'Google enforces strict sender authentication and spam limits (with permanent bulk-sender rules for senders exceeding 5,000 messages/day to personal Gmail addresses):',
-        bullets: [
-          'SPF & DKIM: Authenticate all sending domains (1024-bit min DKIM key; 2048-bit recommended).',
-          'DMARC Alignment: Ensure the From: domain aligns with SPF/DKIM (minimum p=none; p=quarantine or p=reject recommended).',
-          'Spam Complaint Threshold: Keep daily reported spam rate strictly below 0.3% (target <0.1% via Google Postmaster Tools).',
-          'One-Click Unsubscribe: Include List-Unsubscribe and List-Unsubscribe-Post headers for bulk/promotional sends.',
-        ],
-      },
-      {
-        heading: '3. Legal Compliance (FTC CAN-SPAM Act)',
-        body: 'Under the U.S. FTC CAN-SPAM Act (which covers commercial B2B and B2C emails, with penalties exceeding $50,000 per violation):',
-        bullets: [
-          'Use accurate From, Reply-To, and routing headers.',
-          'Never use deceptive subject lines ("Re:" on a cold first email).',
-          'Include your valid physical postal address and a clear opt-out mechanism.',
-          'Honor all opt-out requests within 10 business days.',
-        ],
-      },
-    ],
-    relatedIds: ['leads-mql-sql-prospects', 'communication-closing', 'calculators'],
-    sources: [
-      { label: 'Saleshandy — Cold Email Masterclass (Introduction)', url: 'https://www.saleshandy.com/cold-email-masterclass/introduction-cold-emailing' },
-      { label: 'Google — Email Sender Guidelines', url: 'https://support.google.com/a/answer/81126' },
-      { label: 'FTC — CAN-SPAM Act Compliance Guide', url: 'https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business' },
-    ],
-  },
-  {
-    id: 'discovery-frameworks',
-    category: '3. Sales Techniques & Strategies',
-    title: 'Consultative Selling: SPIN, Challenger Sale, Sandler & MEDDIC',
-    readTime: '6 min read',
-    summary:
-      'Compare the four most empirically validated B2B sales methodologies—backed by Huthwaite (35,000 calls), CEB/Gartner (54% Challenger finding), and Sandler.',
-    keyTakeaway:
-      'Order-taking and premature feature pitches fail in complex sales. Top reps diagnose quantified pain (SPIN/Sandler), teach new insights (Challenger), and verify buying criteria (MEDDIC).',
-    sections: [
-      {
-        heading: '1. SPIN Selling (Neil Rackham / Huthwaite 35,000-Call Study)',
-        body: 'Published in 1988 after a 12-year empirical study of 35,000 sales calls across 23 countries, Huthwaite proved that traditional closing tricks backfire in larger B2B deals. Effective discovery follows four progressive question types:',
-        bullets: [
-          'Situation: Confirm baseline facts concisely (never interrogate prospects on things public on their website).',
-          'Problem: Uncover active bottlenecks, frustrations, or inefficiencies.',
-          'Implication: Quantify downstream revenue/time consequences if the problem stays unsolved (highest correlation with closed deals).',
-          'Need-Payoff: Prompt the buyer to articulate the value of solving the problem themselves.',
-        ],
-      },
-      {
-        heading: '2. The Challenger Sale (CEB / Gartner)',
-        body: 'Research by CEB (now Gartner) across thousands of B2B reps classified sellers into five profiles. Nearly 54% of star performers in complex sales fit the "Challenger" profile—while traditional "Relationship Builders" represented only ~7% of top performers. Challengers Teach (reframe how the buyer views a hidden cost), Tailor (to each stakeholder), and Take Control (of commercial next steps).',
-        bullets: [
-          'Constructively challenge status-quo assumptions with industry insight rather than passively agreeing.',
-        ],
-      },
-      {
-        heading: '3. Sandler Selling System & Pain Funnel + MEDDIC',
-        body: 'Created by David Sandler, the Sandler Pain Funnel moves systematically from surface symptoms ("Tell me more") to financial and personal impact ("What does this cost you if nothing changes?") before presenting any demo. For enterprise deals, pair discovery with MEDDIC (Metrics, Economic Buyer, Decision Criteria, Decision Process, Identify Pain, Champion).',
-        bullets: [
-          'Cross-sell vs. Upsell: Upsell moves a customer to a higher tier; Cross-sell adds complementary products—both only succeed after delivering initial promised value.',
-        ],
-      },
-    ],
-    relatedIds: ['psychology-negotiation', 'communication-closing', 'icp-persona-committee'],
-    sources: [
-      { label: 'Huthwaite International — SPIN Selling Research', url: 'https://www.huthwaiteinternational.com/spin-selling' },
-      { label: 'Gartner / Challenger — Commercial Insights Research', url: 'https://www.challengerinc.com/what-is-challenger/' },
-      { label: 'Sandler — Pain Funnel Methodology', url: 'https://www.sandler.com/' },
-      { label: 'MEDDIC Academy — Enterprise Qualification', url: 'https://www.meddic.academy/what-is-meddic' },
-    ],
-  },
-  {
-    id: 'psychology-negotiation',
-    category: '4 & 21. Sales Psychology & Negotiation',
-    title: 'Psychology of Persuasion, Trust & Price Objection Negotiation',
-    readTime: '5 min read',
-    summary:
-      'Apply Dr. Robert Cialdini’s 7 Principles of Persuasion ethically, understand buyer psychology, and handle price objections without eroding margins.',
-    keyTakeaway:
-      'Buyers decide emotionally around risk and trust, then justify logically with ROI. Never fake scarcity or discount reflexively before diagnosing value.',
-    sections: [
-      {
-        heading: '1. Cialdini’s 7 Principles of Ethical Persuasion',
-        body: 'Introduced by Dr. Robert Cialdini in Influence (1984) and expanded in Pre-Suasion (2016), seven psychological heuristics guide human decision-making:',
-        bullets: [
-          'Reciprocity: Provide genuine upfront value (free teardown, audit, calculator) before asking for time.',
-          'Scarcity: Communicate real capacity or cohort limits honestly (never fake countdown timers).',
-          'Authority: Demonstrate verifiable domain mastery, credentials, and primary data.',
-          'Social Proof: Share concrete results from comparable peers in the buyer’s industry.',
-          'Liking: Build authentic rapport around shared goals rather than scripted small talk.',
-          'Commitment & Consistency: Earn small micro-commitments ("Does fixing Day-2 churn rank top 2 this quarter?").',
-          'Unity: Connect around shared professional identity and mission.',
-        ],
-      },
-      {
-        heading: '2. Handling Price Objections Without Instant Discounting',
-        body: 'When a buyer says "Too expensive" or "Your competitor is 30% cheaper," instant discounting destroys credibility and Gross Margin. Follow a 3-step diagnostic loop:',
-        bullets: [
-          '1. Clarify: "Is it a cash-flow timing issue, or are you unsure the ROI justifies the fee?"',
-          '2. Contrast Cost of Inaction: Re-anchor to the monthly revenue leak uncovered during discovery.',
-          '3. Trade, Never Give: If offering a concession (e.g., 10% off), trade for upfront annual payment, a multi-year term, or a scoped pilot—never discount for free.',
-        ],
-      },
-    ],
-    relatedIds: ['discovery-frameworks', 'communication-closing', 'unit-economics-cac-ltv'],
-    sources: [
-      { label: 'Influence at Work — Dr. Robert Cialdini Principles', url: 'https://www.influenceatwork.com/7-principles-of-persuasion/' },
-      { label: 'Harvard Business Review — Sales Negotiation & Value', url: 'https://hbr.org/topic/subject/negotiation' },
-    ],
-  },
-  {
-    id: 'communication-closing',
-    category: '5. Sales Communication, Closing & WhatsApp',
-    title: 'Conversations, Presentations, Closing & Follow-Up Systems',
-    readTime: '5 min read',
-    summary:
-      'Structure pitches around buyer problems, resolve objections calmly, close with Mutual Action Plans, and sell professionally on email or WhatsApp.',
-    keyTakeaway:
-      'Closing is not a high-pressure trick at the end—it is the natural result of confirming clear next steps throughout the conversation.',
-    sections: [
-      {
-        heading: '1. Pitching & Presentation Structure',
-        body: 'Avoid starting demos with company history slides. Spend the first 5 minutes recapping the buyer’s confirmed problems, show only the 2–3 workflows that solve those exact problems, and pause every 3–4 minutes to ask for feedback.',
-        bullets: [
-          'Show the outcome first, then explain how it works.',
-          'Always reserve the final 5 minutes to agree on concrete next steps.',
-        ],
-      },
-      {
-        heading: '2. B2B Closing & Mutual Action Plans (MAPs)',
-        body: 'Instead of asking "Ready to buy today?", use a Mutual Action Plan: work backward from the buyer’s target go-live date to map security review, legal redlines, and onboarding milestones together.',
-        bullets: [
-          'Summary Close: Recap confirmed goals, ROI impact, and implementation dates before sending terms.',
-          'Option Close: Offer two clear scope packages (e.g., Pilot vs. Full Rollout) rather than a binary yes/no.',
-        ],
-      },
-      {
-        heading: '3. WhatsApp & Messaging Sales Etiquette',
-        body: 'In high-velocity markets (including India, LATAM, and SMB services), WhatsApp Business is a primary closing channel. Treat it with crisp professionalism:',
-        bullets: [
-          'Always confirm permission before messaging a prospect on WhatsApp.',
-          'Keep messages short (2–4 lines), scannable, and free of unsolicited voice notes or broadcast spam.',
-          'Summarize agreed call takeaways in bullet points immediately after phone conversations.',
-        ],
-      },
-    ],
-    relatedIds: ['discovery-frameworks', 'cold-email-mastery', 'crm-sales-tech'],
-    sources: [
-      { label: 'WhatsApp Business Platform — Messaging Best Practices', url: 'https://business.whatsapp.com/' },
-      { label: 'HubSpot — Sales Closing Techniques & Mutual Action Plans', url: 'https://blog.hubspot.com/sales/sales-closing-techniques' },
-    ],
-  },
-  {
-    id: 'unit-economics-cac-ltv',
-    category: '10 & 19. Unit Economics, Pricing & Sales KPIs',
-    title: 'CAC, LTV, Payback Period, Sales Velocity & Compensation (OTE)',
-    readTime: '6 min read',
-    summary:
-      'Master the exact verified financial and KPI equations used across Bessemer, HubSpot, and Salesforce revenue teams.',
-    keyTakeaway:
-      'Sustainable growth requires Gross-Margin LTV at least 3× CAC, healthy pipeline velocity, and compensation plans aligned to profitable quota attainment.',
-    sections: [
-      {
-        heading: '1. CAC, LTV (Gross-Margin Adjusted) & 3:1 Benchmark',
-        body: 'Per Bessemer Venture Partners’ Cloud Atlas and HubSpot benchmarks, Customer Acquisition Cost (CAC) must include fully loaded Sales & Marketing spend (ads, tools, salaries, commissions). Lifetime Value (LTV) must be adjusted by Gross Margin %:',
-        bullets: [
-          'CAC = Total Sales & Marketing Spend ÷ New Customers Acquired.',
-          'LTV = (Monthly ARPU × Gross Margin %) ÷ Monthly Churn Rate.',
-          'Benchmark: 3:1 to 4:1 LTV:CAC is healthy; <1:1 loses money; >5:1 may indicate underinvestment in growth.',
-          'CAC Payback (Months) = CAC ÷ (Monthly ARPU × Gross Margin %).',
-        ],
-      },
-      {
-        heading: '2. Sales Velocity & Conversion KPIs',
-        body: 'Used identically across HubSpot and Salesforce, Sales Velocity measures how much revenue your pipeline generates per day:',
-        bullets: [
-          'Sales Velocity ($/day) = (Qualified Opportunities × Average Deal Size × Win Rate) ÷ Sales Cycle Length (Days).',
-          'Lead-to-Customer Conversion Rate = (New Customers ÷ Total Leads) × 100.',
-          'Pipeline Coverage: Maintain 3×–4× qualified open pipeline relative to quota target.',
-        ],
-      },
-      {
-        heading: '3. Sales Compensation: OTE, 50/50 Split & Accelerators',
-        body: 'In B2B SaaS, On-Target Earnings (OTE) equals Base Salary + Target Variable Commission at 100% quota (commonly structured as a 50/50 split, with quotas set at 4×–6× OTE). Base Commission Rate = Target Variable ÷ Quota. Above 100% attainment, Quota Accelerators (e.g., 1.5× base rate) reward top performers.',
-        bullets: [
-          'Test all formulas directly inside our interactive Calculators tab below.',
-        ],
-      },
-    ],
-    relatedIds: ['crm-sales-tech', 'ecommerce-international', 'sales-fundamentals'],
-    sources: [
-      { label: 'Bessemer Venture Partners — Cloud Atlas Metrics', url: 'https://www.bvp.com/atlas' },
-      { label: 'HubSpot — LTV:CAC Ratio Guide', url: 'https://blog.hubspot.com/service/how-to-calculate-customer-lifetime-value' },
-      { label: 'Salesforce — Sales Velocity & Pipeline Metrics', url: 'https://www.salesforce.com/sales/pipeline/management/' },
-    ],
-  },
-  {
-    id: 'crm-sales-tech',
-    category: '8 & 12. CRM, Sales Tech & AI Workflows',
-    title: 'CRM Software (HubSpot, Salesforce, Zoho) & Practical AI Workflows',
-    readTime: '5 min read',
-    summary:
-      'Choose and implement the right CRM without over-engineering, and deploy AI for research and hygiene rather than spam.',
-    keyTakeaway:
-      'A CRM is a decision system for pipeline visibility—start with clean stages and disciplined data entry before buying complex automation.',
-    sections: [
-      {
-        heading: '1. HubSpot vs. Salesforce vs. Zoho CRM (Official Positioning)',
-        body: 'Selecting a CRM depends on team size, customization needs, and budget:',
-        bullets: [
-          'HubSpot CRM: Strong all-in-one marketing + sales alignment with intuitive UI and fast SMB/mid-market onboarding.',
-          'Salesforce Sales Cloud: Deep enterprise customization, complex multi-object permissions, territory routing, and AppExchange ecosystem.',
-          'Zoho CRM: Cost-effective multi-channel CRM popular with SMBs and global teams looking for integrated business suites.',
-        ],
-      },
-      {
-        heading: '2. Implementing AI Ethically in Sales & Marketing',
-        body: 'AI excels at compressing preparation time and automating administrative busywork—never at blasting generic unedited outreach:',
-        bullets: [
-          'Use AI to summarize 10-K filings, press releases, and job postings to spot ICP buying triggers.',
-          'Use AI call recording summaries to update CRM fields and draft follow-up recaps (always human-reviewed).',
-          'Never deploy autonomous AI cold-email spam—it violates Google’s <0.3% spam threshold and burns domain reputation.',
-        ],
-      },
-    ],
-    relatedIds: ['cold-email-mastery', 'unit-economics-cac-ltv', 'seo-content-strategy'],
-    sources: [
-      { label: 'HubSpot CRM Platform Overview', url: 'https://www.hubspot.com/products/crm' },
-      { label: 'Salesforce Sales Cloud Documentation', url: 'https://www.salesforce.com/sales/' },
-      { label: 'Zoho CRM Overview', url: 'https://www.zoho.com/crm/' },
-    ],
-  },
-  {
-    id: 'ecommerce-international',
-    category: '16 & 18. E-commerce & International B2B Sales',
-    title: 'E-commerce Conversion (Baymard) & Global Export Rules (Incoterms® 2020)',
-    readTime: '5 min read',
-    summary:
-      'Fix preventable checkout abandonment with Baymard Institute research, and master ICC Incoterms® 2020 for cross-border B2B trade.',
-    keyTakeaway:
-      'In e-commerce, transparent total pricing and guest checkout recover lost sales; in global B2B exports, specifying exact ICC Incoterms® 2020 prevents costly shipping disputes.',
-    sections: [
-      {
-        heading: '1. E-commerce Checkout Optimization (Baymard Institute Research)',
-        body: 'Baymard Institute’s aggregated e-commerce usability research places the average documented shopping cart abandonment rate at 70.22%. Top preventable UX causes include unexpected extra costs (shipping, taxes, fees) and forced account creation before checkout.',
-        bullets: [
-          'Always offer frictionless Guest Checkout (prompt account creation only after order confirmation).',
-          'Display shipping/tax estimates early rather than surprising buyers on the final payment screen.',
-          'Minimize checkout form fields and keep progress linear and transparent.',
-        ],
-      },
-      {
-        heading: '2. International B2B Export Rules (ICC Incoterms® 2020)',
-        body: 'Established by the International Chamber of Commerce (ICC), the 11 Incoterms® 2020 rules define cost, risk transfer, and customs responsibility in international goods contracts:',
-        bullets: [
-          'EXW (Ex Works): Minimum seller obligation; buyer bears transport, loading, export/import clearance, and risk from seller’s premises.',
-          'FOB (Free on Board — Sea/Inland Waterway): Seller clears export and loads onto vessel; risk transfers to buyer once on board.',
-          'CIF (Cost, Insurance & Freight — Sea): Seller pays freight + minimum insurance to destination port, but risk still transfers when loaded on board.',
-          'DDP (Delivered Duty Paid): Maximum seller obligation—seller handles freight, risk, import clearance, and duties to buyer’s named destination.',
-          'Contract rule: Always specify the named port/place + "Incoterms® 2020" (Incoterms govern risk/logistics, not legal title or payment terms).',
-        ],
-      },
-    ],
-    relatedIds: ['unit-economics-cac-ltv', 'psychology-negotiation'],
-    sources: [
-      { label: 'Baymard Institute — Cart Abandonment Rate Statistics', url: 'https://baymard.com/lists/cart-abandonment-rate' },
-      { label: 'ICC — Incoterms® 2020 Official Rules', url: 'https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/' },
-    ],
-  },
-  {
-    id: 'entrepreneurship-validation',
-    category: '11 & 14. Entrepreneurship, Validation & Customer Success',
-    title: 'Startup Validation (Lean Startup), First 10 Customers & Retention',
-    readTime: '5 min read',
-    summary:
-      'Validate demand before scaling code using Steve Blank’s Customer Development & Eric Ries’s Lean Startup, then build retention-first Customer Success.',
-    keyTakeaway:
-      'Startups are organizations searching for a repeatable business model—talk to buyers before building, sell manually to your first 10 customers, and measure Net Retention.',
-    sections: [
-      {
-        heading: '1. Customer Development & Lean Startup Validation',
-        body: 'Steve Blank ("The Four Steps to the Epiphany") showed that startups are not smaller versions of big companies—they must get out of the building to validate problems with real buyers before scaling sales teams. Eric Ries popularized this in The Lean Startup via the Build-Measure-Learn loop and Minimum Viable Product (MVP): the smallest experiment that produces validated learning.',
-        bullets: [
-          '1. Customer Discovery: Interview 15–30 ICP prospects about their current workflow and costs before coding.',
-          '2. Customer Validation: Win your first 5–10 paying customers manually via founder-led outreach to prove repeatability.',
-          '3. Pivot or Persevere: Let real conversion and retention data—not vanity metrics—guide product direction.',
-        ],
-      },
-      {
-        heading: '2. Customer Success vs. Support & Churn Prevention',
-        body: 'Customer Support reacts to tickets; Customer Success proactively drives customers to their first measurable outcome ("Time-to-Value"). Reducing monthly churn directly compounds LTV and Net Dollar Retention (NDR).',
-        bullets: [
-          'Track activation milestones during the first 14–30 days after closing a new deal.',
-        ],
-      },
-    ],
-    relatedIds: ['case-studies', 'icp-persona-committee', 'unit-economics-cac-ltv'],
-    sources: [
-      { label: 'Steve Blank — Customer Development Methodology', url: 'https://steveblank.com/' },
-      { label: 'The Lean Startup — Eric Ries Principles', url: 'https://theleanstartup.com/principles' },
-    ],
-  },
-  {
-    id: 'seo-content-strategy',
-    category: '25. Pillar-Cluster SEO & Content Strategy',
-    title: 'How This Platform Uses Google People-First SEO & Topic Clusters',
-    readTime: '4 min read',
-    summary:
-      'Understand how pillar-and-cluster architecture, E-E-A-T, and interactive utility tools build lasting organic search authority.',
-    keyTakeaway:
-      'Google’s Helpful Content guidelines reward original, people-first resources with verified sources, practical tools, and clean topic clustering—not thin AI-spun posts.',
-    sections: [
-      {
-        heading: '1. Pillar-and-Cluster Architecture',
-        body: 'Instead of publishing disconnected random posts, group content around broad Pillar Guides (e.g., B2B Sales, Cold Emailing, Unit Economics) connected via descriptive internal links to focused supporting guides, templates, calculators, and real case studies.',
-        bullets: [
-          'Every article should answer: Who created it? How was it verified? Why does it help the reader?',
-        ],
-      },
-      {
-        heading: '2. E-E-A-T & Quality Checklist (Google Search Central)',
-        body: 'Apply Google’s Experience, Expertise, Authoritativeness, and Trustworthiness framework across every published resource:',
-        bullets: [
-          'Provide step-by-step instructions, real examples, and transparent primary source citations.',
-          'Display clear editorial attribution and reviewed/updated dates.',
-          'Combine articles with interactive tools (calculators, quizzes, simulators) so visitors solve real problems on-page.',
-        ],
-      },
-    ],
-    relatedIds: ['leads-mql-sql-prospects', 'cold-email-mastery'],
-    sources: [
-      { label: 'Google Search Central — Creating Helpful, People-First Content', url: 'https://developers.google.com/search/docs/fundamentals/creating-helpful-content' },
-      { label: 'Google Search Central — SEO Starter Guide', url: 'https://developers.google.com/search/docs/fundamentals/seo-starter-guide' },
-    ],
-  },
-]
 
 export const TEMPLATES_LIBRARY = [
   {
@@ -695,7 +258,7 @@ export const TEMPLATES_LIBRARY = [
     category: 'Cold Email',
     title: 'Trigger-Based Cold Email (Saleshandy Framework)',
     whenToUse: 'When a prospect recently hired, launched a feature, or raised funding.',
-    sourceNote: 'Structured per Saleshandy Cold Email Masterclass (<100 words, plain text, soft CTA).',
+    sourceNote: 'Structured per Saleshandy Cold Email Masterclass (<100 words, plain text, soft CTA) & FTC CAN-SPAM.',
     content: `Subject: quick question on {{Company}}'s {{Trigger_Event}}
 
 Hi {{First_Name}},
@@ -718,16 +281,16 @@ Reply "stop" if you'd prefer not to hear from me.`,
     category: 'Follow-Up',
     title: 'Value-Add Follow-Up (No "Just Bumping This")',
     whenToUse: '3–5 business days after your initial email with zero reply.',
-    sourceNote: 'Avoids passive bumps; adds a relevant benchmark or teardown.',
+    sourceNote: 'Avoids passive bumps; adds a relevant benchmark or checklist.',
     content: `Subject: Re: quick question on {{Company}}'s {{Trigger_Event}}
 
 Hi {{First_Name}},
 
-Sharing one quick benchmark in case {{Specific_Pain_Point}} is on your radar for Q2:
+Sharing one quick checklist in case {{Specific_Pain_Point}} is on your radar this quarter:
 
-Most {{Industry}} teams we talk to lose 20–30% of momentum between {{Step_A}} and {{Step_B}} simply because {{Root_Cause}}.
+Most {{Industry}} teams lose momentum between {{Step_A}} and {{Step_B}} when {{Root_Cause}} goes unmeasured.
 
-Happy to send over the 3-point checklist we use to audit it—worth a look?
+Happy to send over the 3-step audit we use to spot it—worth a look?
 
 Best,
 {{Your_Name}}`,
@@ -735,13 +298,14 @@ Best,
   {
     id: 'tpl-cold-call-opener',
     category: 'Cold Call',
-    title: 'Permission-Based Cold Call Opener + Sandler Pain Check',
+    title: 'Gong Labs Pattern-Interrupt Cold Call Opener',
     whenToUse: 'First 20 seconds of an outbound B2B call.',
-    sourceNote: 'Combines respectful permission opener with Neil Rackham / Sandler problem discovery.',
-    content: `"Hi {{First_Name}}, this is {{Your_Name}} calling from {{Company}}. I know I'm catching you out of the blue—do you have 30 seconds so I can tell you why I called, and you can tell me if it's even relevant?"
+    sourceNote: 'Based on Gong Labs call dataset ("How have you been?" + "The reason for my call is...").',
+    content: `"Hi {{First_Name}}, this is {{Your_Full_Name}} calling from {{Company}}. How have you been?"
 
-[If Yes]
-"Thanks—I noticed {{Company}} is {{Trigger}}. Usually when I speak with {{Role_Plural}}, they mention either {{Pain_A}} or {{Pain_B}} is creating friction. Is either of those on your plate right now, or have you got that dialed in?"`,
+[Wait for reply]
+
+"The reason for my call is I noticed {{Company}} is {{Specific_Trigger}}. Usually when I speak with {{Role_Plural}}, they mention either {{Pain_A}} or {{Pain_B}} slows down {{Metric}}. Is either of those on your plate right now?"`,
   },
   {
     id: 'tpl-spin-discovery',
@@ -816,7 +380,7 @@ export const VERIFIED_CASE_STUDIES = [
     verifiedSource: 'Baymard Institute — E-commerce Checkout Usability & Cart Abandonment Research',
     sourceUrl: 'https://baymard.com/lists/cart-abandonment-rate',
     problem:
-      'Aggregated studies compiled by Baymard Institute show an average documented shopping cart abandonment rate of 70.22%, driven heavily by unexpected extra costs (~40% cited) and forced account registration.',
+      'Aggregated studies compiled by Baymard Institute show an average documented shopping cart abandonment rate of 70.22%, driven heavily by unexpected extra costs (~40% cited) and forced account registration (~18%+ cited).',
     strategy:
       'Replacing mandatory registration walls with Guest Checkout, disclosing shipping/taxes early in the funnel, and simplifying form fields.',
     verifiedMetrics: [
